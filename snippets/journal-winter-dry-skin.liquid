@@ -1,0 +1,322 @@
+{% comment %}
+  JOURNAL ARTICLE — /pages/winter-dry-skin
+  Primary keyword ...... winter dry skin
+  Secondary ............ why does my skin get dry in winter, dry flaky skin winter,
+                         skin barrier winter, does collagen help dry skin, winter skin care India
+  Product ............... Collabloom
+  Author ................ Dr Raashi Mehta (skin)
+  Published ............. 2026-12-01   Updated: 2026-12-01
+  Title tag / meta description live in layout/theme.liquid (dc_seo block).
+{% endcomment %}
+
+{% render 'journal-styles' %}
+
+<article class="jr">
+  <div class="jr-wrap">
+
+    <nav class="jr-crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> &nbsp;/&nbsp;
+      <a href="/pages/blog">Journal</a> &nbsp;/&nbsp;
+      <span aria-current="page">Winter Dry Skin</span>
+    </nav>
+
+    <header>
+      <p class="jr-eyebrow">Skin Science</p>
+      <h1 class="jr-h1">Winter Dry Skin: Why Does It Happen and What Actually Helps?</h1>
+      <p class="jr-standfirst">Every December the same thing happens: the shins start flaking, the shower gets hotter, and somebody sells you a supplement. Here is what the measurements show about why winter skin dries out, which fixes have been tested, and where a collagen shot honestly sits in that order.</p>
+
+      <div class="jr-byline">
+        {%- if settings.founder_2_image != blank -%}
+          <img src="{{ settings.founder_2_image | image_url: width: 92 }}" alt="Dr Raashi Mehta, Dermatologist at Dr Collagen" width="46" height="46" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">RM</span>
+        {%- endif -%}
+        <div class="jr-byline-txt">
+          <div class="jr-byline-name"><a href="#author-bio">Dr Raashi Mehta</a> · Dermatologist</div>
+          <div class="jr-byline-meta">
+            Published <time datetime="2026-12-01">1 December 2026</time>
+            &nbsp;·&nbsp; Updated <time datetime="2026-12-01">1 December 2026</time>
+            &nbsp;·&nbsp; 7 min read
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="jr-hero jr-hero--skin">
+      <img src="{{ 'collabloom-bottle.png' | asset_url }}"
+           alt="Collabloom marine collagen shot, in an article on why skin dries out in winter and what helps"
+           width="420" height="560" loading="eager" fetchpriority="high">
+    </div>
+
+    <div class="jr-answer">
+      <h2>The short answer</h2>
+      <p><strong>Winter dry skin is a barrier problem, not a thirst problem: cold air carries less moisture and indoor heating pushes humidity below 20%, so water leaves the skin faster than it is replaced.</strong> A moisturiser is the fix with the strongest evidence. Supplements shift the numbers modestly at best, and that evidence is contested.</p>
+      <ul>
+        <li><strong>The air does it:</strong> in a heated room at 25°C and under 20% humidity, forearm hydration fell and water loss rose significantly within six hours (<em>Skin Research and Technology</em>, 2023).</li>
+        <li><strong>Your face is the exception:</strong> facial hydration held steady in that same study, which the authors put down to a healthy barrier and sebum. It is why shins flake first.</li>
+        <li><strong>Collagen's effect is real but small:</strong> 10 pooled trials in 609 people gave a standardised mean difference of +0.77 for hydration (<em>Frontiers in Nutrition</em>, 2022).</li>
+        <li><strong>Honest limitation:</strong> a 2025 meta-analysis of 23 trials found no effect once industry-funded studies were set aside (<em>The American Journal of Medicine</em>), and our 30mg of ceramides is below the tested doses.</li>
+      </ul>
+    </div>
+
+    <nav class="jr-toc" aria-label="Table of contents">
+      <h2>In this article</h2>
+      <ol>
+        <li><a href="#why">Why does your skin get dry in winter?</a></li>
+        <li><a href="#shins">Why are your legs and arms drier than your face?</a></li>
+        <li><a href="#supplement">Can a supplement help dry skin, or only a moisturiser?</a></li>
+        <li><a href="#doses">What the trials dosed, and what Collabloom contains</a></li>
+        <li><a href="#routine">Six things that actually help, in order</a></li>
+        <li><a href="#india">Does any of this apply in India?</a></li>
+        <li><a href="#doctor">When dry skin means see a doctor</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <div class="jr-prose">
+
+      <h2 id="why">Why does your skin get dry in winter?</h2>
+      <p>Because the air gets thirstier than your skin. Cold air holds far less water vapour than warm air, and heating a room makes it worse: you raise the temperature without adding moisture, so relative humidity collapses. Your skin then holds water against a much steeper gradient than it faces in June.</p>
+      <p>A systematic review of xerosis — the clinical name for dry skin — frames it the same way: the stratum corneum fails to maintain an adequate water concentration gradient. Nothing has gone wrong inside you; the conditions outside changed. The 2023 <em>Skin Research and Technology</em> study above measured exactly that, in healthy women sitting in a heated room for six hours a day through January and February.</p>
+
+      <div class="jr-stats">
+        <div class="jr-stat">
+          <p class="jr-stat-num">&lt;20%</p>
+          <p class="jr-stat-lbl">Humidity in the heated room where forearm water loss rose significantly in six hours</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=winter+indoor+environment+skin+condition+Korea+TEWL" target="_blank" rel="noopener nofollow">Skin Research and Technology, 2023</a></p>
+        </div>
+        <div class="jr-stat">
+          <p class="jr-stat-num">+0.77</p>
+          <p class="jr-stat-lbl">Pooled effect size for oral collagen on skin hydration, 10 trials, 609 people</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=effectiveness+dietary+supplement+skin+moisturizing+systematic+review+meta-analysis" target="_blank" rel="noopener nofollow">Frontiers in Nutrition, 2022</a></p>
+        </div>
+        <div class="jr-stat">
+          <p class="jr-stat-num">120mg</p>
+          <p class="jr-stat-lbl">Daily oral hyaluronate dose that improved hydration and cut water loss in three months</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=oral+sodium+hyaluronate+skin+hydration+barrier+function+randomized" target="_blank" rel="noopener nofollow">Scientific Reports, 2025</a></p>
+        </div>
+      </div>
+
+      <h2 id="shins">Why are your legs and arms drier than your face?</h2>
+      <p>Because your face is better defended, and the same study showed it: forearm hydration fell and water loss climbed, while facial hydration and water loss held steady — which the authors attributed to a healthy barrier and adequate sebum.</p>
+      <p>Your face has far more oil glands than your shins, forearms and lower back, and it gets moisturised daily while the rest of you often gets nothing. Hot water strips the lipids holding the barrier together, which is why a long hot December shower undoes the thing you are trying to protect. If your knees ache more in the cold too, that is a <a href="/pages/winter-joint-pain">different mechanism worth reading separately</a>.</p>
+
+      <div class="jr-quote">
+        {%- if settings.founder_2_image != blank -%}
+          <img src="{{ settings.founder_2_image | image_url: width: 112 }}" alt="Dr Raashi Mehta" width="56" height="56" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">RM</span>
+        {%- endif -%}
+        <div>
+          <blockquote>"Patients come in with a printed list of collagen boosting foods and a bag of serums. Almost nobody comes in having counted their protein or bought a sunscreen they actually reapply. The unglamorous inputs are the ones with the evidence, and they are the two I check first."</blockquote>
+          <cite><strong>Dr Raashi Mehta</strong> — Dermatologist, Co-founder of Dr Collagen</cite>
+        </div>
+      </div>
+
+      <h2 id="supplement">Can a supplement help dry skin, or only a moisturiser?</h2>
+      <p>A moisturiser is the intervention with the best evidence, and nothing below changes that — but the oral evidence for hydration is not empty, and it is stronger than for most other skin claims. The key paper is a 2022 systematic review in <em>Frontiers in Nutrition</em>, which screened 66 randomised trials and pooled 59 specifically for skin moisturising. Collagen as a single preparation gave a standardised mean difference of +0.77 for hydration against placebo across 10 trials in 609 people (95% CI +0.60 to +0.94), and the review found collagen or ceramide raised hydration and lowered water loss. One trial even controlled for the season: in <em>Frontiers in Medicine</em> in 2021, 84 women aged 40 to 60 took 1,000mg of collagen tripeptide or placebo for 12 weeks, and the water-loss difference stayed significant after adjusting for local temperature, humidity and UVA (p = 0.024).</p>
+      <p>Now the inconvenient part. A 2025 meta-analysis of 23 trials in 1,474 people in <em>The American Journal of Medicine</em> split studies by funding source: those without industry funding showed no effect on hydration, elasticity or wrinkles, and the highest-quality studies showed no significant effect at all. The industry disputes the classification and the subgroup is small, but it belongs beside the +0.77 — as it does in <a href="/pages/collagen-for-skin">our main piece on collagen and skin</a>.</p>
+
+      <h2 id="doses">What the trials dosed, and what Collabloom contains</h2>
+      <p>Two of Collabloom's four hydration-relevant ingredients sit inside the studied range; two do not.</p>
+
+      <div class="jr-table-scroll">
+        <table class="jr-table">
+          <thead><tr><th scope="col">Ingredient</th><th scope="col">Dose that moved a dry-skin outcome</th><th scope="col">In Collabloom</th><th scope="col">Honest read</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Collagen peptides</th><td>1,000mg tripeptide to about 10,000mg daily, 8 to 12 weeks</td><td>8,000mg</td><td>Inside the studied range</td></tr>
+            <tr><th scope="row">Hyaluronic acid</th><td>120mg daily for three months, in a 150-adult trial</td><td>100mg</td><td>Just under the arm that delivered it</td></tr>
+            <tr><th scope="row">Oral ceramides</th><td>100mg daily cut water loss; 600mg daily also raised hydration</td><td>30mg</td><td>Below the verifiable doses</td></tr>
+            <tr><th scope="row">Aloe vera</th><td>No oral dry-skin trial at anything like this dose</td><td>50mg</td><td>Treat as unproven</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>The ceramide line deserves most attention, because ceramides are what the barrier story is usually sold on. The best-characterised trial gave 600mg a day of milk ceramides for 12 weeks and reported better hydration with significantly lower water loss; a smaller trial in 30 Japanese adults used 100mg a day of wine-lees ceramides, cut water loss and found no hydration difference. Collabloom has 30mg, so treat it as a minor contributor, not a reason to buy. The hyaluronic acid is a closer call: a 2025 <em>Scientific Reports</em> trial randomised 150 adults to 60mg, 120mg or placebo for three months, and it was the 120mg arm that improved hydration and cut water loss. Our 100mg sits under it — more in <a href="/pages/oral-hyaluronic-acid">our article on oral hyaluronic acid</a>.</p>
+
+      <figure class="jr-figure jr-figure--slide">
+        <img src="{{ 'collabloom-slide-5.webp' | asset_url }}"
+             alt="Collabloom ingredient panel showing 8,000mg Japanese marine collagen, 250mg glutathione with 250mg vitamin C, 100mg hyaluronic acid with 30mg oral ceramides, 240mg Polypodium leucotomos and an antioxidant blend"
+             width="800" height="1000" loading="lazy">
+        <figcaption>The doses, printed. Hydration is one of the few skin endpoints where oral trials repeatedly find an effect — which is why the ceramide figure deserves the scrutiny above.</figcaption>
+      </figure>
+
+      <h2 id="routine">Six things that actually help, in order</h2>
+      <p>Ordered by the evidence behind them, not by how interesting they are.</p>
+      <ol>
+        <li><strong>Moisturise the parts you ignore.</strong> Shins, forearms, lower back and hands dry first: fewest oil glands, least product.</li>
+        <li><strong>Apply it to damp skin, straight after a bath.</strong> You are trapping water already there, not adding new water to dry skin.</li>
+        <li><strong>Make the shower shorter and cooler.</strong> Hot water strips the lipids that hold the barrier together. The change most people resist and most need.</li>
+        <li><strong>Switch to a richer product for the season.</strong> A lotion that worked in humid September is often too light for a heated room under 20% humidity.</li>
+        <li><strong>Use a gentler cleanser.</strong> Harsh soap and repeated washing strip the same lipids as hot water.</li>
+        <li><strong>Then, if you want, add an oral dose.</strong> 8,000mg of collagen peptides is inside the trial range — an addition to the five steps above, never a replacement.</li>
+      </ol>
+      <p>Expect the trials' timeline, not the advertising's: those hydration gains were measured at 8 and 12 weeks. See <a href="/pages/how-long-does-collagen-take-to-work">what changes at which week</a> separately.</p>
+
+      <h2 id="india">Does any of this apply in India?</h2>
+      <p>Yes, and in more of the country than people expect. The gradient depends on humidity and barrier integrity, not on whether there is snow outside. A Delhi or Lucknow winter with a room heater does the same arithmetic: warm the air, add no moisture, watch humidity fall.</p>
+      <p>Indian dermatology has documented the extreme version. A retrospective study of 1,567 patients at Ladakh's only dermatology department, in the <em>Indian Journal of Dermatology</em> in 2013, found dry skin among the commonest presentations across lowlanders, native Ladakhis and tourists alike, attributing it to low humidity and temperature with high wind. There is a specifically Indian version of the mistake too: the winter is short, so the summer routine never changes — same light lotion, same long hot bucket bath, same soap. Protein intake often matters as well, which we cover in <a href="/pages/boost-collagen-naturally">how to boost collagen naturally</a>.</p>
+
+      <h2 id="doctor">When dry skin means see a doctor</h2>
+      <p>Most winter dryness is just winter. See a doctor rather than buying another product if:</p>
+      <ul>
+        <li>The itch keeps you awake, or you scratch until the skin breaks or bleeds.</li>
+        <li>The skin is cracked, weeping, crusted, painful or looks infected.</li>
+        <li>It covers most of your body, or arrived suddenly with no change in weather or routine.</li>
+        <li>It has not improved after two to three weeks of consistent moisturising and cooler showers.</li>
+        <li>You also have fatigue, weight change, cold intolerance, increased thirst or are passing more urine. Marked dryness can accompany thyroid disease, diabetes and chronic kidney disease, which need a blood test, not a shot.</li>
+        <li>You have had very dry, scaly skin since childhood, or a close relative has. That can point to an inherited condition such as ichthyosis and should be assessed properly.</li>
+      </ul>
+      <p>Supplements support skin. They do not treat or cure any of the above.</p>
+
+      <a class="jr-product" href="/products/collabloom">
+        <img src="{{ 'collabloom-bottle.png' | asset_url }}" alt="Collabloom collagen shot" width="240" height="240" loading="lazy">
+        <div>
+          <p class="jr-product-eyebrow">For the hydration endpoint, at the doses the trials used</p>
+          <h3>Collabloom</h3>
+          <p>8,000mg Japanese hydrolysed marine collagen per 30ml shot, with 100mg hyaluronic acid, 30mg oral ceramides, 50mg aloe vera, 250mg glutathione and 250mg vitamin C from amla. Wild Berry, stevia-sweetened, 35 kcal, no added sugar. From fish, so not vegetarian.</p>
+          <span class="jr-cta">See the full formula →</span>
+        </div>
+      </a>
+
+      <p class="jr-disclaimer">
+        This article is for general information and is not medical advice. Nutritional supplements
+        are not intended to diagnose, treat, cure or prevent any disease. If you are pregnant,
+        breastfeeding, taking prescription medication, or have a known fish or shellfish allergy,
+        speak to a qualified healthcare professional before starting supplementation.
+      </p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="jr-faq">
+        <details>
+          <summary>Will drinking more water fix winter dry skin?</summary>
+          <p>Not on its own. Water is leaving through the surface because the air is dry and the barrier is leaking, so the measured fix is what you hold in with a moisturiser, not what you drink. Stay normally hydrated, but do not expect a second litre to change a flaking shin.</p>
+        </details>
+        <details>
+          <summary>Does collagen actually help dry skin, or is that just marketing?</summary>
+          <p>There is real evidence and it is modest. A 2022 review in Frontiers in Nutrition pooled 10 trials in 609 people and found a standardised mean difference of +0.77 for skin hydration against placebo. A 2025 meta-analysis of 23 trials in The American Journal of Medicine found no effect once industry-funded studies were set aside, so treat it as a small possible gain, not a certainty.</p>
+        </details>
+        <details>
+          <summary>Why is my face fine but my shins and arms are flaking?</summary>
+          <p>Because the face is better defended. In the 2023 Skin Research and Technology study, facial hydration and water loss held steady in a heated room while forearm hydration fell and water loss rose significantly, which the authors put down to a healthy barrier and adequate sebum. The face also has more oil glands and is moisturised daily, while shins get nothing.</p>
+        </details>
+        <details>
+          <summary>Is 30mg of oral ceramides enough to repair the barrier?</summary>
+          <p>Probably not by itself. The best-characterised trial used 600mg a day of milk ceramides for 12 weeks, and a smaller trial used 100mg a day. Collabloom contains 30mg, which is below the doses that can be verified, so it is a minor contributor rather than the reason to take the product.</p>
+        </details>
+        <details>
+          <summary>How long before an oral dose changes dry skin?</summary>
+          <p>Allow 8 to 12 weeks, because that is where the trials measured their hydration gains. The climate-adjusted collagen tripeptide trial ran 12 weeks, and the oral hyaluronate trial ran three months. Anything promising a change in a fortnight is not describing the evidence.</p>
+        </details>
+        <details>
+          <summary>Can dry skin be a sign of something medical?</summary>
+          <p>Yes. Marked or sudden dryness can accompany thyroid disease, diabetes and chronic kidney disease, and lifelong scaly skin can point to an inherited condition such as ichthyosis. See a doctor if the dryness is severe, widespread, does not respond to two to three weeks of good moisturising, or comes with fatigue, weight change, increased thirst or passing more urine.</p>
+        </details>
+      </div>
+
+      <section class="jr-sources">
+        <h2>Sources</h2>
+        <ol>
+          <li>Park et al. "Effects of winter indoor environment on the skin: Unveiling skin condition changes in Korea." <em>Skin Research and Technology</em>, 2023. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=winter+indoor+environment+skin+condition+Korea+TEWL" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Sun Q, Wu J, Qian G, Cheng H. "Effectiveness of Dietary Supplement for Skin Moisturizing in Healthy Adults: A Systematic Review and Meta-Analysis of Randomized Controlled Trials." <em>Frontiers in Nutrition</em>, 2022;9:895192. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=effectiveness+dietary+supplement+skin+moisturizing+systematic+review+meta-analysis" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Tak et al. "Effect of Collagen Tripeptide and Adjusting for Climate Change on Skin Hydration in Middle-Aged Women: A Randomized, Double-Blind, Placebo-Controlled Trial." <em>Frontiers in Medicine</em>, 2021. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=collagen+tripeptide+adjusting+climate+change+skin+hydration+middle-aged+women" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Myung &amp; Park. "Effects of Collagen Supplements on Skin Aging: A Systematic Review and Meta-Analysis of Randomized Controlled Trials." <em>The American Journal of Medicine</em>, 2025. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=effects+of+collagen+supplements+on+skin+aging+systematic+review+meta-analysis+funding" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Doleckova et al. "Oral sodium hyaluronate improves skin hydration, barrier function and signs of aging: a randomized, double-blind, placebo-controlled trial in 150 healthy adults." <em>Scientific Reports</em>, 2025. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=oral+sodium+hyaluronate+skin+hydration+barrier+function+randomized" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Oral intake of milk ceramides improves skin hydration, elasticity, and wrinkles around the eyes: A 12-week, randomized, double-blind, placebo-controlled trial." <em>Journal of Functional Foods</em>, 2024. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=oral+intake+milk+ceramides+skin+hydration+elasticity+randomized" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Efficacy and Safety of Oral Administration of Wine Lees Extract-Derived Ceramides and Glucosylceramides in Enhancing Skin Barrier Function: A Randomized, Double-Blind, Placebo-Controlled Study." 2024. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=wine+lees+extract+ceramides+glucosylceramides+skin+barrier+randomized" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Asserin et al. "The effect of oral collagen peptide supplementation on skin moisture and the dermal collagen network." <em>Journal of Cosmetic Dermatology</em>, 2015. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=oral+collagen+peptide+supplementation+skin+moisture+dermal+collagen+network" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Singh, Chatterjee, Grewal, Verma. "Incidence and care of environmental dermatoses in the high-altitude region of Ladakh, India." <em>Indian Journal of Dermatology</em>, 2013;58(2):107-112. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=environmental+dermatoses+high-altitude+Ladakh+India" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Molecular characterization of xerosis cutis: A systematic review." 2021. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=molecular+characterization+of+xerosis+cutis+systematic+review" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Miyanaga &amp; Uchiyama. "Oral Supplementation of Collagen Peptides Improves Skin Hydration by Increasing the Natural Moisturizing Factor Content in the Stratum Corneum." <em>Skin Pharmacology and Physiology</em>, 2021. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=oral+supplementation+collagen+peptides+natural+moisturizing+factor+stratum+corneum" target="_blank" rel="noopener nofollow">PubMed</a></li>
+        </ol>
+      </section>
+
+      <aside class="jr-author" id="author-bio">
+        {%- if settings.founder_2_image != blank -%}
+          <img src="{{ settings.founder_2_image | image_url: width: 168 }}" alt="Dr Raashi Mehta" width="84" height="84" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">RM</span>
+        {%- endif -%}
+        <div>
+          <p class="jr-author-eyebrow">About the author</p>
+          <h2>Dr Raashi Mehta</h2>
+          <p class="jr-author-role">Dermatologist · Co-founder, Dr Collagen</p>
+          <p>Winter fills my OPD with people who have changed nothing about their routine and cannot understand why their legs itch. The consultation that helps most is usually the dullest one: which product, on which part of the body, how soon after the bath, and how hot that bath is. Very little of it involves buying something new.</p>
+          <p>She writes the Skin Science section of the Journal. <a href="/pages/our-story">Read the founders' story →</a></p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+  <div class="jr-wrap jr-wrap--wide">
+    <section class="jr-related">
+      <h2>Keep reading</h2>
+      <div class="jr-related-grid">
+        <a class="jr-related-card" href="/pages/oral-hyaluronic-acid">
+          <p class="jr-related-cat">Skin Science</p>
+          <h3>Oral Hyaluronic Acid: Does Swallowing It Help Your Skin?</h3>
+          <p class="jr-related-dek">The dose arithmetic behind the hydration claim, and where 100mg sits.</p>
+        </a>
+        <a class="jr-related-card" href="/pages/collagen-for-skin">
+          <p class="jr-related-cat">Skin Science</p>
+          <h3>Collagen for Skin: What the Evidence Actually Shows</h3>
+          <p class="jr-related-dek">Every skin endpoint the trials measured, including the ones that failed.</p>
+        </a>
+        <a class="jr-related-card" href="/pages/winter-joint-pain">
+          <p class="jr-related-cat">Joint Health</p>
+          <h3>Winter Joint Pain: Why Does Cold Weather Make It Worse?</h3>
+          <p class="jr-related-dek">The other thing the cold does, and what the evidence actually shows.</p>
+        </a>
+      </div>
+    </section>
+  </div>
+</article>
+
+{% comment %} ─── Structured data: Article + Breadcrumb + FAQ ─────────────── {% endcomment %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Winter Dry Skin: Why Does It Happen and What Actually Helps?",
+      "description": "Winter dry skin explained: why cold air and indoor heating raise water loss from the skin, which fixes have been tested, and where an oral collagen dose honestly sits.",
+      "image": "{{ 'collabloom-bottle.png' | asset_url | prepend: 'https:' }}",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "inLanguage": "en",
+      "articleSection": "Skin Science",
+      "keywords": "winter dry skin, why does my skin get dry in winter, dry flaky skin winter, skin barrier winter, does collagen help dry skin, winter skin care India",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ shop.url }}/pages/winter-dry-skin" },
+      "author": {
+        "@type": "Person",
+        "name": "Dr Raashi Mehta",
+        "jobTitle": "Dermatologist",
+        "description": "Dermatologist and co-founder of Dr Collagen, writing the Journal's Skin Science section",
+        "url": "{{ shop.url }}/pages/our-story"
+      },
+      "publisher": { "@type": "Organization", "name": "{{ shop.name }}", "url": "{{ shop.url }}" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ shop.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Journal", "item": "{{ shop.url }}/pages/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Winter Dry Skin" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Will drinking more water fix winter dry skin?", "acceptedAnswer": { "@type": "Answer", "text": "Not on its own. Water is leaving through the surface because the air is dry and the barrier is leaking, so the measured fix is what you hold in with a moisturiser, not what you drink. Stay normally hydrated, but do not expect a second litre to change a flaking shin." } },
+        { "@type": "Question", "name": "Does collagen actually help dry skin, or is that just marketing?", "acceptedAnswer": { "@type": "Answer", "text": "There is real evidence and it is modest. A 2022 review in Frontiers in Nutrition pooled 10 trials in 609 people and found a standardised mean difference of +0.77 for skin hydration against placebo. A 2025 meta-analysis of 23 trials in The American Journal of Medicine found no effect once industry-funded studies were set aside, so treat it as a small possible gain, not a certainty." } },
+        { "@type": "Question", "name": "Why is my face fine but my shins and arms are flaking?", "acceptedAnswer": { "@type": "Answer", "text": "Because the face is better defended. In the 2023 Skin Research and Technology study, facial hydration and water loss held steady in a heated room while forearm hydration fell and water loss rose significantly, which the authors put down to a healthy barrier and adequate sebum. The face also has more oil glands and is moisturised daily, while shins get nothing." } },
+        { "@type": "Question", "name": "Is 30mg of oral ceramides enough to repair the barrier?", "acceptedAnswer": { "@type": "Answer", "text": "Probably not by itself. The best-characterised trial used 600mg a day of milk ceramides for 12 weeks, and a smaller trial used 100mg a day. Collabloom contains 30mg, which is below the doses that can be verified, so it is a minor contributor rather than the reason to take the product." } },
+        { "@type": "Question", "name": "How long before an oral dose changes dry skin?", "acceptedAnswer": { "@type": "Answer", "text": "Allow 8 to 12 weeks, because that is where the trials measured their hydration gains. The climate-adjusted collagen tripeptide trial ran 12 weeks, and the oral hyaluronate trial ran three months. Anything promising a change in a fortnight is not describing the evidence." } },
+        { "@type": "Question", "name": "Can dry skin be a sign of something medical?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Marked or sudden dryness can accompany thyroid disease, diabetes and chronic kidney disease, and lifelong scaly skin can point to an inherited condition such as ichthyosis. See a doctor if the dryness is severe, widespread, does not respond to two to three weeks of good moisturising, or comes with fatigue, weight change, increased thirst or passing more urine." } }
+      ]
+    }
+  ]
+}
+</script>
