@@ -1,0 +1,338 @@
+{% comment %}
+  JOURNAL ARTICLE — /pages/premature-grey-hair
+  Primary keyword ...... premature grey hair
+  Secondary ............ why is my hair greying at 25, can grey hair be reversed,
+                         vitamin B12 and grey hair, premature greying causes
+  Product ............... Collabloom
+  Author ................ Dr Raashi Mehta (skin)
+  Published ............. 2026-12-11   Updated: 2026-12-11
+  Title tag / meta description live in layout/theme.liquid (dc_seo block).
+{% endcomment %}
+
+{% render 'journal-styles' %}
+
+<article class="jr">
+  <div class="jr-wrap">
+
+    <nav class="jr-crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> &nbsp;/&nbsp;
+      <a href="/pages/blog">Journal</a> &nbsp;/&nbsp;
+      <span aria-current="page">Premature Grey Hair</span>
+    </nav>
+
+    <header>
+      <p class="jr-eyebrow">Skin Science</p>
+      <h1 class="jr-h1">Premature Grey Hair: Why So Early, and Can It Be Reversed?</h1>
+      <p class="jr-standfirst">Almost every page on this question either sells you a pill or tells you to rub onion juice on your scalp. Here is what the Indian studies actually measured, which four tests are worth doing, and the honest answer on whether colour comes back.</p>
+
+      <div class="jr-byline">
+        {%- if settings.founder_2_image != blank -%}
+          <img src="{{ settings.founder_2_image | image_url: width: 92 }}" alt="Dr Raashi Mehta, Dermatologist at Dr Collagen" width="46" height="46" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">RM</span>
+        {%- endif -%}
+        <div class="jr-byline-txt">
+          <div class="jr-byline-name"><a href="#author-bio">Dr Raashi Mehta</a> · Dermatologist</div>
+          <div class="jr-byline-meta">
+            Published <time datetime="2026-12-11">11 December 2026</time>
+            &nbsp;·&nbsp; Updated <time datetime="2026-12-11">11 December 2026</time>
+            &nbsp;·&nbsp; 9 min read
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="jr-hero jr-hero--skin">
+      <img src="{{ 'collabloom-bottle.png' | asset_url }}"
+           alt="Collabloom marine collagen shot, discussed in an article on premature grey hair and the deficiencies worth testing"
+           width="420" height="560" loading="eager" fetchpriority="high">
+    </div>
+
+    <div class="jr-answer">
+      <h2>The short answer</h2>
+      <p><strong>Premature grey hair is mostly genetic, and no supplement has been shown to reliably reverse it.</strong> The deficiency with the most consistent evidence behind it is vitamin B12; low ferritin and low vitamin D turn up in some Indian studies and not in others. Correcting a real, measured deficiency sometimes helps. Collagen does nothing for pigment.</p>
+      <ul>
+        <li><strong>The threshold:</strong> greying before about 25 is the figure usually used for Asian hair, though a 2024 Indian review states plainly that no well-defined Asian cut-off exists.</li>
+        <li><strong>What raises the odds:</strong> family history first, then smoking — adjusted odds of 2.5 (95% CI 1.5–4.6) for greying before 30 in a 2013 study of 207 people.</li>
+        <li><strong>Worth testing:</strong> vitamin B12, serum ferritin, vitamin D and thyroid function. Four blood tests, not a hair-mineral panel.</li>
+        <li><strong>The honest limit:</strong> the two supplements with any repigmentation history, calcium pantothenate and PABA, carry low-grade recommendations, the colour was lost again when people stopped, and Collabloom contains no vitamin B12 at all.</li>
+      </ul>
+    </div>
+
+    <nav class="jr-toc" aria-label="Table of contents">
+      <h2>In this article</h2>
+      <ol>
+        <li><a href="#what-counts">What counts as premature grey hair?</a></li>
+        <li><a href="#why-early">Why is my hair greying so early?</a></li>
+        <li><a href="#reversed">Can premature grey hair be reversed?</a></li>
+        <li><a href="#tests">Which deficiencies are actually worth testing?</a></li>
+        <li><a href="#supplements">Do collagen, biotin or amla help grey hair?</a></li>
+        <li><a href="#doctor">When should you see a doctor?</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <div class="jr-prose">
+
+      <h2 id="what-counts">What counts as premature grey hair?</h2>
+      <p>For Indian hair, the figure most papers use is greying before the age of 25 — and you should know that the figure is softer than it sounds. The commonly cited split is before 20 in Caucasians, before 25 in Asians and before 30 in people of African descent, which a 2025 paper in <em>Healthcare</em> and a 2024 Saudi cross-sectional study both repeat. But the 2024 comprehensive review in the <em>Indian Dermatology Online Journal</em> says directly that there is no well-defined threshold for premature greying in the Asian population, and an older 2018 review gives cut-offs for Caucasian and African hair while offering none for Asian hair at all.</p>
+      <p>That matters for a practical reason. Reported prevalence swings with the definition a study chooses: the <em>Healthcare</em> paper cites 27.3% in a general population and 31.2% to 41.4% among medical students, and notes the variation across studies is driven by the ethnicity-dependent definition itself. So if you are 25 and counting silver strands, you may be just inside a line that different dermatologists draw in different places.</p>
+      <p>One strand at 22 is not a diagnosis. A visible temple patch at 22, a parent who greyed at the same age, or greying alongside fatigue and tingling is a different conversation — and the third of those is the one worth a blood test.</p>
+
+      <div class="jr-stats">
+        <div class="jr-stat">
+          <p class="jr-stat-num">2.5×</p>
+          <p class="jr-stat-lbl">Adjusted odds of greying before 30 among smokers, in a cross-sectional study of 207 people (95% CI 1.5–4.6)</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=smokers+hair+does+smoking+cause+premature+hair+graying" target="_blank" rel="noopener nofollow">Indian Dermatol Online J, 2013</a></p>
+        </div>
+        <div class="jr-stat">
+          <p class="jr-stat-num">27.3%</p>
+          <p class="jr-stat-lbl">Reported prevalence of premature greying in a general population — rising to 31–41% in student groups, depending on the cut-off used</p>
+          <p class="jr-stat-src"><a href="https://www.mdpi.com/2227-9032/13/10/1185" target="_blank" rel="noopener nofollow">Healthcare, 2025</a></p>
+        </div>
+        <div class="jr-stat">
+          <p class="jr-stat-num">50% vs 30%</p>
+          <p class="jr-stat-lbl">Premature greying in 790 Indian men under 40 with coronary artery disease, against 1,270 healthy controls — an association, not a cause</p>
+          <p class="jr-stat-src"><a href="https://www.sciencedaily.com/releases/2017/11/171130085855.htm" target="_blank" rel="noopener nofollow">Cardiological Society of India, 2017</a></p>
+        </div>
+      </div>
+
+      <h2 id="why-early">Why is my hair greying so early?</h2>
+      <p>Genetics decides most of it, and everything else is a modifier. If a parent greyed early, you probably will too — that is the single most reliable predictor in the literature, and no amount of diet correction overrides it.</p>
+      <p>The mechanism underneath is oxidative. The 2025 review by Desai and colleagues in the <em>International Journal of Dermatology</em> traces how antioxidant defences in the follicle weaken over time, letting reactive oxygen species accumulate and damage the melanocytes that make pigment. Once a follicle stops producing melanin, the strand it grows is white; the pigment is not sitting there faded, it is absent.</p>
+      <p>Three modifiers have usable evidence:</p>
+      <ol>
+        <li><strong>Smoking.</strong> The clearest one. The 2013 <em>Indian Dermatology Online Journal</em> study of 207 participants found smokers made up 40.2% of the premature-greying group against 24.7% of the rest (P = 0.031), and smoking held up after adjustment at odds of 2.5. A 2015 <em>JAAD</em> study of young Korean men found a weaker signal — odds of 1.61 above five pack-years — and relied on questionnaires. Quitting will not re-colour a white strand, but the pro-oxidant argument for slowing further greying is the most defensible one on this list.</li>
+        <li><strong>Stress.</strong> Real, and more interesting than the headlines. Rosenberg and colleagues, writing in <em>eLife</em> in 2021, built a method to digitise colour along single human hairs and documented a strand that lost pigment during a high-stress period and regained it when the donor's stress fell. Their proposed mechanism was mitochondrial rather than stem-cell loss. This was a small number of donors with a computational model attached, so treat it as suggestive. It also runs against the 2020 <em>Nature</em> mouse work, where sympathetic-nerve activation permanently depleted melanocyte stem cells — irreversible in mice, apparently not always in people.</li>
+        <li><strong>Autoimmune and thyroid disease.</strong> The 2025 review singles out vitiligo, because melanocytes in vitiligo are unusually sensitive to oxidative stress. A North Indian retrospective series of 71 patients found hypothyroidism significantly associated with premature greying.</li>
+      </ol>
+      <p>What is not on the list: hard water, wearing a helmet, washing your hair daily, and plucking the ones you find. Follicles work independently of each other, so plucking one grey hair cannot recruit its neighbours — repeated plucking just risks damaging that follicle.</p>
+
+      <h2 id="reversed">Can premature grey hair be reversed?</h2>
+      <p>Usually no, and the exception is narrow: greying that is being driven by a correctable cause can sometimes reverse when that cause is corrected. Greying driven by genes and age does not.</p>
+      <p>The two supplements with any repigmentation history are calcium pantothenate and PABA, and the honest version of their record is unflattering. A 2025 review in <em>Actas Dermo-Sifiliográficas</em> treats them as low-grade recommendations, notes that hair returned to grey after supplementation stopped, and points out that no recent study supports their use. The reported effect sizes also disagree wildly between sources — one older account claims pigment restoration in 82% of patients on a PABA regimen within two to four months, while the review describes a trial in which only 6% of age-related cases showed marked repigmentation. When two figures that far apart are attached to the same intervention, the intervention is not established.</p>
+      <p>Catalase deserves a specific mention because it is the mechanism every onion-juice article leans on. The theory — that hydrogen peroxide accumulates in the follicle and catalase could break it down — is plausible biochemistry. It has not been turned into a treatment that works, and experts quoted on it describe catalase products as a long way from effective.</p>
+      <p>The 2025 narrative reviews converge on the same sentence: no current treatment provides a permanent solution for grey hair. Dye remains the only reliable way to change the colour of a strand that has already grown out — which the 2018 <em>International Journal of Trichology</em> review states as the main treatment modality for cosmetic concerns after nutritional correction.</p>
+
+      <div class="jr-quote">
+        {%- if settings.founder_2_image != blank -%}
+          <img src="{{ settings.founder_2_image | image_url: width: 112 }}" alt="Dr Raashi Mehta" width="56" height="56" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">RM</span>
+        {%- endif -%}
+        <div>
+          <blockquote>"The patients who improve on a collagen shot are almost always the ones who were under-eating protein and did not know it. The patients who do not improve are usually the ones whose parting has been widening for four years, and what they needed from me was a prescription and a ferritin test, not a supplement."</blockquote>
+          <cite><strong>Dr Raashi Mehta</strong> — Dermatologist, Co-founder of Dr Collagen</cite>
+        </div>
+      </div>
+
+      <h2 id="tests">Which deficiencies are actually worth testing?</h2>
+      <p>Four blood tests cover almost everything that is both plausible and correctable: vitamin B12, serum ferritin, vitamin D and thyroid function. The evidence behind them is not equal, and the Indian studies disagree with each other in ways the supplement ads never mention.</p>
+      <p>Vitamin B12 has the most consistent support. A case-control study at an Indian tertiary care centre reported significantly lower serum ferritin (P = 0.020), vitamin B12 (P = 0.012) and vitamin D3 (P = 0.043) in cases than controls. A North Indian retrospective analysis of 71 patients found low B12 and hypothyroidism significantly associated — but found no association with anaemia, serum ferritin or fasting glucose, which contradicts the ferritin finding above. A New Delhi case-control study of 52 patients reported lower average B12, folic acid and biotin in cases. And the 2016 study in the <em>International Journal of Trichology</em> of Indian patients under 25 linked greying to low ferritin, low B12 and low HDL-cholesterol, with its own authors writing that larger samples would be needed to define these associations conclusively.</p>
+      <p>Read that list honestly and B12 is the thread running through all of it, ferritin and vitamin D appear and disappear between studies, and every one of these is small and single-centre. None of them proves that topping up a normal level does anything.</p>
+
+      <div class="jr-table-scroll">
+        <table class="jr-table">
+          <thead><tr><th scope="col">Test</th><th scope="col">Why it is on the list</th><th scope="col">How strong the evidence is</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Vitamin B12</th><td>Lower in cases across four separate Indian studies</td><td>The most consistent association. Still observational</td></tr>
+            <tr><th scope="row">Serum ferritin</th><td>Significant in two Indian studies</td><td>Contradicted outright by the 71-case North Indian series</td></tr>
+            <tr><th scope="row">Vitamin D</th><td>Significant at P = 0.043 in one case-control study</td><td>Weak and inconsistent between studies</td></tr>
+            <tr><th scope="row">Thyroid (TSH)</th><td>Hypothyroidism significantly associated in the 71-case series</td><td>Worth doing anyway for the other symptoms it explains</td></tr>
+            <tr><th scope="row">Hair mineral analysis</th><td>Sold widely in India as a greying workup</td><td>No role here. Nothing in this literature rests on it</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>India adds one specific reason to start with B12. Estimates of deficiency among Indian vegetarians run very high — a figure of around 70% appears in one review of Indian data, a 2025 countrywide meta-analysis has been reported at 51% for inadequate levels in the general population, and a Pune study of self-identified vegetarian corporate employees found 14% deficient on a cut-off below 200 pg/ml. The numbers vary that much because the biomarker and cut-off vary. If you are vegetarian and greying early, B12 is a cheap test with a real prior probability behind it, and we go through the symptoms and the lab thresholds in <a href="/pages/vitamin-b12-deficiency-symptoms">vitamin B12 deficiency symptoms</a>.</p>
+      <p>If you are also shedding hair, the workup is the same four tests plus a haemoglobin — that is the argument in <a href="/pages/blood-tests-for-hair-fall">blood tests for hair fall</a>. Do not start iron on a hunch; start it on a ferritin result.</p>
+
+      <h2 id="supplements">Do collagen, biotin or amla help grey hair?</h2>
+      <p>No, and we sell collagen. There is no human trial of collagen supplementation with hair pigment as an endpoint — not a positive one, not a negative one, none. Grey hair is a melanin problem inside the follicle's melanocytes. Collagen is a structural protein, and 8,000mg of hydrolysed marine peptides has no proposed pathway to a melanocyte that anyone has tested.</p>
+      <p>Search the question and the entire first page is collagen sellers, with one American brand holding at least six near-identical posts on it. Read those posts closely and even they concede that evidence directly linking collagen supplementation to the reversal of grey hair is limited — then keep the headline anyway. An independent review puts it plainly: no conclusive evidence exists that any specific food or supplement reverses greying once it has occurred.</p>
+      <p>Biotin is the same story one step along. Its hair evidence is confined to genuine deficiency, and Collabloom carries <strong>45mcg</strong> of it — a co-factor amount, roughly a twentieth of the milligram doses sold as hair supplements, and nowhere near anything tested for pigment. The New Delhi study that found lower average biotin in greying patients was measuring blood levels, not testing a supplement.</p>
+      <p>On the home remedies: curry leaves have the thinnest-but-real claim, with one study suggesting the volatile oils may help prevent premature greying, and a dietitian's caveat that eating them is the plausible route rather than applying them. Onion juice has no peer-reviewed evidence for reversing greying at all, and a 2024 Indian fact-check rated the viral onion-and-mint claim false. Amla is traditional and, for greying specifically, anecdotal. None of them is dangerous. None of them is a treatment.</p>
+
+      <figure class="jr-figure jr-figure--slide">
+        <img src="{{ 'collabloom-slide-5.webp' | asset_url }}"
+             alt="Collabloom ingredient panel showing 8,000mg Japanese marine collagen, 250mg glutathione with 250mg vitamin C, 100mg hyaluronic acid with 30mg oral ceramides, 240mg Polypodium leucotomos and an antioxidant blend"
+             width="800" height="1000" loading="lazy">
+        <figcaption>The doses, printed. For a reader here the important line is the one that is not on the panel: there is no vitamin B12 in Collabloom. The nutrient with the most consistent association to premature greying is the one our formula does not contain.</figcaption>
+      </figure>
+
+      <p>Collabloom does carry a real antioxidant stack — 250mg glutathione with 250mg vitamin C from amla, 50mg pine bark, 50mg resveratrol, 10mg coenzyme Q10, 4mg vitamin E. Given that the mechanism of greying is oxidative, you can see the shape of an argument there, and we are not going to make it: not one of those ingredients has been tested against hair pigment in a human trial, at any dose. What the formula is actually for is skin hydration, tone and protein intake, and <a href="/pages/collagen-for-hair">collagen for hair</a> sets out how modest even that evidence is.</p>
+
+      <h2 id="doctor">When should you see a doctor?</h2>
+      <p>Most early greying needs reassurance and a mirror, not a clinic. Four situations are different:</p>
+      <ol>
+        <li><strong>Patchy white hair, or white hair inside a bald patch.</strong> That is not ordinary greying — it points towards vitiligo or alopecia areata, both of which need a dermatologist rather than a supplement.</li>
+        <li><strong>Greying before 20, or a rapid change over months.</strong> Worth a basic workup, including thyroid function.</li>
+        <li><strong>Greying alongside fatigue, tingling in the hands or feet, unsteadiness or a sore tongue.</strong> Those are B12-deficiency symptoms, and the neurological ones are the ones that matter. Test, do not guess.</li>
+        <li><strong>Men under 40 who greyed early: get your heart risk checked.</strong> The 2017 study presented at the Cardiological Society of India compared 790 men aged 40 or under with coronary artery disease against 1,270 healthy men. Premature greying was present in 50% against 30%, and after adjustment the association came out around 5.3 times — larger than the figure for obesity in the same study. The investigators and independent commentators were emphatic that this is an association in Indian men and not a demonstrated cause, and nobody is suggesting a statin for grey hair. It is a good reason to have your blood pressure, lipids and blood sugar checked, which is sensible at 35 regardless.</li>
+      </ol>
+
+      <a class="jr-product" href="/products/collabloom">
+        <img src="{{ 'collabloom-bottle.png' | asset_url }}" alt="Collabloom collagen shot" width="240" height="240" loading="lazy">
+        <div>
+          <p class="jr-product-eyebrow">For skin, hair and nails — not for pigment</p>
+          <h3>Collabloom</h3>
+          <p>8,000mg Japanese hydrolysed marine collagen per 30ml shot, with 250mg glutathione, 250mg vitamin C from amla, 100mg hyaluronic acid, 30mg oral ceramides, 240mg Polypodium leucotomos, 20mg niacinamide and 45mcg biotin. 35 kcal, sugar free, Wild Berry. No vitamin B12 — if that is what your blood test shows, you need B12, not this.</p>
+          <span class="jr-cta">See the full formula →</span>
+        </div>
+      </a>
+
+      <p class="jr-disclaimer">
+        This article is for general information and is not medical advice. Nutritional supplements
+        are not intended to diagnose, treat, cure or prevent any disease. If you are pregnant,
+        breastfeeding, taking prescription medication, or have a known fish or shellfish allergy,
+        speak to a qualified healthcare professional before starting supplementation.
+      </p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="jr-faq">
+        <details>
+          <summary>At what age is grey hair considered premature?</summary>
+          <p>The figure usually quoted for Asian hair is before 25, with before 20 for Caucasian hair and before 30 for African hair. A 2024 review in the Indian Dermatology Online Journal states that there is no well-defined threshold for the Asian population, and an older review gives no Asian cut-off at all. Reported prevalence shifts with whichever definition a study picks.</p>
+        </details>
+        <details>
+          <summary>Can grey hair turn black again?</summary>
+          <p>A strand that has already grown out white will not re-pigment, and no treatment reliably restores colour. The narrow exception is greying driven by a correctable cause, such as a genuine deficiency or an untreated thyroid problem, which can sometimes improve when that cause is treated. A 2021 eLife study did document individual human hairs regaining pigment when life stress fell, but in a small number of donors.</p>
+        </details>
+        <details>
+          <summary>Does vitamin B12 deficiency cause grey hair?</summary>
+          <p>Low B12 is the most consistent association in the literature, found in Indian case-control studies at a tertiary care centre, in New Delhi and in a North Indian series of 71 patients. Association is not causation, and all of these studies are small and single-centre. B12 is still the first test worth doing, especially if you are vegetarian.</p>
+        </details>
+        <details>
+          <summary>Does plucking a grey hair cause more grey hairs to grow?</summary>
+          <p>No. Each follicle works independently, so what you do to one does not change its neighbours, and dermatologists agree there is no evidence for the myth. Greys do cluster, which is why finding one makes you notice others nearby. Plucking repeatedly is still a bad idea because it can damage the follicle.</p>
+        </details>
+        <details>
+          <summary>Do collagen supplements help grey hair?</summary>
+          <p>No trial has ever tested collagen against hair pigment, so there is no evidence either way, and the mechanism does not fit: greying is a melanin problem in the follicle's melanocytes, not a structural protein problem. Collabloom contains no vitamin B12, which is the nutrient with the most support in this literature. Buy collagen for skin hydration and protein intake, not for colour.</p>
+        </details>
+        <details>
+          <summary>Does stress cause grey hair permanently?</summary>
+          <p>Not necessarily. A 2021 eLife study mapped colour along single human hairs and found pigment loss during high stress that reversed when stress fell, proposing a mitochondrial mechanism. That contrasts with 2020 Nature mouse work in which stress permanently depleted melanocyte stem cells. The human evidence is small and suggestive rather than settled.</p>
+        </details>
+        <details>
+          <summary>Do amla, onion juice or curry leaves reverse greying?</summary>
+          <p>There is no peer-reviewed evidence that onion juice reverses greying, and a 2024 Indian fact-check rated the viral onion-and-mint claim false. Curry leaves have one study suggesting their volatile oils may help prevent premature greying, with the plausible route being eating them rather than applying them. Amla use for greying is anecdotal. None of these is harmful, and none is a treatment.</p>
+        </details>
+        <details>
+          <summary>Does smoking make hair go grey faster?</summary>
+          <p>The evidence points that way. A 2013 study of 207 people in the Indian Dermatology Online Journal found smokers were 40.2% of the premature-greying group against 24.7% of the rest, with adjusted odds of 2.5 for greying before 30. A 2015 JAAD study of young Korean men found a weaker association of 1.61 above five pack-years. Quitting will not change a strand that is already white.</p>
+        </details>
+      </div>
+
+      <section class="jr-sources">
+        <h2>Sources</h2>
+        <ol>
+          <li>Desai et al. "Premature hair graying: a multifaceted phenomenon." <em>International Journal of Dermatology</em>, 2025. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=premature+hair+graying+multifaceted+phenomenon" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Poonia &amp; Bhalla. "Premature Graying of Hair: A Comprehensive Review and Recent Insights." <em>Indian Dermatology Online Journal</em>, 2024;15(5):721–731. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=premature+graying+of+hair+comprehensive+review+recent+insights" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Chakrabarty et al. "Factors Associated with Premature Hair Graying in a Young Indian Population." <em>International Journal of Trichology</em>, 2016;8(1):11–14. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=factors+associated+with+premature+hair+graying+young+indian+population" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Sonthalia &amp; Priya. "Demographic Characteristics and Association of Serum Vitamin B12, Ferritin and Thyroid Function with Premature Canities in Indian Patients." Retrospective analysis of 71 cases, North India. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=premature+canities+vitamin+B12+ferritin+thyroid+indian+patients" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"A Demographic and Biochemical Profile of Patients with Premature Graying of Hair (Canities) at a Tertiary Care Centre: A Case–Control Study." <em>Indian Dermatology Online Journal</em>. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=demographic+biochemical+profile+premature+graying+canities+tertiary+care+case+control" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Zayed et al. "Smokers' hair: Does smoking cause premature hair graying?" <em>Indian Dermatology Online Journal</em>, 2013. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=smokers+hair+does+smoking+cause+premature+hair+graying" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Association of premature hair graying with family history, smoking, and obesity: a cross-sectional study." <em>Journal of the American Academy of Dermatology</em>, 2015. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=association+premature+hair+graying+family+history+smoking+obesity+cross+sectional" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Rosenberg et al. "Quantitative mapping of human hair greying and reversal in relation to life stress." <em>eLife</em>, 2021. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=quantitative+mapping+human+hair+greying+reversal+life+stress" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Zhang et al. "Hyperactivation of sympathetic nerves drives depletion of melanocyte stem cells." <em>Nature</em>, 2020. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=hyperactivation+sympathetic+nerves+depletion+melanocyte+stem+cells" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Hair Graying Update and Review." <em>Actas Dermo-Sifiliográficas</em>, 2025 — on calcium pantothenate, PABA and catalase. <a href="https://www.actasdermo.org/en-hair-graying-update-review-articulo-S0001731025008403" target="_blank" rel="noopener nofollow">actasdermo.org</a></li>
+          <li>"Premature Graying of Hair: Review with Updates." <em>International Journal of Trichology</em>, 2018 — on cut-offs and on dye as the main cosmetic modality. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=premature+graying+of+hair+review+with+updates" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Prevalence and ethnicity-dependent cut-offs. <em>Healthcare</em>, 2025;13(10):1185. <a href="https://www.mdpi.com/2227-9032/13/10/1185" target="_blank" rel="noopener nofollow">mdpi.com</a></li>
+          <li>"Male-pattern baldness and premature graying associated with risk of early heart disease" — 790 men with CAD against 1,270 controls, presented at the 69th Annual Conference of the Cardiological Society of India, 2017. <a href="https://www.sciencedaily.com/releases/2017/11/171130085855.htm" target="_blank" rel="noopener nofollow">ScienceDaily</a></li>
+          <li>"Fact Check: Can an onion-mint mixture reverse hair greying?" <em>NewsMeter</em>, 2024. <a href="https://newsmeter.in/fact-check/can-onion-mint-mixture-reverse-hair-greying-725404" target="_blank" rel="noopener nofollow">newsmeter.in</a></li>
+          <li>Vitamin B12 status in Indian vegetarians. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=vitamin+B12+deficiency+prevalence+india+vegetarians" target="_blank" rel="noopener nofollow">PubMed</a></li>
+        </ol>
+      </section>
+
+      <aside class="jr-author" id="author-bio">
+        {%- if settings.founder_2_image != blank -%}
+          <img src="{{ settings.founder_2_image | image_url: width: 168 }}" alt="Dr Raashi Mehta" width="84" height="84" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">RM</span>
+        {%- endif -%}
+        <div>
+          <p class="jr-author-eyebrow">About the author</p>
+          <h2>Dr Raashi Mehta</h2>
+          <p class="jr-author-role">Dermatologist · Co-founder, Dr Collagen</p>
+          <p>Early greying walks into a dermatology OPD as a cosmetic complaint and leaves, often enough, with a blood test request. The patients who get something useful out of the visit are the ones whose B12 or thyroid turns out to be genuinely low — and the ones who are simply reproducing their father's timeline deserve to be told that, rather than sold a course of something.</p>
+          <p>Dr Raashi Mehta writes the Skin Science section of the Journal. <a href="/pages/our-story">Read the founders' story →</a></p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+  <div class="jr-wrap jr-wrap--wide">
+    <section class="jr-related">
+      <h2>Keep reading</h2>
+      <div class="jr-related-grid">
+        <a class="jr-related-card" href="/pages/vitamin-b12-deficiency-symptoms">
+          <p class="jr-related-cat">Joint Health</p>
+          <h3>Vitamin B12 Deficiency Symptoms: Which Ones Are Really B12?</h3>
+          <p class="jr-related-dek">The symptoms that matter, the lab cut-offs, and the dose that corrects it.</p>
+        </a>
+        <a class="jr-related-card" href="/pages/blood-tests-for-hair-fall">
+          <p class="jr-related-cat">Skin Science</p>
+          <h3>Blood Tests for Hair Fall: What to Check Before You Buy Supplements</h3>
+          <p class="jr-related-dek">Ferritin, haemoglobin, vitamin D and thyroid — get the bloods first.</p>
+        </a>
+        <a class="jr-related-card" href="/pages/collagen-for-hair">
+          <p class="jr-related-cat">Skin Science</p>
+          <h3>Collagen for Hair: What It Can and Cannot Do</h3>
+          <p class="jr-related-dek">How modest the hair evidence actually is, reviews included.</p>
+        </a>
+      </div>
+    </section>
+  </div>
+</article>
+
+{% comment %} ─── Structured data: Article + Breadcrumb + FAQ ─────────────── {% endcomment %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Premature Grey Hair: Why So Early, and Can It Be Reversed?",
+      "description": "Premature grey hair before 25 is mostly genetic and no supplement reliably reverses it. What the Indian studies on B12, ferritin and thyroid actually found, and the four tests worth doing.",
+      "image": "{{ 'collabloom-bottle.png' | asset_url | prepend: 'https:' }}",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "inLanguage": "en",
+      "articleSection": "Skin Science",
+      "keywords": "premature grey hair, premature greying, why is my hair greying at 25, can grey hair be reversed, vitamin B12 grey hair, grey hair causes",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ shop.url }}/pages/premature-grey-hair" },
+      "author": {
+        "@type": "Person",
+        "name": "Dr Raashi Mehta",
+        "jobTitle": "Dermatologist",
+        "description": "Dermatologist and co-founder of Dr Collagen, writing the Journal's Skin Science section.",
+        "url": "{{ shop.url }}/pages/our-story"
+      },
+      "publisher": { "@type": "Organization", "name": "{{ shop.name }}", "url": "{{ shop.url }}" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ shop.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Journal", "item": "{{ shop.url }}/pages/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Premature Grey Hair" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "At what age is grey hair considered premature?", "acceptedAnswer": { "@type": "Answer", "text": "The figure usually quoted for Asian hair is before 25, with before 20 for Caucasian hair and before 30 for African hair. A 2024 review in the Indian Dermatology Online Journal states that there is no well-defined threshold for the Asian population, and an older review gives no Asian cut-off at all. Reported prevalence shifts with whichever definition a study picks." } },
+        { "@type": "Question", "name": "Can grey hair turn black again?", "acceptedAnswer": { "@type": "Answer", "text": "A strand that has already grown out white will not re-pigment, and no treatment reliably restores colour. The narrow exception is greying driven by a correctable cause, such as a genuine deficiency or an untreated thyroid problem, which can sometimes improve when that cause is treated. A 2021 eLife study did document individual human hairs regaining pigment when life stress fell, but in a small number of donors." } },
+        { "@type": "Question", "name": "Does vitamin B12 deficiency cause grey hair?", "acceptedAnswer": { "@type": "Answer", "text": "Low B12 is the most consistent association in the literature, found in Indian case-control studies at a tertiary care centre, in New Delhi and in a North Indian series of 71 patients. Association is not causation, and all of these studies are small and single-centre. B12 is still the first test worth doing, especially if you are vegetarian." } },
+        { "@type": "Question", "name": "Does plucking a grey hair cause more grey hairs to grow?", "acceptedAnswer": { "@type": "Answer", "text": "No. Each follicle works independently, so what you do to one does not change its neighbours, and dermatologists agree there is no evidence for the myth. Greys do cluster, which is why finding one makes you notice others nearby. Plucking repeatedly is still a bad idea because it can damage the follicle." } },
+        { "@type": "Question", "name": "Do collagen supplements help grey hair?", "acceptedAnswer": { "@type": "Answer", "text": "No trial has ever tested collagen against hair pigment, so there is no evidence either way, and the mechanism does not fit: greying is a melanin problem in the follicle's melanocytes, not a structural protein problem. Collabloom contains no vitamin B12, which is the nutrient with the most support in this literature. Buy collagen for skin hydration and protein intake, not for colour." } },
+        { "@type": "Question", "name": "Does stress cause grey hair permanently?", "acceptedAnswer": { "@type": "Answer", "text": "Not necessarily. A 2021 eLife study mapped colour along single human hairs and found pigment loss during high stress that reversed when stress fell, proposing a mitochondrial mechanism. That contrasts with 2020 Nature mouse work in which stress permanently depleted melanocyte stem cells. The human evidence is small and suggestive rather than settled." } },
+        { "@type": "Question", "name": "Do amla, onion juice or curry leaves reverse greying?", "acceptedAnswer": { "@type": "Answer", "text": "There is no peer-reviewed evidence that onion juice reverses greying, and a 2024 Indian fact-check rated the viral onion-and-mint claim false. Curry leaves have one study suggesting their volatile oils may help prevent premature greying, with the plausible route being eating them rather than applying them. Amla use for greying is anecdotal. None of these is harmful, and none is a treatment." } },
+        { "@type": "Question", "name": "Does smoking make hair go grey faster?", "acceptedAnswer": { "@type": "Answer", "text": "The evidence points that way. A 2013 study of 207 people in the Indian Dermatology Online Journal found smokers were 40.2% of the premature-greying group against 24.7% of the rest, with adjusted odds of 2.5 for greying before 30. A 2015 JAAD study of young Korean men found a weaker association of 1.61 above five pack-years. Quitting will not change a strand that is already white." } }
+      ]
+    }
+  ]
+}
+</script>
