@@ -1,0 +1,341 @@
+{% comment %}
+  JOURNAL ARTICLE — /pages/melasma
+  Primary keyword ...... melasma
+  Secondary ............ melasma treatment, brown patches on cheeks, pigmentation on face,
+                         melasma in Indian skin, does melasma go away, melasma sunscreen
+  Product ............... Collabloom
+  Author ................ Dr Raashi Mehta (skin)
+  Published ............. 2026-12-15   Updated: 2026-12-15
+  Title tag / meta description live in layout/theme.liquid (dc_seo block).
+{% endcomment %}
+
+{% render 'journal-styles' %}
+
+<article class="jr">
+  <div class="jr-wrap">
+
+    <nav class="jr-crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> &nbsp;/&nbsp;
+      <a href="/pages/blog">Journal</a> &nbsp;/&nbsp;
+      <span aria-current="page">Melasma</span>
+    </nav>
+
+    <header>
+      <p class="jr-eyebrow">Skin Science</p>
+      <h1 class="jr-h1">Melasma: Why Do the Brown Patches Keep Coming Back?</h1>
+      <p class="jr-standfirst">You clear the patches on your cheeks, stop the cream, and within a few months they are back in exactly the same shape. That is not a failure of the treatment — it is what melasma does. Here is what the trials show about controlling it, and the one cream sold across India that makes it permanently worse.</p>
+
+      <div class="jr-byline">
+        {%- if settings.founder_2_image != blank -%}
+          <img src="{{ settings.founder_2_image | image_url: width: 92 }}" alt="Dr Raashi Mehta, Dermatologist at Dr Collagen" width="46" height="46" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">RM</span>
+        {%- endif -%}
+        <div class="jr-byline-txt">
+          <div class="jr-byline-name"><a href="#author-bio">Dr Raashi Mehta</a> · Dermatologist</div>
+          <div class="jr-byline-meta">
+            Published <time datetime="2026-12-15">15 December 2026</time>
+            &nbsp;·&nbsp; Updated <time datetime="2026-12-15">15 December 2026</time>
+            &nbsp;·&nbsp; 9 min read
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="jr-hero jr-hero--skin">
+      <img src="{{ 'collabloom-bottle.png' | asset_url }}"
+           alt="Collabloom marine collagen shot, in an article on why melasma keeps returning and what actually treats it"
+           width="420" height="560" loading="eager" fetchpriority="high">
+    </div>
+
+    <div class="jr-answer">
+      <h2>The short answer</h2>
+      <p><strong>Melasma is a chronic, relapsing pigment disorder, so treatment controls it rather than cures it.</strong> Daily broad-spectrum sunscreen is the foundation and a prescription triple-combination cream is first-line; in 561 patients given oral tranexamic acid, 89.7% improved but 27.2% of those relapsed.</p>
+      <ul>
+        <li><strong>It dominates Indian pigment clinics:</strong> melasma was the most frequently seen pigmentary disorder in a 2026 Pigmentary Disorders Society expert panel, at a mean 32% of the pigmentary cases Indian dermatologists see (<em>International Journal of Dermatology</em>).</li>
+        <li><strong>Sunscreen is part of the treatment, not just prevention:</strong> in 68 melasma patients all using 4% hydroquinone, the arm whose SPF 50+ also blocked visible light with iron oxides improved more (<em>Photodermatology, Photoimmunology &amp; Photomedicine</em>, 2014).</li>
+        <li><strong>The prescription cream beats single agents:</strong> 64.2% of Asian patients on fluocinolone, hydroquinone and tretinoin together were at "none" or "mild" severity by week 8, against 39.4% on 4% hydroquinone alone (<em>British Journal of Dermatology</em>, 2008).</li>
+        <li><strong>Honest limitation:</strong> no supplement treats melasma. Collabloom's 250mg glutathione lost a head-to-head against oral tranexamic acid in 96 Indian patients, and its 240mg of Polypodium leucotomos is a quarter of the dose used in the one melasma trial of that extract.</li>
+      </ul>
+    </div>
+
+    <nav class="jr-toc" aria-label="Table of contents">
+      <h2>In this article</h2>
+      <ol>
+        <li><a href="#what">What is melasma, and is it the same as other dark patches?</a></li>
+        <li><a href="#why-returns">Why does melasma keep coming back?</a></li>
+        <li><a href="#triggers">What triggers melasma in Indian skin?</a></li>
+        <li><a href="#treatment">What actually treats melasma?</a></li>
+        <li><a href="#sunscreen">Which sunscreen works for melasma?</a></li>
+        <li><a href="#steroid">The cream that makes melasma worse</a></li>
+        <li><a href="#supplements">Can a supplement help melasma?</a></li>
+        <li><a href="#doctor">When to see a doctor</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <div class="jr-prose">
+
+      <h2 id="what">What is melasma, and is it the same as other dark patches?</h2>
+      <p>No — and the distinction decides your treatment. Melasma is symmetrical brown to grey-brown pigmentation, usually across the cheekbones, forehead, upper lip and bridge of the nose, driven by pigment cells that have become overactive rather than by a mark left behind after something healed.</p>
+      <p>That is what separates it from post-inflammatory hyperpigmentation, the dark mark left by an acne spot or an injury, which fades on its own over months because nothing is still driving it. Melasma has something still driving it. Harvard Health describes the underlying problem as cells becoming hyperactive and producing too much pigment in particular areas, and Mayo Clinic classes melasma as a chronic condition that can return after treatment.</p>
+      <p>Two practical consequences follow. A treatment that fades the visible pigment has not switched off the cells making it. And dark circles under the eyes are usually a different problem again — often shadow or thin skin rather than pigment — which is <a href="/pages/collagen-for-dark-circles">worth separating before you treat anything</a>.</p>
+
+      <div class="jr-stats">
+        <div class="jr-stat">
+          <p class="jr-stat-num">32%</p>
+          <p class="jr-stat-lbl">Mean share of pigmentary-disorder cases that are melasma, in an Indian expert Delphi panel</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=expert+consensus+management+hyperpigmentation+disorders+India+modified+Delphi+Pigmentary+Disorders+Society" target="_blank" rel="noopener nofollow">International Journal of Dermatology, 2026</a></p>
+        </div>
+        <div class="jr-stat">
+          <p class="jr-stat-num">49%</p>
+          <p class="jr-stat-lbl">Fall in melasma severity score after 3 months of oral tranexamic acid, against 18% on placebo</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=randomized+placebo-controlled+double-blind+oral+tranexamic+acid+moderate-to-severe+melasma" target="_blank" rel="noopener nofollow">J Am Acad Dermatol, 2018</a></p>
+        </div>
+        <div class="jr-stat">
+          <p class="jr-stat-num">90.5%</p>
+          <p class="jr-stat-lbl">Of Indian patients misusing topical steroids on the face who had a side effect, across 12 centres</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=topical+corticosteroid+abuse+on+the+face+prospective+multicenter+study+dermatology+outpatients" target="_blank" rel="noopener nofollow">Indian J Dermatol Venereol Leprol, 2011</a></p>
+        </div>
+      </div>
+
+      <h2 id="why-returns">Why does melasma keep coming back?</h2>
+      <p>Because every treatment we have removes pigment that has already been made, and none of them permanently switches off the cells that make it. Stop the treatment, leave the triggers in place, and the same cells produce the same pattern again.</p>
+      <p>The numbers are consistent about this. In a retrospective series of 561 patients treated with oral tranexamic acid at a tertiary centre in Singapore, 503 improved — but 27.2% of those who improved relapsed. Mayo Clinic notes that intense pulsed light can improve melasma in the short term with relapse often seen within three months. An Indian expert consensus on oral tranexamic acid opens by stating plainly that treatment is often incomplete and recurrence is high, and that many melasma patients are not satisfied with their outcomes.</p>
+      <p>This is the single most useful thing to know before you start. The goal a dermatologist is working towards is control with maintenance, not a cure — in much the same way that <a href="/pages/collagen-for-skin">most skin claims are about shifting a measurement, not fixing a structure</a>. Mixed-type melasma, the kind most common in Indian patients, is generally discussed as a six to twelve month commitment followed by indefinite maintenance.</p>
+
+      <h2 id="triggers">What triggers melasma in Indian skin?</h2>
+      <p>Sun first, hormones second, genetics underneath both. Mayo Clinic names ultraviolet light as the most common trigger, and lists pregnancy and oestrogen-containing medication such as the oral contraceptive pill among hormonal causes. Melasma also runs in families.</p>
+      <p>The Indian picture has a few specifics worth naming. A clinic-based survey of 1,204 women across four Indian cities, published in <em>IJDVL</em>, found pigmentary disorders peaking at around 30% in women aged 40 to 65. A 312-case study in the <em>Indian Journal of Dermatology</em> put the mean age of melasma patients at 33.45 years — that is, it arrives in the working, child-rearing decade rather than in old age. The 2026 Delphi consensus is also candid that India has little population-level prevalence data at all, so these figures describe who turns up at clinics, not what share of the country is affected.</p>
+      <p>Two more triggers get missed. Visible light — the part of daylight you can see, which no SPF number on a bottle measures — appears to drive melasma in darker skin, which is the whole basis of the sunscreen section below. And heat matters: time at a stove or a tandoor, or long commutes, is worth mentioning to your dermatologist, because warmth alone can stimulate pigment independently of UV.</p>
+
+      <h2 id="treatment">What actually treats melasma?</h2>
+      <p>A ladder, not a single product: sun protection at the base, a prescription topical as the main treatment, and an oral drug reserved for resistant cases. The ranking below reflects what has actually been measured.</p>
+
+      <div class="jr-table-scroll">
+        <table class="jr-table">
+          <thead><tr><th scope="col">Option</th><th scope="col">What the evidence shows</th><th scope="col">The catch</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Daily sunscreen, ideally tinted</th><td>Added to hydroquinone, a visible-light-blocking SPF 50+ beat a UV-only SPF 50+ in 68 patients over 8 weeks</td><td>Useless if not reapplied; many tints are too pale for Indian skin</td></tr>
+            <tr><th scope="row">Triple-combination cream<br>(hydroquinone + tretinoin + a mild steroid)</th><td>First-line. 64.2% at none or mild severity by week 8 vs 39.4% on hydroquinone alone, in Asian patients</td><td>Prescription only. Contains a steroid, so it is time-limited and supervised</td></tr>
+            <tr><th scope="row">Hydroquinone alone</th><td>Works, but less well than the combination; 49% reached more than 75% improvement in one 8-week trial</td><td>2% is over the counter in India, 4% is prescription; long unsupervised use carries its own pigment risk</td></tr>
+            <tr><th scope="row">Kojic acid, azelaic acid, thiamidol</th><td>Named as first-line topicals for mild melasma by high consensus in the 2026 Indian expert panel</td><td>Consensus opinion rather than head-to-head trial data</td></tr>
+            <tr><th scope="row">Oral tranexamic acid</th><td>250mg twice daily cut melasma severity 49% vs 18% on placebo over 3 months in 44 patients</td><td>Off-label; not approved for melasma by the FDA or DCGI. Not for anyone with a clotting history or on oestrogen pills</td></tr>
+            <tr><th scope="row">Superficial chemical peels</th><td>Useful as an add-on to topicals in a dermatologist's hands</td><td>Too strong a peel can inflame darker skin and leave it darker than before</td></tr>
+            <tr><th scope="row">Lasers and IPL</th><td>The most contested option. A 2026 review favoured triple-combination cream over 755-nm laser, on low-certainty evidence</td><td>Relapse often within 3 months, and real risk of post-inflammatory darkening in Indian skin</td></tr>
+            <tr><th scope="row">Oral supplements</th><td>No supplement is a melasma treatment. Oral glutathione lost to tranexamic acid head-to-head</td><td>See the section below for where ours honestly sits</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="sunscreen">Which sunscreen works for melasma?</h2>
+      <p>One you reapply, and ideally one with a tint. The tint is not cosmetic: iron oxide pigments are what block visible light, and the SPF number on the bottle says nothing about that.</p>
+      <p>The key trial is a double-blind randomised study of 68 melasma patients in <em>Photodermatology, Photoimmunology &amp; Photomedicine</em> in 2014. Everyone used 4% hydroquinone and an SPF 50 or higher sunscreen for 8 weeks; one group's sunscreen also contained iron oxide pigments to attenuate visible light. The authors concluded that the UV-plus-visible-light sunscreen enhanced hydroquinone's depigmenting effect, and argued from it that visible light contributes to melasma itself.</p>
+      <p>A 2025 randomised investigator-blinded study of 42 women followed through an entire summer refines that. Clinical severity improved on both the tinted and the untinted SPF 50+, with no significant difference between them — but only the tinted product significantly improved how closely the melasma matched the skin around it. So a tint is an upgrade on a sunscreen you already use well, not a substitute for using one.</p>
+      <p>Practical notes for Indian skin: test the shade on your jawline in daylight, because a tint two shades too light simply looks like a cast. Reapply through the day rather than once at 8am. And if you are already reaching for <a href="/pages/oral-sunscreen">a sunscreen pill instead</a>, read what that evidence does and does not support first.</p>
+
+      <div class="jr-quote">
+        {%- if settings.founder_2_image != blank -%}
+          <img src="{{ settings.founder_2_image | image_url: width: 112 }}" alt="Dr Raashi Mehta" width="56" height="56" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">RM</span>
+        {%- endif -%}
+        <div>
+          <blockquote>"Patients come in with a printed list of collagen boosting foods and a bag of serums. Almost nobody comes in having counted their protein or bought a sunscreen they actually reapply. The unglamorous inputs are the ones with the evidence, and they are the two I check first."</blockquote>
+          <cite><strong>Dr Raashi Mehta</strong> — Dermatologist, Co-founder of Dr Collagen</cite>
+        </div>
+      </div>
+
+      <h2 id="steroid">The cream that makes melasma worse</h2>
+      <p>If one paragraph of this article is worth acting on, it is this one. The potent steroid creams sold over Indian pharmacy counters as fairness or pigmentation creams will lighten a patch for a few weeks and then damage the skin semi-permanently.</p>
+      <p>The evidence is Indian and unambiguous. A prospective study across 12 dermatology centres in India, published in <em>IJDVL</em> in 2011, screened 2,926 patients with facial skin complaints. Of those, 433 were using a topical corticosteroid on the face, and adverse effects were present in 392 of them — 90.5%. Use as a fairness cream was the single most common reason people were applying it. The resulting condition has a name, topical steroid damaged or dependent face, and it includes thinning, visible vessels, acne-like eruptions and a rebound worse than the original problem each time the cream is stopped.</p>
+      <p>The confusing part is that the legitimate first-line prescription for melasma also contains a steroid. The difference is the whole of medicine: 0.01% fluocinolone, combined with two other actives, for a defined number of weeks, with a dermatologist deciding when to stop. That is not the same object as an unlabelled potent steroid applied nightly for a year. If a cream is working remarkably fast and nobody prescribed it, stop and get the tube read by a doctor.</p>
+
+      <h2 id="supplements">Can a supplement help melasma?</h2>
+      <p>Not as a treatment, and we would rather say so than imply otherwise. Melasma needs sun protection and usually a prescription topical; a supplement can only ever sit on top of that, and in the one honest head-to-head it lost.</p>
+      <p>That trial is worth knowing because it was run in India. Ninety-six patients in the north of the country all received a modified Kligman regimen, then were randomised to oral tranexamic acid 250mg twice daily or oral glutathione 500mg once daily. Both groups improved on the melasma severity score; the tranexamic acid group improved significantly more. Glutathione's defined place, named by those same authors, is as the safer choice for people who cannot take tranexamic acid because of a bleeding or clotting disorder. <a href="/pages/glutathione-for-skin">We cover that evidence in full separately.</a></p>
+      <p>Collabloom contains 250mg of glutathione with 250mg of vitamin C from amla, and 240mg of Polypodium leucotomos. Two of those numbers are below what was studied for pigmentation: the Indian head-to-head used 500mg of glutathione, and the only randomised melasma trial of Polypodium leucotomos used 480mg twice daily, so 960mg a day — four times what a daily shot delivers. We sell a daily skin supplement, not a melasma treatment, and the honest position is that if you have melasma your money is better spent on a dermatologist's appointment and a sunscreen you will actually reapply.</p>
+
+      <figure class="jr-figure jr-figure--slide">
+        <img src="{{ 'collabloom-slide-5.webp' | asset_url }}"
+             alt="Collabloom ingredient panel showing 8,000mg Japanese marine collagen, 250mg glutathione with 250mg vitamin C, 100mg hyaluronic acid with 30mg oral ceramides, 240mg Polypodium leucotomos and an antioxidant blend"
+             width="800" height="1000" loading="lazy">
+        <figcaption>The doses, printed. For a reader with melasma the useful comparison is against the trials: 250mg of glutathione against the 500mg that still lost to tranexamic acid, and 240mg of Polypodium leucotomos against the 960mg a day used in the only randomised melasma trial of that extract.</figcaption>
+      </figure>
+
+      <a class="jr-product" href="/products/collabloom">
+        <img src="{{ 'collabloom-bottle.png' | asset_url }}" alt="Collabloom collagen shot" width="240" height="240" loading="lazy">
+        <div>
+          <p class="jr-product-eyebrow">A daily skin supplement — not a treatment for melasma</p>
+          <h3>Collabloom</h3>
+          <p>8,000mg Japanese hydrolysed marine collagen per 30ml shot, with 250mg glutathione, 250mg vitamin C from amla, 240mg Polypodium leucotomos, 100mg hyaluronic acid and 30mg oral ceramides. Wild Berry, stevia-sweetened, 35 kcal, no added sugar. From fish, so not vegetarian.</p>
+          <span class="jr-cta">See the full formula →</span>
+        </div>
+      </a>
+
+      <h2 id="doctor">When to see a doctor</h2>
+      <p>Melasma itself is not dangerous, but it is one of the conditions where self-treatment does real damage, so the threshold for seeing a dermatologist should be low. Book an appointment if:</p>
+      <ol>
+        <li>The patches are new, spreading, or appearing on one side of the face only — asymmetry is not the melasma pattern and needs a diagnosis.</li>
+        <li>You have been using any lightening or fairness cream for more than a few weeks without a prescription, or you do not know what is in the tube.</li>
+        <li>The skin has become thin, red, or shows fine visible vessels, or the pigmentation rebounds worse whenever you stop a cream.</li>
+        <li>Pigmentation started after a new medication, including an oral contraceptive or hormone therapy.</li>
+        <li>You are considering a laser or IPL, which in Indian skin should be a dermatologist's decision rather than a salon's.</li>
+        <li>It is affecting how you feel day to day. That is a legitimate reason on its own, and the Indian consensus itself records how often patients are left dissatisfied.</li>
+      </ol>
+
+      <p class="jr-disclaimer">
+        This article is for general information and is not medical advice. Nutritional supplements
+        are not intended to diagnose, treat, cure or prevent any disease. If you are pregnant,
+        breastfeeding, taking prescription medication, or have a known fish or shellfish allergy,
+        speak to a qualified healthcare professional before starting supplementation.
+      </p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="jr-faq">
+        <details>
+          <summary>Does melasma ever go away completely?</summary>
+          <p>Sometimes, but it is better to plan for control than for cure. Mayo Clinic describes melasma as a chronic condition that can come back after treatment, and in a series of 561 patients on oral tranexamic acid, 27.2% of those who improved relapsed. Pregnancy-related melasma is the exception, since most of it fades on its own after delivery.</p>
+        </details>
+        <details>
+          <summary>Will the melasma I got in pregnancy fade after delivery?</summary>
+          <p>Usually yes. A 2024 review reports that melasma in pregnancy is often transient and typically regresses within a year of delivery, while up to 30% of cases persist, sometimes for years. Recurrence in a later pregnancy or on starting the oral contraceptive pill is common, so keep up the sun protection even once it has faded.</p>
+        </details>
+        <details>
+          <summary>Can I buy hydroquinone over the counter in India?</summary>
+          <p>2% hydroquinone is generally available over the counter in India and 4% is a prescription strength, but melasma is not a condition to self-manage with it. The stronger evidence is for hydroquinone combined with tretinoin and a low-potency steroid, which is prescription-only, time-limited and supervised precisely because unsupervised long-term use carries its own pigmentation risk.</p>
+        </details>
+        <details>
+          <summary>Does laser treatment work for melasma on Indian skin?</summary>
+          <p>It is the most contested option on the list and it is not a first step. A 2026 review favoured triple-combination cream over 755-nm laser for melasma severity, on low-certainty evidence, and Mayo Clinic notes relapse is often seen within three months of intense pulsed light. In Indian skin there is also a real risk of post-inflammatory darkening, so this is a dermatologist's decision, not a salon's.</p>
+        </details>
+        <details>
+          <summary>Do I need sunscreen indoors if I have melasma?</summary>
+          <p>Probably, and this is where a tint earns its place. Visible light reaches you through windows and no SPF number measures protection against it, which is why the 2014 trial that added iron oxide pigments to an SPF 50+ sunscreen saw better results than UV-only protection. Reapplying through the day matters more than the number on the bottle.</p>
+        </details>
+        <details>
+          <summary>Is oral tranexamic acid safe for melasma?</summary>
+          <p>It has the best trial evidence of any oral option, but it is off-label and needs a doctor to assess you first. It is not approved for melasma by the US FDA or by the Drug Controller General of India, and it is generally avoided in anyone with a bleeding or clotting history or taking oestrogen-containing pills. In the 561-patient series, adverse events occurred in about 7% and were mostly transient.</p>
+        </details>
+        <details>
+          <summary>Should I take collagen or glutathione for melasma?</summary>
+          <p>Neither is a treatment for melasma, and we would rather be clear about that. In an Indian trial of 96 patients, all on a standard topical regimen, oral glutathione 500mg daily improved melasma but significantly less than oral tranexamic acid 250mg twice daily. Collabloom contains 250mg of glutathione, which is half that dose, and no trial has tested collagen itself against melasma in either direction.</p>
+        </details>
+        <details>
+          <summary>How long before melasma treatment shows results?</summary>
+          <p>Expect the first visible change at around 8 weeks and plan in months, not weeks. The triple-combination trials measured their main outcome at week 8, and the oral tranexamic acid trial at three months. Mixed-type melasma, the pattern most common in Indian patients, is usually described as a six to twelve month course followed by long-term maintenance.</p>
+        </details>
+      </div>
+
+      <section class="jr-sources">
+        <h2>Sources</h2>
+        <ol>
+          <li>Sarkar R et al. "Expert Consensus on the Management of Hyperpigmentation Disorders in India: A Modified Delphi Study by the Pigmentary Disorders Society." <em>International Journal of Dermatology</em>, 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=expert+consensus+management+hyperpigmentation+disorders+India+modified+Delphi+Pigmentary+Disorders+Society" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Del Rosario E, Florez-Pollack S, Zapata L et al. "Randomized, placebo-controlled, double-blind study of oral tranexamic acid in the treatment of moderate-to-severe melasma." <em>Journal of the American Academy of Dermatology</em>, 2018;78(2):363-369. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=randomized+placebo-controlled+double-blind+oral+tranexamic+acid+moderate-to-severe+melasma" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Lee HC, Thng TGS, Goh CL. "Oral tranexamic acid (TA) in the treatment of melasma: A retrospective analysis." <em>Journal of the American Academy of Dermatology</em>, 2016;75(2):385-392. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=oral+tranexamic+acid+treatment+of+melasma+retrospective+analysis" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Chan R et al. "A randomized controlled trial of the efficacy and safety of a fixed triple combination (fluocinolone acetonide 0.01%, hydroquinone 4%, tretinoin 0.05%) compared with hydroquinone 4% cream in Asian patients with moderate to severe melasma." <em>British Journal of Dermatology</em>, 2008;159(3):697-703. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=fixed+triple+combination+fluocinolone+hydroquinone+tretinoin+compared+hydroquinone+Asian+patients+melasma" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Taylor SC et al. "Efficacy and safety of a new triple-combination agent for the treatment of facial melasma." <em>Cutis</em>, 2003; and the 8-week multicentre trials reported in the <em>Journal of the American Academy of Dermatology</em>, 2004. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=efficacy+safety+new+triple-combination+agent+treatment+facial+melasma" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Castanedo-Cazares JP et al. "Near-visible light and UV photoprotection in the treatment of melasma: a double-blind randomized trial." <em>Photodermatology, Photoimmunology &amp; Photomedicine</em>, 2014;30(1):35-42. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=near-visible+light+UV+photoprotection+treatment+melasma+double-blind+randomized+trial" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Comparison of Visible Light-Protective Tinted Sunscreen to Untinted Sunscreen to Protect Melasma Patients During Summer: A Prospective Randomized Investigator-Blinded Study." <em>Journal of Cosmetic Dermatology</em>, 2025. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=visible+light+protective+tinted+sunscreen+untinted+melasma+patients+summer+randomized" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Saraswat A et al. "Topical corticosteroid abuse on the face: a prospective, multicenter study of dermatology outpatients." <em>Indian Journal of Dermatology, Venereology and Leprology</em>, 2011;77(2):160-166. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=topical+corticosteroid+abuse+on+the+face+prospective+multicenter+study+dermatology+outpatients" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Oral tranexamic acid for the treatment of melasma: evidence and experience-based consensus statement from Indian experts." <em>Indian Journal of Dermatology</em>, 2023. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=oral+tranexamic+acid+melasma+evidence+experience+based+consensus+statement+Indian+experts" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Melasma: a clinico-epidemiological study of 312 cases." <em>Indian Journal of Dermatology</em>, 2011;56(4):380-382. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=melasma+clinico-epidemiological+study+of+312+cases" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Skin complexion and pigmentary disorders in facial skin of 1204 women in 4 Indian cities." <em>Indian Journal of Dermatology, Venereology and Leprology</em>, 2016. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=skin+complexion+pigmentary+disorders+facial+skin+1204+women+4+Indian+cities" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Prevention of Melasma During Pregnancy: Risk Factors and Photoprotection-Focused Strategies." <em>Clinical, Cosmetic and Investigational Dermatology</em>, 2024. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=prevention+of+melasma+during+pregnancy+risk+factors+photoprotection+focused+strategies" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Mayo Clinic. "Mayo Clinic Q and A: Treating melasma." <a href="https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-q-and-a-treating-melasma" target="_blank" rel="noopener nofollow">Mayo Clinic News Network</a></li>
+          <li>Harvard Health Publishing. "Unmasking the causes and treatments of melasma." <a href="https://www.health.harvard.edu/womens-health/unmasking-the-causes-and-treatments-of-melasma" target="_blank" rel="noopener nofollow">Harvard Health</a></li>
+          <li>"Comparative study of oral tranexamic acid versus oral glutathione as an adjuvant to modified Kligman's regimen in melasma." <em>Medical Journal of Dr D.Y. Patil Vidyapeeth</em>, 2024. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=oral+tranexamic+acid+versus+oral+glutathione+modified+Kligman+regimen+melasma" target="_blank" rel="noopener nofollow">PubMed</a></li>
+        </ol>
+      </section>
+
+      <aside class="jr-author" id="author-bio">
+        {%- if settings.founder_2_image != blank -%}
+          <img src="{{ settings.founder_2_image | image_url: width: 168 }}" alt="Dr Raashi Mehta" width="84" height="84" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">RM</span>
+        {%- endif -%}
+        <div>
+          <p class="jr-author-eyebrow">About the author</p>
+          <h2>Dr Raashi Mehta</h2>
+          <p class="jr-author-role">Dermatologist · Co-founder, Dr Collagen</p>
+          <p>Melasma is the complaint I see most and the one I have to disappoint people about most often, because the honest plan is slow and has no finish line. The consultations that go well are the ones where we spend the first ten minutes on what is already in the bathroom cabinet — and quite often the most useful thing I do is take a tube away rather than add one.</p>
+          <p>She writes the Skin Science section of the Journal. <a href="/pages/our-story">Read the founders' story →</a></p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+  <div class="jr-wrap jr-wrap--wide">
+    <section class="jr-related">
+      <h2>Keep reading</h2>
+      <div class="jr-related-grid">
+        <a class="jr-related-card" href="/pages/glutathione-for-skin">
+          <p class="jr-related-cat">Skin Science</p>
+          <h3>Glutathione for Skin: Benefits, Dose and Honest Expectations</h3>
+          <p class="jr-related-dek">What the oral trials found, and where it lost a head-to-head.</p>
+        </a>
+        <a class="jr-related-card" href="/pages/oral-sunscreen">
+          <p class="jr-related-cat">Skin Science</p>
+          <h3>Oral Sunscreen: Does a Pill Really Protect You From the Sun?</h3>
+          <p class="jr-related-dek">The dose the melasma trial used, against the dose in a daily shot.</p>
+        </a>
+        <a class="jr-related-card" href="/pages/collagen-for-dark-circles">
+          <p class="jr-related-cat">Skin Science</p>
+          <h3>Collagen for Dark Circles: Does It Actually Help?</h3>
+          <p class="jr-related-dek">The other facial pigment complaint, and how to tell which you have.</p>
+        </a>
+      </div>
+    </section>
+  </div>
+</article>
+
+{% comment %} ─── Structured data: Article + Breadcrumb + FAQ ─────────────── {% endcomment %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Melasma: Why Do the Brown Patches Keep Coming Back?",
+      "description": "Melasma is chronic and relapsing. What the trials show about sunscreen, prescription creams, tranexamic acid and the steroid cream that makes it worse.",
+      "image": "{{ 'collabloom-bottle.png' | asset_url | prepend: request.origin }}",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "inLanguage": "en",
+      "articleSection": "Skin Science",
+      "keywords": "melasma, melasma treatment, brown patches on cheeks, pigmentation on face, melasma in Indian skin, does melasma go away, melasma sunscreen",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ shop.url }}/pages/melasma" },
+      "author": {
+        "@type": "Person",
+        "name": "Dr Raashi Mehta",
+        "jobTitle": "Dermatologist",
+        "description": "Dermatologist and co-founder of Dr Collagen, writing the Journal's Skin Science section",
+        "url": "{{ shop.url }}/pages/our-story"
+      },
+      "publisher": { "@type": "Organization", "name": "{{ shop.name }}", "url": "{{ shop.url }}" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ shop.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Journal", "item": "{{ shop.url }}/pages/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Melasma" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Does melasma ever go away completely?", "acceptedAnswer": { "@type": "Answer", "text": "Sometimes, but it is better to plan for control than for cure. Mayo Clinic describes melasma as a chronic condition that can come back after treatment, and in a series of 561 patients on oral tranexamic acid, 27.2% of those who improved relapsed. Pregnancy-related melasma is the exception, since most of it fades on its own after delivery." } },
+        { "@type": "Question", "name": "Will the melasma I got in pregnancy fade after delivery?", "acceptedAnswer": { "@type": "Answer", "text": "Usually yes. A 2024 review reports that melasma in pregnancy is often transient and typically regresses within a year of delivery, while up to 30% of cases persist, sometimes for years. Recurrence in a later pregnancy or on starting the oral contraceptive pill is common, so keep up the sun protection even once it has faded." } },
+        { "@type": "Question", "name": "Can I buy hydroquinone over the counter in India?", "acceptedAnswer": { "@type": "Answer", "text": "2% hydroquinone is generally available over the counter in India and 4% is a prescription strength, but melasma is not a condition to self-manage with it. The stronger evidence is for hydroquinone combined with tretinoin and a low-potency steroid, which is prescription-only, time-limited and supervised precisely because unsupervised long-term use carries its own pigmentation risk." } },
+        { "@type": "Question", "name": "Does laser treatment work for melasma on Indian skin?", "acceptedAnswer": { "@type": "Answer", "text": "It is the most contested option on the list and it is not a first step. A 2026 review favoured triple-combination cream over 755-nm laser for melasma severity, on low-certainty evidence, and Mayo Clinic notes relapse is often seen within three months of intense pulsed light. In Indian skin there is also a real risk of post-inflammatory darkening, so this is a dermatologist's decision, not a salon's." } },
+        { "@type": "Question", "name": "Do I need sunscreen indoors if I have melasma?", "acceptedAnswer": { "@type": "Answer", "text": "Probably, and this is where a tint earns its place. Visible light reaches you through windows and no SPF number measures protection against it, which is why the 2014 trial that added iron oxide pigments to an SPF 50+ sunscreen saw better results than UV-only protection. Reapplying through the day matters more than the number on the bottle." } },
+        { "@type": "Question", "name": "Is oral tranexamic acid safe for melasma?", "acceptedAnswer": { "@type": "Answer", "text": "It has the best trial evidence of any oral option, but it is off-label and needs a doctor to assess you first. It is not approved for melasma by the US FDA or by the Drug Controller General of India, and it is generally avoided in anyone with a bleeding or clotting history or taking oestrogen-containing pills. In the 561-patient series, adverse events occurred in about 7% and were mostly transient." } },
+        { "@type": "Question", "name": "Should I take collagen or glutathione for melasma?", "acceptedAnswer": { "@type": "Answer", "text": "Neither is a treatment for melasma, and we would rather be clear about that. In an Indian trial of 96 patients, all on a standard topical regimen, oral glutathione 500mg daily improved melasma but significantly less than oral tranexamic acid 250mg twice daily. Collabloom contains 250mg of glutathione, which is half that dose, and no trial has tested collagen itself against melasma in either direction." } },
+        { "@type": "Question", "name": "How long before melasma treatment shows results?", "acceptedAnswer": { "@type": "Answer", "text": "Expect the first visible change at around 8 weeks and plan in months, not weeks. The triple-combination trials measured their main outcome at week 8, and the oral tranexamic acid trial at three months. Mixed-type melasma, the pattern most common in Indian patients, is usually described as a six to twelve month course followed by long-term maintenance." } }
+      ]
+    }
+  ]
+}
+</script>
