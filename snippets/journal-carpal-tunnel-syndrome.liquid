@@ -1,0 +1,322 @@
+{% comment %}
+  JOURNAL ARTICLE — /pages/carpal-tunnel-syndrome
+  Primary keyword ...... carpal tunnel syndrome
+  Secondary ............ hands go numb at night, numbness in fingers at night, wrist splint for
+                         carpal tunnel, carpal tunnel surgery, median nerve compression
+  Product ............... Skelecoll
+  Author ................ Dr Nachiket Pansey (joints)
+  Published ............. 2026-12-28   Updated: 2026-12-28
+  Title tag / meta description live in layout/theme.liquid (dc_seo block).
+{% endcomment %}
+
+{% render 'journal-styles' %}
+
+<article class="jr">
+  <div class="jr-wrap">
+
+    <nav class="jr-crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> &nbsp;/&nbsp;
+      <a href="/pages/blog">Journal</a> &nbsp;/&nbsp;
+      <span aria-current="page">Carpal Tunnel Syndrome</span>
+    </nav>
+
+    <header>
+      <p class="jr-eyebrow">Joint Health</p>
+      <h1 class="jr-h1">Carpal Tunnel Syndrome: Why Do My Hands Go Numb at Night?</h1>
+      <p class="jr-standfirst">Waking at two in the morning with a dead hand, shaking it over the edge of the bed until it comes back, is the most recognisable symptom in all of orthopaedics. This article explains which fingers it should affect, what the trials actually found about splints, injections and surgery, and the one sign that means you should stop waiting.</p>
+
+      <div class="jr-byline">
+        {%- if settings.founder_1_image != blank -%}
+          <img src="{{ settings.founder_1_image | image_url: width: 92 }}" alt="Dr Nachiket Pansey, Orthopaedic Surgeon at Dr Collagen" width="46" height="46" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">NP</span>
+        {%- endif -%}
+        <div class="jr-byline-txt">
+          <div class="jr-byline-name"><a href="#author-bio">Dr Nachiket Pansey</a> · Orthopaedic Surgeon</div>
+          <div class="jr-byline-meta">
+            Published <time datetime="2026-12-28">28 December 2026</time>
+            &nbsp;·&nbsp; Updated <time datetime="2026-12-28">28 December 2026</time>
+            &nbsp;·&nbsp; 9 min read
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="jr-hero jr-hero--joint">
+      <img src="{{ 'skelecoll-bottle.png' | asset_url }}"
+           alt="Skelecoll collagen shot, beside an article on carpal tunnel syndrome and night-time hand numbness"
+           width="420" height="560" loading="eager" fetchpriority="high">
+    </div>
+
+    <div class="jr-answer">
+      <h2>The short answer</h2>
+      <p><strong>Carpal tunnel syndrome is pressure on the median nerve at the wrist, which is why the thumb, index, middle and half the ring finger go numb at night and shaking the hand helps.</strong> A 2023 Cochrane review of 29 trials found insufficient evidence that wrist splints help, while surgery roughly doubles the rate of clinical improvement.</p>
+      <ul>
+        <li><strong>The little finger is the test:</strong> the median nerve does not supply it. Numbness that includes the little finger is usually a different nerve or the neck, not carpal tunnel.</li>
+        <li><strong>Splints are unproven, not useless:</strong> the Cochrane review found only low-certainty evidence that a night splint beats no treatment, from a single 80-person trial.</li>
+        <li><strong>Injections buy time, mostly:</strong> in a 2013 placebo-controlled trial, 73% of people given 80mg methylprednisolone still had surgery within a year, against 92% on placebo.</li>
+        <li><strong>No supplement has been tested:</strong> there is no trial of collagen, glucosamine or Skelecoll for carpal tunnel syndrome, and two systematic reviews rate vitamin B6 ineffective.</li>
+      </ul>
+    </div>
+
+    <nav class="jr-toc" aria-label="Table of contents">
+      <h2>In this article</h2>
+      <ol>
+        <li><a href="#night">Why hands go numb at night</a></li>
+        <li><a href="#is-it">Is it carpal tunnel, or something else?</a></li>
+        <li><a href="#splints">Do wrist splints actually work?</a></li>
+        <li><a href="#injection-surgery">Injection, surgery, or wait?</a></li>
+        <li><a href="#supplements">Does any supplement help?</a></li>
+        <li><a href="#india">Who actually gets it in India</a></li>
+        <li><a href="#doctor">When to see a doctor this week</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <div class="jr-prose">
+
+      <h2 id="night">Why do my hands go numb at night?</h2>
+      <p>Because the carpal tunnel is at its tightest when the wrist is bent, and almost everybody sleeps with a bent wrist. The median nerve runs through a narrow channel on the palm side of the wrist, roofed by a stiff ligament. Bend the wrist either way and the pressure inside that channel rises; hold it there for hours and the nerve stops conducting properly. You wake with a hand that feels thick and dead, you shake it or hang it over the side of the bed, and within a minute or two it comes back.</p>
+      <p>That pattern — asleep, not in use, relieved by shaking — is why night symptoms come first. Early carpal tunnel syndrome is often silent during the day, which is exactly why people dismiss it for a year or more. It is not a sign of a mild problem. It is a sign of an early one, which is a different thing.</p>
+
+      <div class="jr-stats">
+        <div class="jr-stat">
+          <p class="jr-stat-num">14.4%</p>
+          <p class="jr-stat-lbl">of a general adult population reported pain, numbness or tingling in the median nerve area of the hand</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Atroshi+prevalence+carpal+tunnel+syndrome+general+population+JAMA+1999" target="_blank" rel="noopener nofollow">JAMA, 1999</a></p>
+        </div>
+        <div class="jr-stat">
+          <p class="jr-stat-num">3.8%</p>
+          <p class="jr-stat-lbl">of the same population had carpal tunnel syndrome on clinical examination — about one in five of those with symptoms</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Atroshi+prevalence+carpal+tunnel+syndrome+general+population+JAMA+1999" target="_blank" rel="noopener nofollow">JAMA, 1999</a></p>
+        </div>
+        <div class="jr-stat">
+          <p class="jr-stat-num">29 trials</p>
+          <p class="jr-stat-lbl">of wrist splinting in 1,937 adults, and still insufficient evidence to say whether splinting works</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/36848651/" target="_blank" rel="noopener nofollow">Cochrane Review, 2023</a></p>
+        </div>
+      </div>
+
+      <p>Those first two numbers are worth sitting with. The Swedish general-population survey published in <em>JAMA</em> in 1999 posted a questionnaire to 3,000 adults and examined the responders: 14.4% reported the right kind of hand symptoms, but only 3.8% had clinically certain carpal tunnel syndrome and 2.7% had it confirmed on nerve testing too. Roughly one symptomatic person in five actually has the condition. The other four have something else, and that is the first question to settle.</p>
+
+      <h2 id="is-it">Is it carpal tunnel, or something else?</h2>
+      <p>Which fingers go numb tells you more than how badly they go numb. The median nerve supplies the thumb, index and middle fingers and the thumb-side half of the ring finger. It does not supply the little finger. If your little finger is numb, the usual suspects are the ulnar nerve at the elbow or a problem in the neck, and the treatment is different.</p>
+
+      <div class="jr-table-scroll">
+        <table class="jr-table">
+          <thead><tr><th scope="col"></th><th scope="col">Carpal tunnel (median nerve)</th><th scope="col">Ulnar nerve at the elbow</th><th scope="col">Neck (cervical root)</th><th scope="col">Vitamin B12 deficiency</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Fingers affected</th><td>Thumb, index, middle, half the ring</td><td>Little finger and half the ring</td><td>Varies; often a stripe down the arm</td><td>Both hands and often both feet</td></tr>
+            <tr><th scope="row">Worst at night</th><td>Yes, typically wakes you</td><td>Often, with the elbow bent</td><td>Worse with neck position</td><td>Constant, not positional</td></tr>
+            <tr><th scope="row">Relieved by shaking</th><td>Yes, characteristically</td><td>Sometimes</td><td>No</td><td>No</td></tr>
+            <tr><th scope="row">Spreads past the wrist</th><td>Rarely above the forearm</td><td>To the inner forearm</td><td>To the shoulder and neck</td><td>Feet first in many people</td></tr>
+            <tr><th scope="row">First test</th><td>Clinical exam, then nerve conduction study</td><td>Clinical exam, then nerve conduction study</td><td>Clinical exam; imaging only if indicated</td><td>Serum B12</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>The overlap with the neck is the one people get wrong most often, in both directions. A degenerative change on a neck MRI is so common in people without symptoms that it cannot by itself explain a numb hand — we covered what those reports do and do not mean in <a href="/pages/cervical-spondylosis">cervical spondylosis</a>. Equally, numbness that involves both hands and both feet and never improves with shaking deserves a B12 level before anyone looks at your wrist; the <a href="/pages/vitamin-b12-deficiency-symptoms">symptoms that are genuinely B12</a> are tingling, numbness and unsteadiness rather than tiredness. And if the complaint is really aching, swollen knuckles rather than numbness, that is <a href="/pages/finger-joint-pain">finger joint pain</a>, which is a joint problem and not a nerve one.</p>
+      <p>A nerve conduction study settles it. It is uncomfortable for a few minutes, it is widely available in India, and it is the only way to grade severity objectively — which matters, because the grade is what decides whether waiting is reasonable.</p>
+
+      <h2 id="splints">Do wrist splints actually work?</h2>
+      <p>Honestly, nobody knows, and the review that tried hardest to find out said so. The 2023 Cochrane review of splinting pooled 29 trials randomising 1,937 adults and concluded there is insufficient evidence to determine whether splinting benefits people with carpal tunnel syndrome. For splints worn under three months it found splinting may not improve symptoms and probably does not improve hand function. Whether a splint should be worn at night only or full time is still unresolved. Adding a splint to a steroid injection or to hand therapy may make little or no difference.</p>
+      <p>The one positive finding is narrow: low-certainty evidence, from a single trial of 80 participants, that a night splint produced more overall improvement in the short term than no treatment at all. Side effects were minor — trouble falling asleep, a spell of tingling after taking it off — and no serious harms were reported in any trial. The review's search ran to December 2021.</p>
+      <p>So a night splint is worth a few weeks: it is cheap, safe, and keeps the wrist straight during the hours the nerve is being squeezed. It has not earned the confidence with which it is usually prescribed, and it is not a reason to postpone getting the hand assessed.</p>
+      <p>Yoga has one small randomised trial behind it. In a 1998 <em>JAMA</em> trial of 42 people, eight weeks of eleven yoga postures twice a week improved the Phalen sign, grip strength (162 to 187 mmHg) and pain (5.0 to 2.9) more than a wrist splint did; sleep disturbance, the Tinel sign and nerve conduction times did not differ. The authors called it preliminary, there was no follow-up and adherence was not measured. A real but small signal, not a substitute for assessment.</p>
+
+      <h2 id="injection-surgery">Injection, surgery, or wait?</h2>
+      <p>Surgery is the treatment with the most consistent evidence, and injections mainly delay it. Cochrane's review of surgical versus non-surgical treatment, current to November 2022, found surgery probably produces about twice the rate of clinical improvement compared with splinting, though it may not be clearly better for symptom scores, hand function or quality of life. In the Dutch randomised trial of 176 patients, success rates were 80% after surgery against 54% after splinting at three months, and 90% against 75% at eighteen months.</p>
+      <p>Read those long-term numbers carefully, because they understate the gap. Cochrane notes that in two large trials up to 40% of people randomised to non-surgical care chose surgery before the final outcomes were measured. The splint arm looks better at eighteen months partly because a large slice of it had already been operated on.</p>
+      <p>Steroid injection is the honest middle option. In the placebo-controlled trial published in <em>Annals of Internal Medicine</em> in 2013, 111 adults with mild to moderate carpal tunnel syndrome who had already failed splinting were given 80mg methylprednisolone, 40mg, or placebo. Symptom scores improved more with steroid at ten weeks. But the one-year surgery rates were 73%, 81% and 92% respectively: only the 80mg dose beat placebo statistically, and nearly three in four of even that group were operated on within the year. A 2023 Cochrane review of placebo-controlled injection trials put it at a slight reduction in the need for surgery at one year (risk ratio 0.84), with benefits lasting up to about six months.</p>
+      <p>Put plainly: an injection is a good way to confirm the diagnosis and get relief while you decide, and a poor way to avoid an operation.</p>
+
+      <h2 id="supplements">Does collagen or any supplement help carpal tunnel syndrome?</h2>
+      <p>No, and we are not going to pretend otherwise. There is no randomised trial of collagen peptides, glucosamine or hyaluronic acid for carpal tunnel syndrome. Skelecoll has never been tested for it, and nothing in the formula is intended to relieve nerve compression. Carpal tunnel syndrome is a mechanical pressure problem inside a fixed-volume tunnel; there is no plausible route by which an oral collagen shot relieves it.</p>
+      <p>Vitamin B6 is the supplement most often suggested, and it has been looked at properly. A 2007 systematic review of conservative treatments rated vitamin B6 ineffective on moderate-level evidence, and a 2004 systematic review of 16 randomised trials in <em>Annals of Family Medicine</em> concluded the evidence does not support pyridoxine. High-dose B6 can itself cause a sensory neuropathy, which is a poor trade for a treatment that does not work.</p>
+      <p>The one supplement signal in this condition is alpha-lipoic acid, which we do not sell and which is not in either of our products. A 90-day controlled study of 112 people found a fixed combination of 600mg alpha-lipoic acid and 360mg gamma-linolenic acid improved symptom scores and nerve testing where a B-complex did not. It is a small, older study and not grounds for a recommendation — but it is where the evidence points, and you deserve to know that it points away from us.</p>
+
+      <figure class="jr-figure jr-figure--slide">
+        <img src="{{ 'skelecoll-slide-2.webp' | asset_url }}"
+             alt="What Skelecoll is formulated to support: structural support, joint lubrication, bone strength, muscle recovery, endurance and oxidative stress"
+             width="800" height="1000" loading="lazy">
+        <figcaption>What Skelecoll is formulated to support. Relieving a compressed nerve is not on that list, is not claimed, and has never been tested.</figcaption>
+      </figure>
+
+      <h2 id="india">Who actually gets carpal tunnel syndrome in India?</h2>
+      <p>Not primarily the people the Indian internet blames. Nearly every Indian hospital blog on this condition opens by attributing it to computer work and typing, and the best Indian study on the question found the opposite. A case-control study of 137 patients and 274 matched controls from Gujarat, published in the <em>Indian Journal of Occupational and Environmental Medicine</em> in 2017, found current computer use was <em>lower</em> among cases than controls (odds ratio 0.47, 95% CI 0.27 to 0.84; adjusted 0.33). The authors concluded the study did not demonstrate any positive association between computer use and carpal tunnel syndrome. The factors that were associated were education, obesity and short stature.</p>
+      <p>That does not mean your keyboard is irrelevant to how your wrist feels at 6pm. It means desk work is a poor explanation for the condition, and the groups genuinely over-represented are different ones: people with diabetes, people with untreated hypothyroidism, people in the second half of pregnancy, and people doing sustained forceful or vibrating hand work. If you have diabetes, hand symptoms are worth mentioning at your next review — we wrote separately on <a href="/pages/collagen-and-diabetes">collagen and diabetes</a>, and nerve symptoms belong in that same conversation. If you are on thyroid treatment, the same applies, and <a href="/pages/collagen-and-thyroid-medication">how collagen interacts with thyroid medication</a> covers the testing side of it.</p>
+      <p>Pregnancy deserves its own line because the reassurance is real. A 2010 systematic review put the incidence at 7% to 43% when confirmed on nerve testing and 31% to 62% when diagnosed clinically, and a Dutch prospective study of 639 women found 34% reported symptoms, linked to fluid retention. Most settle after delivery — but the same review found symptoms persisted in more than half at one year and about 30% at three years, so "it will go away" is true more often than not rather than always.</p>
+
+      <h2 id="doctor">When to see a doctor this week</h2>
+      <p>Most carpal tunnel syndrome can be assessed at an ordinary pace. These findings cannot, because the nerve damage they indicate does not reliably reverse once it has happened.</p>
+      <ol>
+        <li><strong>Numbness that is now constant</strong> rather than only at night, or that no longer comes back when you shake the hand.</li>
+        <li><strong>Weakness or clumsiness</strong> — dropping cups, trouble turning a key, buttons becoming difficult.</li>
+        <li><strong>Visible flattening at the base of the thumb.</strong> Compare both palms in a mirror. Wasting of the thenar muscles tends to persist even after the nerve is decompressed, which is why this is the one sign that converts a wait into an urgent referral.</li>
+        <li><strong>Symptoms in both hands plus both feet</strong>, which points away from the wrist and towards a generalised cause that needs blood tests.</li>
+        <li><strong>Sudden severe symptoms after an injury</strong> to the wrist or forearm.</li>
+      </ol>
+      <p>Harvard Health's hand surgeons make the point bluntly: the common mistake is waiting too long, and they regularly see people whose hand has already been completely numb for a year. Early disease responds well. Late disease is managed to stop it getting worse.</p>
+
+      <a class="jr-product" href="/products/skelecoll">
+        <img src="{{ 'skelecoll-bottle.png' | asset_url }}" alt="Skelecoll collagen shot" width="240" height="240" loading="lazy">
+        <div>
+          <p class="jr-product-eyebrow">Built for bones, joints and recovery</p>
+          <h3>Skelecoll</h3>
+          <p>One 30ml Cola-flavour shot: 10,000mg Japanese hydrolysed marine collagen (10g protein), 300mg Glucosamine HCl, 120mg Hyaluronic Acid, 250mg Calcium, 600IU Vitamin D3, 50mg Magnesium, 1,000mg L-Carnitine, 500mg Cissus Quadrangularis, 100mg RoseHip Extract, 60mg Coenzyme Q10, 40mg Vitamin C from Amla, 2mg Lycopene, 1.5mcg Vitamin B12. Sugar free, 40 kcal. Formulated for everyday joint and bone support — not for treating carpal tunnel syndrome or any nerve compression, for which it has never been tested.</p>
+          <span class="jr-cta">See the full formula →</span>
+        </div>
+      </a>
+
+      <p class="jr-disclaimer">
+        This article is for general information and is not medical advice. Nutritional supplements
+        are not intended to diagnose, treat, cure or prevent any disease. If you are pregnant,
+        breastfeeding, taking prescription medication, or have a known fish or shellfish allergy,
+        speak to a qualified healthcare professional before starting supplementation.
+      </p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="jr-faq">
+        <details>
+          <summary>Why do my hands go numb at night but feel fine during the day?</summary>
+          <p>Because the carpal tunnel is narrowest when the wrist is bent, and most people sleep with a bent wrist for hours at a time. Pressure on the median nerve rises and it stops conducting properly, so you wake with a dead hand that recovers when you shake it. Daytime symptoms usually appear later, which is why night-only numbness means early disease rather than mild disease.</p>
+        </details>
+        <details>
+          <summary>Which fingers does carpal tunnel syndrome affect?</summary>
+          <p>The thumb, index and middle fingers and the thumb-side half of the ring finger. The median nerve does not supply the little finger, so numbness that clearly includes the little finger points to the ulnar nerve at the elbow or to a problem in the neck instead. This is the single most useful thing you can work out before seeing anyone.</p>
+        </details>
+        <details>
+          <summary>Should I wear a wrist splint at night for carpal tunnel?</summary>
+          <p>It is reasonable to try for a few weeks, but the evidence is weaker than most people assume. The 2023 Cochrane review of 29 trials in 1,937 adults found insufficient evidence to say whether splinting works, with only low-certainty evidence from one 80-person trial that a night splint beats no treatment. Splints are cheap and safe, so trying one is sensible, but a splint is not a reason to delay getting the hand assessed.</p>
+        </details>
+        <details>
+          <summary>Does typing or computer work cause carpal tunnel syndrome?</summary>
+          <p>The best Indian study on this found no such link. A case-control study of 137 patients and 274 controls from Gujarat, published in the Indian Journal of Occupational and Environmental Medicine in 2017, found computer use was actually lower among people with carpal tunnel syndrome than among controls (odds ratio 0.47). Obesity, short stature and education were the factors associated with it. Diabetes, thyroid disease, pregnancy and heavy or vibrating hand work are the better-established risk groups.</p>
+        </details>
+        <details>
+          <summary>Does collagen or any supplement help carpal tunnel syndrome?</summary>
+          <p>No supplement has been shown to help. There is no randomised trial of collagen peptides, glucosamine or hyaluronic acid for carpal tunnel syndrome, and Skelecoll has never been tested for it. Two systematic reviews, in 2004 and 2007, concluded that vitamin B6 is ineffective, and high doses of B6 can themselves cause nerve symptoms. The only supplement with a positive controlled study is alpha-lipoic acid, which is not in any Dr Collagen product.</p>
+        </details>
+        <details>
+          <summary>Will carpal tunnel syndrome in pregnancy go away after the baby is born?</summary>
+          <p>Usually, but not always. A 2010 systematic review found incidence of 7% to 43% on nerve testing and 31% to 62% clinically during pregnancy, and most cases settle in the weeks after delivery. The same review found symptoms still present in more than half of women at one year and about 30% at three years, so symptoms that persist well past delivery should be assessed rather than waited out.</p>
+        </details>
+        <details>
+          <summary>Does a steroid injection mean I can avoid surgery?</summary>
+          <p>It usually delays surgery rather than preventing it. In the placebo-controlled trial published in Annals of Internal Medicine in 2013, 111 adults who had already failed splinting were given 80mg methylprednisolone, 40mg, or placebo, and the one-year surgery rates were 73%, 81% and 92%. Symptoms improved more with steroid at ten weeks, and a 2023 Cochrane review put the reduction in surgery at one year at a risk ratio of 0.84. An injection is a good way to get relief while you decide, not a reliable way to avoid an operation.</p>
+        </details>
+        <details>
+          <summary>How do I know whether I need surgery?</summary>
+          <p>A nerve conduction study grades the severity, and the grade plus your symptoms decides it. Constant numbness, weakness, clumsiness, or visible flattening of the muscle at the base of the thumb all argue for prompt surgical assessment, because thenar wasting tends to persist even after the nerve is released. Cochrane found surgery produces roughly twice the rate of clinical improvement compared with splinting.</p>
+        </details>
+      </div>
+
+      <section class="jr-sources">
+        <h2>Sources</h2>
+        <ol>
+          <li>Atroshi I, et al. "Prevalence of carpal tunnel syndrome in a general population." <em>JAMA</em>, 1999;282(2):153-158. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Atroshi+prevalence+carpal+tunnel+syndrome+general+population+JAMA+1999" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Karjalainen TV, et al. "Splinting for carpal tunnel syndrome." <em>Cochrane Database of Systematic Reviews</em>, 2023. <a href="https://pubmed.ncbi.nlm.nih.gov/36848651/" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Gerritsen AAM, et al. "Splinting vs surgery in the treatment of carpal tunnel syndrome: a randomized controlled trial." <em>JAMA</em>, 2002. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Gerritsen+splinting+versus+surgery+carpal+tunnel+randomized+controlled+trial" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Surgical versus non-surgical treatment for carpal tunnel syndrome." <em>Cochrane Database of Systematic Reviews</em>, evidence current to November 2022. <a href="https://www.cochrane.org/evidence/CD001552" target="_blank" rel="noopener nofollow">Cochrane</a></li>
+          <li>Atroshi I, Flondell M, Hofer M, Ranstam J. "Methylprednisolone injections for the carpal tunnel syndrome: a randomized, placebo-controlled trial." <em>Annals of Internal Medicine</em>, 2013;159(5):309-317. <a href="https://pubmed.ncbi.nlm.nih.gov/24026316/" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Local corticosteroid injection versus placebo for carpal tunnel syndrome." <em>Cochrane Database of Systematic Reviews</em>, 2023. <a href="https://pubmed.ncbi.nlm.nih.gov/36722795/" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Piazzini DB, et al. "A systematic review of conservative treatment of carpal tunnel syndrome." <em>Clinical Rehabilitation</em>, 2007. <a href="https://pubmed.ncbi.nlm.nih.gov/17613571/" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Goodyear-Smith F, Arroll B. "What can family physicians offer patients with carpal tunnel syndrome other than surgery? A systematic review of nonsurgical management." <em>Annals of Family Medicine</em>, 2004;2(3):267-273. <a href="https://www.annfammed.org/content/annalsfm/2/3/267.full.pdf" target="_blank" rel="noopener nofollow">Annals of Family Medicine</a></li>
+          <li>Garfinkel MS, et al. "Yoga-based intervention for carpal tunnel syndrome: a randomized trial." <em>JAMA</em>, 1998. <a href="https://pubmed.ncbi.nlm.nih.gov/9820263/" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Bhanderi D, et al. "Computer use and carpal tunnel syndrome: a case-control study." <em>Indian Journal of Occupational and Environmental Medicine</em>, 2017. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Bhanderi+computer+use+and+carpal+tunnel+syndrome+case+control+study" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Padua L, et al. "Systematic review of pregnancy-related carpal tunnel syndrome." <em>Muscle &amp; Nerve</em>, 2010. <a href="https://pubmed.ncbi.nlm.nih.gov/20976778/" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Meems M, et al. "Prevalence, course and determinants of carpal tunnel syndrome symptoms during pregnancy: a prospective study." <em>BJOG</em>, 2015. <a href="https://pubmed.ncbi.nlm.nih.gov/25778497/" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Don't delay treatment for carpal tunnel syndrome." <em>Harvard Health Publishing</em>, Harvard Medical School. <a href="https://www.health.harvard.edu/diseases-and-conditions/dont-delay-treatment-for-carpal-tunnel-syndrome" target="_blank" rel="noopener nofollow">Harvard Health</a></li>
+        </ol>
+      </section>
+
+      <aside class="jr-author" id="author-bio">
+        {%- if settings.founder_1_image != blank -%}
+          <img src="{{ settings.founder_1_image | image_url: width: 168 }}" alt="Dr Nachiket Pansey" width="84" height="84" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">NP</span>
+        {%- endif -%}
+        <div>
+          <p class="jr-author-eyebrow">About the author</p>
+          <h2>Dr Nachiket Pansey</h2>
+          <p class="jr-author-role">Orthopaedic Surgeon · Co-founder, Dr Collagen</p>
+          <p>Nerve compression at the wrist is one of the most common things an orthopaedic clinic sees, and one of the most commonly left too late. The pattern that brings people in is almost always the same — months of waking with a numb hand, a splint bought from a chemist, and a first appointment only once the grip starts to go.</p>
+          <p>He writes the Joint Health section of the Dr Collagen Journal. <a href="/pages/our-story">Read the founders' story →</a></p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+  <div class="jr-wrap jr-wrap--wide">
+    <section class="jr-related">
+      <h2>Keep reading</h2>
+      <div class="jr-related-grid">
+        <a class="jr-related-card" href="/pages/cervical-spondylosis">
+          <p class="jr-related-cat">Joint Health</p>
+          <h3>Cervical Spondylosis: Does It Mean My Neck Is Damaged?</h3>
+          <p class="jr-related-dek">The other common cause of a numb hand, and what a neck MRI report actually means.</p>
+        </a>
+        <a class="jr-related-card" href="/pages/vitamin-b12-deficiency-symptoms">
+          <p class="jr-related-cat">Joint Health</p>
+          <h3>Vitamin B12 Deficiency Symptoms: Which Ones Are Really B12?</h3>
+          <p class="jr-related-dek">Tingling, numbness and unsteadiness are the symptoms that matter, in both hands and both feet.</p>
+        </a>
+        <a class="jr-related-card" href="/pages/finger-joint-pain">
+          <p class="jr-related-cat">Joint Health</p>
+          <h3>Finger Joint Pain: Is It Arthritis, and What Actually Helps?</h3>
+          <p class="jr-related-dek">When the problem is the knuckles rather than the nerve, and which supplement has a hand trial.</p>
+        </a>
+      </div>
+    </section>
+  </div>
+</article>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Carpal Tunnel Syndrome: Why Do My Hands Go Numb at Night?",
+      "description": "Carpal tunnel syndrome is median nerve pressure at the wrist. Which fingers it affects, what the splint, injection and surgery trials found, and when to stop waiting.",
+      "image": "{{ 'skelecoll-bottle.png' | asset_url | prepend: request.origin }}",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "inLanguage": "en",
+      "articleSection": "Joint Health",
+      "keywords": "carpal tunnel syndrome, hands go numb at night, numbness in fingers at night, median nerve compression, wrist splint for carpal tunnel, carpal tunnel surgery",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ shop.url }}/pages/carpal-tunnel-syndrome" },
+      "author": {
+        "@type": "Person",
+        "name": "Dr Nachiket Pansey",
+        "jobTitle": "Orthopaedic Surgeon",
+        "description": "Orthopaedic surgeon and co-founder of Dr Collagen, writing the Joint Health section of the Dr Collagen Journal.",
+        "url": "{{ shop.url }}/pages/our-story"
+      },
+      "publisher": { "@type": "Organization", "name": "{{ shop.name }}", "url": "{{ shop.url }}" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ shop.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Journal", "item": "{{ shop.url }}/pages/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Carpal Tunnel Syndrome" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Why do my hands go numb at night but feel fine during the day?", "acceptedAnswer": { "@type": "Answer", "text": "Because the carpal tunnel is narrowest when the wrist is bent, and most people sleep with a bent wrist for hours at a time. Pressure on the median nerve rises and it stops conducting properly, so you wake with a dead hand that recovers when you shake it. Daytime symptoms usually appear later, which is why night-only numbness means early disease rather than mild disease." } },
+        { "@type": "Question", "name": "Which fingers does carpal tunnel syndrome affect?", "acceptedAnswer": { "@type": "Answer", "text": "The thumb, index and middle fingers and the thumb-side half of the ring finger. The median nerve does not supply the little finger, so numbness that clearly includes the little finger points to the ulnar nerve at the elbow or to a problem in the neck instead. This is the single most useful thing you can work out before seeing anyone." } },
+        { "@type": "Question", "name": "Should I wear a wrist splint at night for carpal tunnel?", "acceptedAnswer": { "@type": "Answer", "text": "It is reasonable to try for a few weeks, but the evidence is weaker than most people assume. The 2023 Cochrane review of 29 trials in 1,937 adults found insufficient evidence to say whether splinting works, with only low-certainty evidence from one 80-person trial that a night splint beats no treatment. Splints are cheap and safe, so trying one is sensible, but a splint is not a reason to delay getting the hand assessed." } },
+        { "@type": "Question", "name": "Does typing or computer work cause carpal tunnel syndrome?", "acceptedAnswer": { "@type": "Answer", "text": "The best Indian study on this found no such link. A case-control study of 137 patients and 274 controls from Gujarat, published in the Indian Journal of Occupational and Environmental Medicine in 2017, found computer use was actually lower among people with carpal tunnel syndrome than among controls (odds ratio 0.47). Obesity, short stature and education were the factors associated with it. Diabetes, thyroid disease, pregnancy and heavy or vibrating hand work are the better-established risk groups." } },
+        { "@type": "Question", "name": "Does collagen or any supplement help carpal tunnel syndrome?", "acceptedAnswer": { "@type": "Answer", "text": "No supplement has been shown to help. There is no randomised trial of collagen peptides, glucosamine or hyaluronic acid for carpal tunnel syndrome, and Skelecoll has never been tested for it. Two systematic reviews, in 2004 and 2007, concluded that vitamin B6 is ineffective, and high doses of B6 can themselves cause nerve symptoms. The only supplement with a positive controlled study is alpha-lipoic acid, which is not in any Dr Collagen product." } },
+        { "@type": "Question", "name": "Will carpal tunnel syndrome in pregnancy go away after the baby is born?", "acceptedAnswer": { "@type": "Answer", "text": "Usually, but not always. A 2010 systematic review found incidence of 7% to 43% on nerve testing and 31% to 62% clinically during pregnancy, and most cases settle in the weeks after delivery. The same review found symptoms still present in more than half of women at one year and about 30% at three years, so symptoms that persist well past delivery should be assessed rather than waited out." } },
+        { "@type": "Question", "name": "Does a steroid injection mean I can avoid surgery?", "acceptedAnswer": { "@type": "Answer", "text": "It usually delays surgery rather than preventing it. In the placebo-controlled trial published in Annals of Internal Medicine in 2013, 111 adults who had already failed splinting were given 80mg methylprednisolone, 40mg, or placebo, and the one-year surgery rates were 73%, 81% and 92%. Symptoms improved more with steroid at ten weeks, and a 2023 Cochrane review put the reduction in surgery at one year at a risk ratio of 0.84. An injection is a good way to get relief while you decide, not a reliable way to avoid an operation." } },
+        { "@type": "Question", "name": "How do I know whether I need surgery?", "acceptedAnswer": { "@type": "Answer", "text": "A nerve conduction study grades the severity, and the grade plus your symptoms decides it. Constant numbness, weakness, clumsiness, or visible flattening of the muscle at the base of the thumb all argue for prompt surgical assessment, because thenar wasting tends to persist even after the nerve is released. Cochrane found surgery produces roughly twice the rate of clinical improvement compared with splinting." } }
+      ]
+    }
+  ]
+}
+</script>
