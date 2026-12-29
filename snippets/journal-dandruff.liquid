@@ -1,0 +1,344 @@
+{% comment %}
+  JOURNAL ARTICLE — /pages/dandruff
+  Primary keyword ...... dandruff
+  Secondary ............ why do I have dandruff, how to get rid of dandruff permanently,
+                         does dandruff cause hair fall, dandruff causes, dry scalp vs dandruff,
+                         anti-dandruff shampoo which works
+  Product ............... Collabloom
+  Author ................ Dr Raashi Mehta (skin)
+  Published ............. 2026-12-29   Updated: 2026-12-29
+  Title tag / meta description live in layout/theme.liquid (dc_seo block).
+
+  NOTE: no .jr-quote block. Every existing Dr Raashi Mehta pull-quote is about
+  collagen dosing or sun protection, and none of them fits a scalp-yeast article,
+  so under the editorial rule the block is removed rather than forced.
+{% endcomment %}
+
+{% render 'journal-styles' %}
+
+<article class="jr">
+  <div class="jr-wrap">
+
+    <nav class="jr-crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> &nbsp;/&nbsp;
+      <a href="/pages/blog">Journal</a> &nbsp;/&nbsp;
+      <span aria-current="page">Dandruff</span>
+    </nav>
+
+    <header>
+      <p class="jr-eyebrow">Skin Science</p>
+      <h1 class="jr-h1">Dandruff: Why Does It Keep Coming Back?</h1>
+      <p class="jr-standfirst">Almost every page that explains dandruff is published by someone selling shampoo, and almost all of them imply the same thing: that the right bottle ends it. The trial evidence says something less marketable and more useful — dandruff is controlled rather than cured, and the reason it returns is written into how the scalp works.</p>
+
+      <div class="jr-byline">
+        {%- if settings.founder_2_image != blank -%}
+          <img src="{{ settings.founder_2_image | image_url: width: 92 }}" alt="Dr Raashi Mehta, Dermatologist at Dr Collagen" width="46" height="46" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">RM</span>
+        {%- endif -%}
+        <div class="jr-byline-txt">
+          <div class="jr-byline-name"><a href="#author-bio">Dr Raashi Mehta</a> · Dermatologist</div>
+          <div class="jr-byline-meta">
+            Published <time datetime="2026-12-29">29 December 2026</time>
+            &nbsp;·&nbsp; Updated <time datetime="2026-12-29">29 December 2026</time>
+            &nbsp;·&nbsp; 9 min read
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="jr-hero jr-hero--skin">
+      <img src="{{ 'collabloom-bottle.png' | asset_url }}"
+           alt="Collabloom marine collagen shot, in an article on what causes dandruff and why it keeps coming back"
+           width="420" height="560" loading="eager" fetchpriority="high">
+    </div>
+
+    <div class="jr-answer">
+      <h2>The short answer</h2>
+      <p><strong>Dandruff is controlled, not cured.</strong> The flaking comes from an interaction between the Malassezia yeast that lives on every scalp, your own sebum and your skin barrier, so it returns when treatment stops. A medicated shampoo used on a maintenance schedule keeps it down, and stopping that schedule is the single commonest reason dandruff comes back.</p>
+      <ul>
+        <li><strong>The yeast is on everyone, which is why it is not simply "an infection":</strong> Malassezia rises to roughly 1.5 to 2 times its normal level during dandruff, but no Malassezia species has ever satisfied Koch's postulates as the cause of it (<em>Indian Journal of Dermatology</em>, 2010).</li>
+        <li><strong>Ketoconazole 2% edges out zinc pyrithione 1%, but narrowly:</strong> in a 343-subject randomised trial, total dandruff severity improved 73% against 67% at four weeks. The trial was open-label, so everyone knew which bottle they held (<em>Skin Pharmacology and Applied Skin Physiology</em>, 2002).</li>
+        <li><strong>Treatment prevents relapse only while you keep using it:</strong> on weekly 1% selenium disulfide maintenance, 16.7% relapsed by week eight against 54.2% on the dummy shampoo.</li>
+        <li><strong>Honest limitation:</strong> no oral supplement — collagen included — has ever been tested against dandruff. Collabloom contains 1.5mg zinc, a nutritional amount swallowed, which is a different thing from the zinc pyrithione applied to a scalp.</li>
+      </ul>
+    </div>
+
+    <nav class="jr-toc" aria-label="Table of contents">
+      <h2>In this article</h2>
+      <ol>
+        <li><a href="#why">Why do I have dandruff?</a></li>
+        <li><a href="#hygiene">Is dandruff caused by dirty hair or a dry scalp?</a></li>
+        <li><a href="#winter">Why does dandruff get worse in winter?</a></li>
+        <li><a href="#hair-fall">Does dandruff cause hair fall?</a></li>
+        <li><a href="#what-works">What actually gets rid of dandruff?</a></li>
+        <li><a href="#permanent">Can dandruff be cured permanently?</a></li>
+        <li><a href="#oiling">Does hair oiling help dandruff or make it worse?</a></li>
+        <li><a href="#supplement">Will a collagen, biotin or zinc supplement help?</a></li>
+        <li><a href="#doctor">When to see a doctor</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <div class="jr-prose">
+
+      <h2 id="why">Why do I have dandruff?</h2>
+      <p>Because three things are true of your scalp at once, and only the first is unusual to you. A yeast called <em>Malassezia</em> lives on essentially every adult scalp; it feeds on the fatty acids in sebum and leaves behind by-products that some people's skin reacts to; and your own barrier decides how much that reaction shows. Dandruff is the visible result of that three-way interaction, not of a single invader.</p>
+      <p>This is why the "kill the fungus" story is only half right. A 2010 review in the <em>Indian Journal of Dermatology</em> — still the most quoted Indian paper on the subject — reports that Malassezia levels rise to about 1.5 to 2 times normal during dandruff, and in the same breath notes that no Malassezia species has yet fulfilled Koch's postulates as a dandruff pathogen. In plain terms: the yeast is implicated, the treatments that suppress it work, and nobody has shown it causes the condition on its own.</p>
+      <p>The evidence has moved further in that direction since. A 2011 overview in the <em>British Journal of Dermatology</em> set out the case for Malassezia largely on two pillars — it is abundant at affected sites, and antifungals improve the condition. More recent reviews have pushed back on how much weight those pillars can carry. A 2019 paper argued that host factors, sebum composition and a defective epidermal barrier may be what actually underlies seborrhoeic dermatitis, and a 2024 review in <em>Archives of Dermatological Research</em> concluded that the studies supporting the yeast-centred hypothesis are limited and inconsistent, placing immune regulation and barrier function at the centre with Malassezia in a secondary role.</p>
+      <p>For a reader, the practical consequence of that disagreement is encouraging rather than discouraging. If barrier and sebum matter as much as the yeast, then an antifungal shampoo is a lever rather than a cure, and the things that look boring — washing often enough, not stripping the scalp, treating it as skin — are doing real work alongside it.</p>
+
+      <div class="jr-stats">
+        <div class="jr-stat">
+          <p class="jr-stat-num">1.5–2×</p>
+          <p class="jr-stat-lbl">How far Malassezia rises above its normal level on a scalp during dandruff — while still failing Koch's postulates as the cause</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=dandruff+most+commercially+exploited+skin+disease" target="_blank" rel="noopener nofollow">Indian Journal of Dermatology, 2010</a></p>
+        </div>
+        <div class="jr-stat">
+          <p class="jr-stat-num">17.1%</p>
+          <p class="jr-stat-lbl">Dandruff prevalence among 393 men aged 18 to 50 in Thiruvallur district, Tamil Nadu — self-reported, in the same survey that found 60.3% reporting hair fall</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=hair+fall+hair+related+problems+males+Chennai+based+population" target="_blank" rel="noopener nofollow">Journal of Clinical and Diagnostic Research, 2018</a></p>
+        </div>
+        <div class="jr-stat">
+          <p class="jr-stat-num">41% vs 11%</p>
+          <p class="jr-stat-lbl">Improvement in dandruff severity score on 5% tea tree oil shampoo against placebo over four weeks, in 126 patients</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=treatment+of+dandruff+with+5%25+tea+tree+oil+shampoo" target="_blank" rel="noopener nofollow">Journal of the American Academy of Dermatology, 2002</a></p>
+        </div>
+      </div>
+
+      <h2 id="hygiene">Is dandruff caused by dirty hair or a dry scalp?</h2>
+      <p>Neither, and both beliefs lead people to do the wrong thing. Dandruff is not a hygiene failure — the yeast involved is a normal resident of clean scalps, and the 2010 Indian review makes the point that dandruff is the most commercially exploited skin complaint there is precisely because so little actual medical treatment is sought for it. People buy instead of asking.</p>
+      <p>The "dry scalp" confusion matters more, because it sends people towards heavy oils and away from washing. A genuinely dry scalp flakes finely, feels tight, and usually comes with dry skin elsewhere on the body; dandruff flakes are larger, often greasy or yellowish, and sit on a scalp that is frequently itchy. The two can look similar across a dark shirt and need opposite handling: dryness wants barrier repair, dandruff wants an antifungal wash. If your skin is dry everywhere in this weather, our piece on <a href="/pages/winter-dry-skin">winter dry skin</a> is the better starting point.</p>
+      <p>One more thing worth saying plainly: dandruff is not contagious. It is not passed on a comb, a pillow or a towel, because the organism involved is already on the next person's scalp too.</p>
+
+      <h2 id="winter">Why does dandruff get worse in winter?</h2>
+      <p>Because the same cold, dry air that cracks the skin on your shins also weakens the scalp barrier, and a weaker barrier reacts more to what the yeast is doing. The 2010 <em>Indian Journal of Dermatology</em> review records the seasonal pattern directly — dandruff generally worsens in winter — and the same Belgian group that ran most of the shampoo trials reported a five-year follow-up in which dandruff severity and telogen counts both moved in yearly rhythms rather than staying flat.</p>
+      <p>Three winter habits make it measurably worse, and all three are common in Indian homes from December to February:</p>
+      <ol>
+        <li><strong>Washing less often.</strong> Cold water is unpleasant, so hair gets washed twice a week instead of four times, and sebum and scale accumulate between washes. Frequency is part of the treatment, not an optional extra.</li>
+        <li><strong>Very hot water.</strong> It strips the lipids the barrier needs and leaves the scalp itchier than it started. Warm, not hot.</li>
+        <li><strong>Heavier oiling, left on longer.</strong> More on that below, because the folk evidence and the trial evidence disagree in an interesting way.</li>
+      </ol>
+
+      <h2 id="hair-fall">Does dandruff cause hair fall?</h2>
+      <p>It is associated with more shedding, but there is no good evidence it causes baldness, and the distinction is the whole answer. The best study on this question treated 150 men who had telogen effluvium alongside dandruff with three 1% shampoos — ketoconazole, piroctone olamine and zinc pyrithione — and published the result in the <em>International Journal of Cosmetic Science</em> in 2002. Shedding fell in every arm: 17.3% with ketoconazole, 16.5% with piroctone olamine, 10.1% with zinc pyrithione. Hair <em>density</em> was unchanged.</p>
+      <p>Read that pairing carefully, because almost every shampoo advertisement in India misreports it. Treating the dandruff reduced how much hair came out; it did not grow hair back, and it did not change how much hair was on the head. The same researchers were candid that it is not clear whether the relationship between dandruff and shedding is causal or circumstantial at all.</p>
+      <p>The Indian survey data shows why the two get fused in people's minds. In that Tamil Nadu study of 393 men, 60.3% reported hair fall and 17.1% reported dandruff — so a great many men have both at once, and the one they can see on their shoulders gets the blame for the one they see in the drain. If your main complaint is shedding rather than flaking, the work-up matters more than the shampoo: our guide to the <a href="/pages/blood-tests-for-hair-fall">blood tests worth doing before you buy supplements</a> covers what to check first, and <a href="/pages/hard-water-hair-fall">hard water hair fall</a> deals with the other thing commonly blamed for it.</p>
+      <p>Scratching is the one route by which dandruff does cost you hair, and it is mechanical rather than biological. Persistent, hard scratching breaks shafts and inflames the follicle opening. That is an argument for treating the itch promptly, not for accepting it.</p>
+
+      <h2 id="what-works">What actually gets rid of dandruff?</h2>
+      <p>A medicated shampoo, left on the scalp long enough to work, used often enough to matter, and then continued at a lower frequency once it is clear. Four actives have real randomised evidence behind them, and the differences between them are smaller than the marketing suggests.</p>
+
+      <div class="jr-table-scroll">
+        <table class="jr-table">
+          <thead><tr><th scope="col">Active</th><th scope="col">What the trials found</th><th scope="col">The caveat</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Ketoconazole 2%</th><td>Beat zinc pyrithione 1% in a 343-subject randomised trial: 73% against 67% improvement in total dandruff severity at four weeks, and significantly better overall clearing across treatment and follow-up (p = 0.004), with fewer recurrences.</td><td>Open-label — patients and assessors knew the allocation — and the margin over zinc pyrithione is modest.</td></tr>
+            <tr><th scope="row">Zinc pyrithione 1%</th><td>Effective in the same trial and better tolerated cosmetically: in a crossover study of 40 women, 75% preferred a 1% pyrithione zinc conditioning shampoo over 2% ketoconazole on overall performance.</td><td>That preference study measured hair feel, not scalp control. An older Thai comparison found no significant difference in efficacy between the two actives at all.</td></tr>
+            <tr><th scope="row">Selenium sulfide 1–2.5%</th><td>The strongest maintenance data: used once weekly after an initial clearing phase, relapse was 8.1% at four weeks and 16.7% at eight, against 41.7% and 54.2% on the vehicle shampoo.</td><td>Can discolour chemically treated or very light hair, and most of its trial data sits in seborrhoeic dermatitis rather than ordinary dandruff.</td></tr>
+            <tr><th scope="row">Ciclopirox 1%</th><td>Improved signs and symptoms significantly at four weeks at once, twice and three times weekly, with the benefit rising slightly with frequency, and reduces relapse for up to 12 weeks after the clearing phase.</td><td>Less widely stocked in India than the other three, and usually the more expensive option.</td></tr>
+            <tr><th scope="row">Tea tree oil 5%</th><td>The one herbal option with a proper trial: 126 patients randomised, 41% improvement in the quadrant-area-severity score against 11% on placebo over four weeks, with no adverse effects.</td><td>Single-blind, and tea tree oil has an unmistakable smell, so participants could very likely tell which shampoo they had.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Three points about <em>how</em> to use them decide more than which one you pick:</p>
+      <ol>
+        <li><strong>It is a scalp treatment, not a hair wash.</strong> Work it into the scalp itself and leave it there for three to five minutes before rinsing. A 30-second lather that mostly touched your hair has not treated anything.</li>
+        <li><strong>Frequency first, strength second.</strong> The ciclopirox frequency trial found that even once a week helped, with a little more benefit at two and three times. Most people with active dandruff do better on two to three medicated washes a week than on one heroic one.</li>
+        <li><strong>Rotate if a shampoo stops working.</strong> There is no trial proving tolerance, but switching between actives is standard dermatology practice and costs nothing.</li>
+      </ol>
+
+      <h2 id="permanent">Can dandruff be cured permanently?</h2>
+      <p>No, and any page promising otherwise is selling something. The 2023 systematic review of topical treatments for seborrhoeic dermatitis of the scalp states the position without flourish: the condition tends to relapse after treatment, and long-term outcomes and relapse prevention are scarcely studied at all.</p>
+      <p>What the evidence does support is maintenance. The selenium disulfide trial above is the clearest demonstration — a two-week clearing phase, then once-weekly medicated washing with ordinary shampoo in between, held relapse at 16.7% by week eight while the dummy group went to 54.2%. The benefit persisted only in the group that kept going. That is the actual answer to "how do I get rid of dandruff permanently": you do not stop, you step down.</p>
+      <p>This is also where the commercial incentives and the clinical advice happen to align, which is worth naming so you can discount it appropriately. Shampoo companies benefit from repeat purchase, and the maintenance evidence tells you to repeat-purchase. The reason to believe it anyway is that the relapse figures come from controlled trials with a vehicle arm, not from a brand's own claim.</p>
+
+      <h2 id="oiling">Does hair oiling help dandruff or make it worse?</h2>
+      <p>The honest answer surprised me when I went looking for it. The mechanistic argument says oiling should make dandruff worse: Malassezia is lipid-dependent, it metabolises the fatty acids in sebum, and adding oil is adding its food supply. That logic is sound as far as it goes, and it is why most dermatologists, including me, have told patients with active dandruff to cut back on <em>champi</em>.</p>
+      <p>The one substantial trial does not support it. A 16-week study of 140 people with healthy and dandruff-prone scalps, published in <em>Scientific Reports</em> in 2021, found that coconut oil application increased <em>Cutibacterium acnes</em> and <em>Malassezia globosa</em> on dandruff-prone scalps — and that those increases were <em>negatively</em> correlated with dandruff parameters. More of the organism went with less dandruff, not more. The authors framed coconut oil as enriching healthy commensals rather than feeding a pathogen.</p>
+      <p>I would not rewrite anyone's routine on one study. What I would say is this: there is no randomised trial showing that hair oiling causes or worsens dandruff, the "oil feeds the yeast" claim is mechanism rather than evidence, and the practical problem with heavy oiling in a dandruff-prone scalp is usually that the oil is left on for days and not properly washed out. Oil before a wash, not instead of one.</p>
+
+      <h2 id="supplement">Will a collagen, biotin or zinc supplement help?</h2>
+      <p>No. There is no trial of an oral collagen supplement for dandruff or seborrhoeic dermatitis, and that includes ours. Dandruff is a surface problem driven by yeast, sebum and barrier on the outside of the scalp, and it responds to things you put on that surface.</p>
+      <p>The supplement ingredients people most often hope will help are the weakest part of the evidence base. A 2021 review in the <em>Journal of the American Academy of Dermatology</em> assessed zinc, biotin, vitamin D, nicotinamide and Polypodium across dermatology and concluded that current evidence is insufficient to recommend biotin or zinc supplements at all. For biotin specifically in infant seborrhoeic dermatitis — cradle cap, the one place it was actually tested — the controlled trials found no benefit, and its role in adult seborrhoeic dermatitis has not been studied.</p>
+      <p>A 2024 systematic review in <em>JMIR Dermatology</em> did find lower serum zinc, vitamin D and vitamin E in people with seborrhoeic dermatitis than in controls. That is an association in blood levels, and the authors' own conclusion was a call for interventional studies to be done, because they have not been. Lower levels in patients is not the same finding as supplementation helping patients.</p>
+      <p>The confusion worth clearing up is the word zinc. The zinc with evidence in dandruff is <strong>zinc pyrithione</strong>, a topical antifungal compound applied to the scalp at 1% in a shampoo. The zinc in a supplement is a dietary mineral swallowed in milligrams. They share a metal and nothing else. <a href="/pages/collagen-for-hair">Collabloom's 1.5mg of zinc and 45mcg of biotin</a> are nutritional amounts that contribute to a daily intake; neither is, or substitutes for, a medicated shampoo.</p>
+
+      <a class="jr-product" href="/products/collabloom">
+        <img src="{{ 'collabloom-bottle.png' | asset_url }}" alt="Collabloom collagen shot" width="240" height="240" loading="lazy">
+        <div>
+          <p class="jr-product-eyebrow">A daily skin supplement — not a treatment for dandruff</p>
+          <h3>Collabloom</h3>
+          <p>8,000mg Japanese hydrolysed marine collagen per 30ml shot, with 250mg glutathione, 250mg vitamin C from amla, 240mg Polypodium leucotomos, 100mg hyaluronic acid, 30mg oral ceramides, 20mg niacinamide, 1.5mg zinc and 45mcg biotin. Wild Berry, stevia-sweetened, 35 kcal, no added sugar. From fish, so not vegetarian.</p>
+          <span class="jr-cta">See the full formula →</span>
+        </div>
+      </a>
+
+      <h2 id="doctor">When to see a doctor</h2>
+      <p>Most dandruff never needs a consultation. These do:</p>
+      <ul>
+        <li>Four weeks of correct medicated shampoo use, at two to three washes a week with contact time, has made no difference.</li>
+        <li>The scaling and redness extend beyond the scalp — eyebrows, the sides of the nose, behind the ears, the chest. That pattern is seborrhoeic dermatitis rather than simple dandruff and is usually treated differently.</li>
+        <li>The plaques are thick and silvery and run past the hairline onto the forehead or neck, which raises the question of scalp psoriasis.</li>
+        <li>There is hair loss in defined patches, or any smooth, shiny area where the follicle openings have disappeared — scarring hair loss is urgent, because what is lost there does not come back.</li>
+        <li>The scalp has pustules, crusting, weeping or tenderness, or there is sudden severe itching with broken skin.</li>
+        <li>You have diabetes, are immunosuppressed, or have Parkinson's disease, all of which change both the likelihood and the management of seborrhoeic dermatitis.</li>
+        <li>It is an infant with scaling on the scalp — cradle cap is managed quite differently from adult dandruff, and oral biotin is not part of it.</li>
+      </ul>
+
+      <p class="jr-disclaimer">
+        This article is for general information and is not medical advice. Nutritional supplements
+        are not intended to diagnose, treat, cure or prevent any disease. If you are pregnant,
+        breastfeeding, taking prescription medication, or have a known fish or shellfish allergy,
+        speak to a qualified healthcare professional before starting supplementation.
+      </p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="jr-faq">
+        <details>
+          <summary>How do I get rid of dandruff permanently?</summary>
+          <p>You cannot, and no product does. Dandruff is controlled rather than cured, because the yeast involved is a permanent resident of the scalp. The approach with trial evidence behind it is a clearing phase with a medicated shampoo followed by continued weekly use: on once-weekly 1% selenium disulfide maintenance, 16.7% relapsed by eight weeks against 54.2% on a dummy shampoo.</p>
+        </details>
+        <details>
+          <summary>Is dandruff caused by a dry scalp?</summary>
+          <p>No, and treating it as dryness usually makes it worse. Dry scalp flakes finely, feels tight and comes with dry skin elsewhere on the body. Dandruff flakes are larger and often greasy or yellowish, with itching, and it needs an antifungal wash rather than heavier oil. Both can worsen in winter, which is why the two get confused.</p>
+        </details>
+        <details>
+          <summary>Does dandruff cause hair loss?</summary>
+          <p>It is linked to more shedding but there is no good evidence it causes baldness. In 150 men with shedding and dandruff, 1% ketoconazole, piroctone olamine and zinc pyrithione shampoos cut hair shedding by 17.3%, 16.5% and 10.1% respectively, while hair density was unchanged, published in the International Journal of Cosmetic Science in 2002. The researchers noted it is unclear whether the link is causal at all. Hard scratching does break hair, which is a reason to treat the itch.</p>
+        </details>
+        <details>
+          <summary>Is dandruff contagious?</summary>
+          <p>No. It cannot be passed on a comb, a towel or a pillow, because the Malassezia yeast involved already lives on essentially every adult scalp. What differs between people is how their sebum and skin barrier respond to it, not whether they are carrying it.</p>
+        </details>
+        <details>
+          <summary>Does oiling the scalp help dandruff or make it worse?</summary>
+          <p>No randomised trial shows that hair oiling causes or worsens dandruff. The argument that it does is mechanistic, because Malassezia feeds on lipids. The one substantial study, a 16-week trial in 140 people published in Scientific Reports in 2021, found coconut oil increased Malassezia globosa and Cutibacterium acnes on dandruff-prone scalps and that those increases went with lower dandruff scores. The practical caution is to oil before a wash rather than leaving it on for days.</p>
+        </details>
+        <details>
+          <summary>Will taking collagen or biotin help my dandruff?</summary>
+          <p>No. No oral collagen supplement has ever been tested against dandruff or seborrhoeic dermatitis, and a 2021 review in the Journal of the American Academy of Dermatology concluded that evidence is insufficient to recommend biotin or zinc supplements in dermatology at all. Collabloom contains 1.5mg zinc and 45mcg biotin as nutritional amounts, which is not the same thing as the 1% zinc pyrithione in a medicated shampoo.</p>
+        </details>
+        <details>
+          <summary>Which anti-dandruff shampoo works best?</summary>
+          <p>Ketoconazole 2% has the best head-to-head result, improving total dandruff severity 73% against 67% for zinc pyrithione 1% at four weeks in a 343-subject trial, though that trial was open-label and the margin is small. Selenium sulfide has the strongest maintenance data and ciclopirox 1% works at any frequency from once to three times weekly. How you use it matters more than which you choose.</p>
+        </details>
+        <details>
+          <summary>Why does my dandruff get worse in winter?</summary>
+          <p>Cold, dry air weakens the scalp barrier, and a weaker barrier reacts more to what the yeast is doing. The 2010 Indian Journal of Dermatology review records that dandruff generally worsens in winter. Washing less often because the water is cold, using very hot water, and leaving heavy oil on for days all add to it.</p>
+        </details>
+      </div>
+
+      <section class="jr-sources">
+        <h2>Sources</h2>
+        <ol>
+          <li>Ranganathan S, Mukhopadhyay T. "Dandruff: the most commercially exploited skin disease." <em>Indian Journal of Dermatology</em>, 2010;55(2):130-134. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=dandruff+most+commercially+exploited+skin+disease" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Malassezia, dandruff and seborrhoeic dermatitis: an overview." <em>British Journal of Dermatology</em>, 2011;165 Suppl 2:2-8. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Malassezia+dandruff+and+seborrhoeic+dermatitis+an+overview" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Seborrheic dermatitis — looking beyond Malassezia." <em>Experimental Dermatology</em>, 2019. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=seborrheic+dermatitis+looking+beyond+Malassezia" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Review of the Malassezia hypothesis in seborrhoeic dermatitis and dandruff. <em>Archives of Dermatological Research</em>, 2024. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Malassezia+hypothesis+seborrheic+dermatitis+immune+dysregulation+barrier+2024" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Piérard-Franchimont C, et al. "A multicenter randomized trial of ketoconazole 2% and zinc pyrithione 1% shampoos in severe dandruff and seborrheic dermatitis." <em>Skin Pharmacology and Applied Skin Physiology</em>, 2002;15(6):434-441. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=multicenter+randomized+trial+ketoconazole+2%25+zinc+pyrithione+1%25+shampoos+severe+dandruff" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Piérard-Franchimont C, et al. "Nudging hair shedding by antidandruff shampoos: a comparison of 1% ketoconazole, 1% piroctone olamine and 1% zinc pyrithione formulations." <em>International Journal of Cosmetic Science</em>, 2002;24(5):249-256. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=nudging+hair+shedding+by+antidandruff+shampoos" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Satchell AC, et al. "Treatment of dandruff with 5% tea tree oil shampoo." <em>Journal of the American Academy of Dermatology</em>, 2002;47(6):852-855. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=treatment+of+dandruff+with+5%25+tea+tree+oil+shampoo" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"A community-based cross-sectional study on hair fall and hair related problems among males of age 18-50 years, Chennai." <em>Journal of Clinical and Diagnostic Research</em>, 2018. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=hair+fall+hair+related+problems+males+Chennai+based+population" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Thompson KG, Kim N. "Dietary supplements in dermatology: a review of the evidence for zinc, biotin, vitamin D, nicotinamide, and Polypodium." <em>Journal of the American Academy of Dermatology</em>, 2021;84(4):1042-1050. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=dietary+supplements+in+dermatology+zinc+biotin+vitamin+D+nicotinamide+Polypodium" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Systematic review of nutrition and seborrheic dermatitis, reporting lower serum zinc, vitamin D and vitamin E in patients. <em>JMIR Dermatology</em>, 2024;7:e50143. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=nutrition+seborrheic+dermatitis+systematic+review+zinc+vitamin+D+vitamin+E" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Topical treatments for seborrhoeic dermatitis of the scalp: a systematic review," reporting that relapse prevention is scarcely studied. 2023. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=topical+treatments+seborrheic+dermatitis+scalp+systematic+review+relapse" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Randomised trial of once-weekly 1% selenium disulfide shampoo as maintenance after a clearing phase, reporting relapse of 8.1% and 16.7% against 41.7% and 54.2% on vehicle. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=selenium+disulfide+shampoo+maintenance+seborrheic+dermatitis+relapse+randomized" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Trial of 1% ciclopirox shampoo at once, twice and three times weekly in seborrhoeic dermatitis of the scalp. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=ciclopirox+1%25+shampoo+once+twice+three+times+weekly+seborrheic+dermatitis+scalp" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Saxena R, et al. "Longitudinal study of the scalp microbiome suggests coconut oil to enrich healthy scalp commensals." <em>Scientific Reports</em>, 2021;11:7220. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=longitudinal+scalp+microbiome+coconut+oil+healthy+scalp+commensals" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"A comparison of hair quality and cosmetic acceptance following the use of two anti-dandruff shampoos." <em>Journal of Cosmetic Dermatology</em>, 2005. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=comparison+hair+quality+cosmetic+acceptance+two+anti-dandruff+shampoos" target="_blank" rel="noopener nofollow">PubMed</a></li>
+        </ol>
+      </section>
+
+      <aside class="jr-author" id="author-bio">
+        {%- if settings.founder_2_image != blank -%}
+          <img src="{{ settings.founder_2_image | image_url: width: 168 }}" alt="Dr Raashi Mehta" width="84" height="84" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">RM</span>
+        {%- endif -%}
+        <div>
+          <p class="jr-author-eyebrow">About the author</p>
+          <h2>Dr Raashi Mehta</h2>
+          <p class="jr-author-role">Dermatologist · Co-founder, Dr Collagen</p>
+          <p>Dandruff is one of the few complaints where patients arrive having already tried more products than a dermatologist would ever prescribe, and where the consultation is mostly about technique rather than ingredients. Dr Mehta spends most of these appointments on two things: how long the shampoo stays on the scalp, and what happens in the month after it starts working, which is when almost everyone stops.</p>
+          <p>She writes the Skin Science section. <a href="/pages/our-story">Read the founders' story →</a></p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+  <div class="jr-wrap jr-wrap--wide">
+    <section class="jr-related">
+      <h2>Keep reading</h2>
+      <div class="jr-related-grid">
+        <a class="jr-related-card" href="/pages/hard-water-hair-fall">
+          <p class="jr-related-cat">Skin Science</p>
+          <h3>Hard Water Hair Fall: Is Your Shower Water Really the Cause?</h3>
+          <p class="jr-related-dek">The other thing blamed for hair in the drain, and what two Indian trichology studies actually measured.</p>
+        </a>
+        <a class="jr-related-card" href="/pages/blood-tests-for-hair-fall">
+          <p class="jr-related-cat">Skin Science</p>
+          <h3>Blood Tests for Hair Fall: What to Check Before You Buy Supplements</h3>
+          <p class="jr-related-dek">If the shedding matters more to you than the flaking, this is the work-up to do first.</p>
+        </a>
+        <a class="jr-related-card" href="/pages/winter-dry-skin">
+          <p class="jr-related-cat">Skin Science</p>
+          <h3>Winter Dry Skin: Why Does It Happen and What Actually Helps?</h3>
+          <p class="jr-related-dek">The barrier side of the same winter problem, for flaking that is dryness rather than dandruff.</p>
+        </a>
+      </div>
+    </section>
+  </div>
+</article>
+
+{% comment %} ─── Structured data: Article + Breadcrumb + FAQ ─────────────── {% endcomment %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Dandruff: Why Does It Keep Coming Back?",
+      "description": "Dandruff is controlled, not cured. What the Malassezia evidence actually shows, how ketoconazole, zinc pyrithione, selenium sulfide and tea tree oil compare in trials, whether dandruff causes hair fall, and why no oral supplement has been tested for it.",
+      "image": "{{ 'collabloom-bottle.png' | asset_url | prepend: 'https:' }}",
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "inLanguage": "en",
+      "articleSection": "Skin Science",
+      "keywords": "dandruff, why do I have dandruff, how to get rid of dandruff permanently, does dandruff cause hair fall, dandruff causes, dry scalp vs dandruff, anti-dandruff shampoo",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ shop.url }}/pages/dandruff" },
+      "author": {
+        "@type": "Person",
+        "name": "Dr Raashi Mehta",
+        "jobTitle": "Dermatologist",
+        "description": "Dermatologist and co-founder of Dr Collagen, writing the Skin Science section",
+        "url": "{{ shop.url }}/pages/our-story"
+      },
+      "publisher": { "@type": "Organization", "name": "{{ shop.name }}", "url": "{{ shop.url }}" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ shop.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Journal", "item": "{{ shop.url }}/pages/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Dandruff" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How do I get rid of dandruff permanently?", "acceptedAnswer": { "@type": "Answer", "text": "You cannot, and no product does. Dandruff is controlled rather than cured, because the yeast involved is a permanent resident of the scalp. The approach with trial evidence behind it is a clearing phase with a medicated shampoo followed by continued weekly use: on once-weekly 1% selenium disulfide maintenance, 16.7% relapsed by eight weeks against 54.2% on a dummy shampoo." } },
+        { "@type": "Question", "name": "Is dandruff caused by a dry scalp?", "acceptedAnswer": { "@type": "Answer", "text": "No, and treating it as dryness usually makes it worse. Dry scalp flakes finely, feels tight and comes with dry skin elsewhere on the body. Dandruff flakes are larger and often greasy or yellowish, with itching, and it needs an antifungal wash rather than heavier oil. Both can worsen in winter, which is why the two get confused." } },
+        { "@type": "Question", "name": "Does dandruff cause hair loss?", "acceptedAnswer": { "@type": "Answer", "text": "It is linked to more shedding but there is no good evidence it causes baldness. In 150 men with shedding and dandruff, 1% ketoconazole, piroctone olamine and zinc pyrithione shampoos cut hair shedding by 17.3%, 16.5% and 10.1% respectively, while hair density was unchanged, published in the International Journal of Cosmetic Science in 2002. The researchers noted it is unclear whether the link is causal at all. Hard scratching does break hair, which is a reason to treat the itch." } },
+        { "@type": "Question", "name": "Is dandruff contagious?", "acceptedAnswer": { "@type": "Answer", "text": "No. It cannot be passed on a comb, a towel or a pillow, because the Malassezia yeast involved already lives on essentially every adult scalp. What differs between people is how their sebum and skin barrier respond to it, not whether they are carrying it." } },
+        { "@type": "Question", "name": "Does oiling the scalp help dandruff or make it worse?", "acceptedAnswer": { "@type": "Answer", "text": "No randomised trial shows that hair oiling causes or worsens dandruff. The argument that it does is mechanistic, because Malassezia feeds on lipids. The one substantial study, a 16-week trial in 140 people published in Scientific Reports in 2021, found coconut oil increased Malassezia globosa and Cutibacterium acnes on dandruff-prone scalps and that those increases went with lower dandruff scores. The practical caution is to oil before a wash rather than leaving it on for days." } },
+        { "@type": "Question", "name": "Will taking collagen or biotin help my dandruff?", "acceptedAnswer": { "@type": "Answer", "text": "No. No oral collagen supplement has ever been tested against dandruff or seborrhoeic dermatitis, and a 2021 review in the Journal of the American Academy of Dermatology concluded that evidence is insufficient to recommend biotin or zinc supplements in dermatology at all. Collabloom contains 1.5mg zinc and 45mcg biotin as nutritional amounts, which is not the same thing as the 1% zinc pyrithione in a medicated shampoo." } },
+        { "@type": "Question", "name": "Which anti-dandruff shampoo works best?", "acceptedAnswer": { "@type": "Answer", "text": "Ketoconazole 2% has the best head-to-head result, improving total dandruff severity 73% against 67% for zinc pyrithione 1% at four weeks in a 343-subject trial, though that trial was open-label and the margin is small. Selenium sulfide has the strongest maintenance data and ciclopirox 1% works at any frequency from once to three times weekly. How you use it matters more than which you choose." } },
+        { "@type": "Question", "name": "Why does my dandruff get worse in winter?", "acceptedAnswer": { "@type": "Answer", "text": "Cold, dry air weakens the scalp barrier, and a weaker barrier reacts more to what the yeast is doing. The 2010 Indian Journal of Dermatology review records that dandruff generally worsens in winter. Washing less often because the water is cold, using very hot water, and leaving heavy oil on for days all add to it." } }
+      ]
+    }
+  ]
+}
+</script>
