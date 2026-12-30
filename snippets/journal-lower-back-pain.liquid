@@ -1,0 +1,340 @@
+{% comment %}
+  JOURNAL ARTICLE — /pages/lower-back-pain
+  Primary keyword ...... lower back pain
+  Secondary ............ why does my lower back hurt, do I need an MRI for back pain,
+                         lower back pain treatment, back pain from sitting, kidney pain vs back pain
+  Product ............... Skelecoll
+  Author ................ Dr Nachiket Pansey (joints)
+  Published ............. 2026-12-30   Updated: 2026-12-30
+  Title tag / meta description live in layout/theme.liquid (dc_seo block).
+{% endcomment %}
+
+{% render 'journal-styles' %}
+
+<article class="jr">
+  <div class="jr-wrap">
+
+    <nav class="jr-crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> &nbsp;/&nbsp;
+      <a href="/pages/blog">Journal</a> &nbsp;/&nbsp;
+      <span aria-current="page">Lower Back Pain</span>
+    </nav>
+
+    <header>
+      <p class="jr-eyebrow">Joint Health</p>
+      <h1 class="jr-h1">Lower Back Pain: Why Does It Hurt, and Do I Need an MRI?</h1>
+      <p class="jr-standfirst">In most people with ordinary lower back pain, no specific cause is ever found — and that is the reassuring answer, not the frustrating one. The hard part is knowing which small minority needs a scan today, and why getting one too early can leave you worse off.</p>
+
+      <div class="jr-byline">
+        {%- if settings.founder_1_image != blank -%}
+          <img src="{{ settings.founder_1_image | image_url: width: 92 }}" alt="Dr Nachiket Pansey, Orthopaedic Surgeon at Dr Collagen" width="46" height="46" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">NP</span>
+        {%- endif -%}
+        <div class="jr-byline-txt">
+          <div class="jr-byline-name"><a href="#author-bio">Dr Nachiket Pansey</a> · Orthopaedic Surgeon</div>
+          <div class="jr-byline-meta">
+            Published <time datetime="2026-12-30">30 December 2026</time>
+            &nbsp;·&nbsp; Updated <time datetime="2026-12-30">30 December 2026</time>
+            &nbsp;·&nbsp; 9 min read
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="jr-hero jr-hero--joint">
+      <img src="{{ 'skelecoll-bottle.png' | asset_url }}"
+           alt="Skelecoll marine collagen shot, the Dr Collagen joint and bone formula discussed in this article on lower back pain"
+           width="420" height="560" loading="eager" fetchpriority="high">
+    </div>
+
+    <div class="jr-answer">
+      <h2>The short answer</h2>
+      <p><strong>Most lower back pain is mechanical and non-specific, meaning no single structure can be blamed for it, and it improves without a scan.</strong> An MRI is needed urgently only if red flags are present: new bladder or bowel trouble, saddle numbness, progressive leg weakness, fever, unexplained weight loss, or a history of cancer.</p>
+      <ul>
+        <li><strong>How common:</strong> low back pain is the world's leading cause of disability, affecting about 619 million people and accounting for 69.0 million years lived with disability.</li>
+        <li><strong>Why scans mislead:</strong> disc degeneration appears on imaging in 37% of symptom-free 20-year-olds and 96% of symptom-free 80-year-olds.</li>
+        <li><strong>What works:</strong> exercise therapy beat no treatment by 15.2 points of pain on a 0-100 scale in a 2021 Cochrane review. Paracetamol beat placebo by nothing at all in a 1,652-person trial.</li>
+        <li><strong>The honest limit:</strong> no collagen supplement has ever been tested against placebo for lower back pain on its own. Skelecoll is not a treatment for it and we do not present it as one.</li>
+      </ul>
+    </div>
+
+    <nav class="jr-toc" aria-label="Table of contents">
+      <h2>In this article</h2>
+      <ol>
+        <li><a href="#why">Why does my lower back hurt?</a></li>
+        <li><a href="#emergency">When lower back pain needs a doctor today</a></li>
+        <li><a href="#mri">Do I need an MRI for lower back pain?</a></li>
+        <li><a href="#what-helps">What actually helps lower back pain?</a></li>
+        <li><a href="#kidney">Is it my back or my kidneys?</a></li>
+        <li><a href="#desk">Is my desk job causing this?</a></li>
+        <li><a href="#supplements">Can collagen or any supplement help lower back pain?</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <div class="jr-prose">
+
+      <h2 id="why">Why does my lower back hurt?</h2>
+      <p>In the large majority of cases, the honest answer is that nobody can name the exact structure, and that this is normal rather than a failure of diagnosis. Clinicians call it non-specific low back pain: the muscles, discs, facet joints and ligaments of the lumbar spine all share the same nerve supply, so pain arising from any of them feels much the same and cannot be told apart by examination or by scan.</p>
+      <p>A small proportion is different. Nerve root pain that travels down the leg past the knee is a distinct problem with a distinct natural history, which we cover separately in <a href="/pages/sciatica">why the pain runs down your leg and what helps</a>. A smaller group again has a specific cause — fracture, infection, inflammatory arthritis, or cancer — and those are what the red flags in the next section are designed to catch.</p>
+      <p>Scale explains why this matters. The Global Burden of Disease analysis in <em>The Lancet Rheumatology</em> in 2023 found low back pain to be the leading cause of disability worldwide, affecting roughly 619 million people and accounting for 69.0 million years lived with disability. In India, a 2025 systematic review and meta-analysis of work-related musculoskeletal disorders put the pooled prevalence at 0.60, or 60% of workers across the occupations studied.</p>
+
+      <div class="jr-stats">
+        <div class="jr-stat">
+          <p class="jr-stat-num">619m</p>
+          <p class="jr-stat-lbl">people affected worldwide, making low back pain the leading cause of disability on earth</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=global+regional+and+national+burden+of+low+back+pain+1990-2020+global+burden+of+disease" target="_blank" rel="noopener nofollow">Lancet Rheumatology, 2023</a></p>
+        </div>
+        <div class="jr-stat">
+          <p class="jr-stat-num">96%</p>
+          <p class="jr-stat-lbl">of symptom-free 80-year-olds show disc degeneration on imaging, as do 37% of symptom-free 20-year-olds</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=systematic+literature+review+of+imaging+features+of+spinal+degeneration+in+asymptomatic+populations" target="_blank" rel="noopener nofollow">AJNR, 2015</a></p>
+        </div>
+        <div class="jr-stat">
+          <p class="jr-stat-num">66.7%</p>
+          <p class="jr-stat-lbl">of 200 Indian software professionals reported lower back symptoms in the previous 12 months</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=exploring+musculoskeletal+disorders+and+ergonomic+challenges+among+software+professionals" target="_blank" rel="noopener nofollow">J Family Med Prim Care, 2025</a></p>
+        </div>
+      </div>
+
+      <h2 id="emergency">When lower back pain needs a doctor today</h2>
+      <p>This section comes before the one on scans deliberately, because the whole case for patience depends on first ruling these out. Go to a hospital the same day if you have any of the following.</p>
+      <ul>
+        <li><strong>Any new difficulty passing urine</strong>, loss of the urge to go, or loss of bladder or bowel control. This is the single most important symptom on the list.</li>
+        <li><strong>Numbness around the genitals, perineum or inner thighs</strong> — the area that would touch a saddle.</li>
+        <li><strong>New weakness in both legs</strong>, or pain running down both legs at once.</li>
+        <li><strong>Loss of sexual function</strong> appearing alongside back pain.</li>
+      </ul>
+      <p>Together these suggest cauda equina syndrome, compression of the nerve bundle at the base of the spinal cord. UK national guidance treats it as a neurosurgical emergency requiring decompression within 48 hours and ideally within 24, and advises that it cannot be excluded on clinical examination alone, so an emergency MRI is indicated even when the examination looks normal.</p>
+      <p>See a doctor promptly, though not within the hour, if your back pain comes with fever or night sweats, unexplained weight loss, a history of cancer, significant trauma such as a fall from height or a road accident, or pain clearly worse at night or at rest — and if you are on long-term steroids or have known osteoporosis, where a vertebral fracture can follow very minor trauma. Pain not improving at all after six weeks also deserves a second look.</p>
+
+      <h2 id="mri">Do I need an MRI for lower back pain?</h2>
+      <p>If none of the red flags above applies, almost certainly not in the first six weeks — and the evidence suggests scanning early may actively make things worse.</p>
+      <p>The first problem is that scans find things in people who feel perfectly well. Brinjikji and colleagues, in the <em>American Journal of Neuroradiology</em> in 2015, pooled 33 studies covering 3,110 people with no back symptoms at all. Disc degeneration rose from 37% of 20-year-olds to 96% of 80-year-olds, disc bulges from 30% to 84%, and protrusions from 29% to 43%. A report describing degenerative change at L4-L5 in a 45-year-old is, for most people, describing something true of their age group. In fairness, this cuts both ways: a second Brinjikji meta-analysis found that among adults aged 50 and under, disc bulge, degeneration, extrusion, protrusion, Modic type 1 change and spondylolysis were all genuinely more common in people with back pain than in people without. Scan findings are not meaningless — they are just far too common to read without the clinical picture beside them.</p>
+      <p>The second problem is what happens next. Webster and colleagues, in <em>Spine</em> in 2013, followed 1,000 workers with acute disabling occupational low back pain. Those given an early MRI without a clinical indication were markedly less likely to come off disability and ran average medical costs $12,948 to $13,816 higher. Even in the mildest subgroup, with 30 days or less of lost time after the scan, costs were still $7,643 to $8,584 higher. Their conclusion was blunt: when early MRI is not indicated, it provides no benefits, and worse outcomes are likely. A Veterans Health Administration cohort found the same in treatment — surgery followed 1.48% of episodes with early MRI against 0.12% without, and opioid prescribing ran 35.1% against 28.6% — and a Washington State cohort led by Graves agreed.</p>
+      <p>The honest caveat is that all of this is observational. People who get an early scan may differ from those who do not in ways the models cannot capture, and the 2021 review pooling these cohorts questioned some of the adjustments. No randomised trial has settled it. But the direction is consistent and the mechanism is easy to believe: a frightening word on a report changes how a person moves, and how little they move predicts how long the pain lasts. It is the same trap as the neck, where <a href="/pages/cervical-spondylosis">a cervical spondylosis report alarms people who are fine</a>, and where <a href="/pages/knee-osteoarthritis-grades">a knee graded 2 on an X-ray</a> sounds worse than it behaves. Imaging earns its place when a red flag appears, when symptoms persist past about six weeks, or when surgery or an injection is genuinely being considered.</p>
+
+      <h2 id="what-helps">What actually helps lower back pain?</h2>
+      <p>Movement and time do most of the work, and the drugs most people reach for first perform worst in trials. Here is what the better evidence shows.</p>
+
+      <div class="jr-table-scroll">
+        <table class="jr-table">
+          <thead><tr><th scope="col"></th><th scope="col">What the best evidence shows</th><th scope="col">Bottom line</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Exercise therapy</th><td>The 2021 Cochrane review by Hayden and colleagues found moderate-certainty evidence of a 15.2-point reduction in pain on a 0-100 scale against no treatment, usual care or placebo, and about 7 points of disability improvement at three months</td><td>The best-supported single thing you can do. Against other active treatments the advantage shrinks, so the type of exercise matters less than doing some</td></tr>
+            <tr><th scope="row">Staying active vs bed rest</th><td>A 2010 Cochrane review of 10 trials and 1,923 people found bed rest slightly worse than advice to stay active for acute low back pain</td><td>Do not lie flat for days. Keep moving within what the pain allows</td></tr>
+            <tr><th scope="row">Paracetamol</th><td>The PACE trial, published in <em>The Lancet</em> in 2014, randomised 1,652 people with acute back pain to regular paracetamol, as-needed paracetamol or placebo. It found no effect on recovery time, pain, disability, function, sleep or quality of life</td><td>Still the default first prescription in much of India. The trial does not support it for back pain</td></tr>
+            <tr><th scope="row">NSAIDs</th><td>A 2022 overview in <em>JOSPT</em> found NSAIDs the only drug class with benefit over placebo in both acute and chronic low back pain, with small effect sizes and low-to-moderate certainty</td><td>A modest, real benefit, with real gastric and renal side effects. Short courses, and not if you have kidney disease or ulcers</td></tr>
+            <tr><th scope="row">Opioids</th><td>Associated with worse outcomes in the early-MRI cohorts above, with no evidence of better pain control in ordinary back pain</td><td>Not appropriate for routine low back pain</td></tr>
+            <tr><th scope="row">Early MRI (no red flags)</th><td>More surgery, more injections, more opioids, higher costs and longer disability across several cohorts, with no outcome benefit</td><td>Wait, unless a red flag or six weeks of no improvement says otherwise</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>One number is worth knowing before you conclude that something cured you, or failed you: recurrence is the rule. Prospective cohorts following people who had fully recovered report a further episode within 12 months in 33% to 69% of them, depending on how strictly recurrence is defined, with a median of 139 days in the highest estimate. The most consistent predictor is simply having had more than two previous episodes. A recurrence is not evidence that your spine is crumbling, nor that what you tried last time was useless.</p>
+
+      <h2 id="kidney">Is it my back or my kidneys?</h2>
+      <p>Location and company are the two clues that separate them, though neither is reliable enough to settle the question on its own. Kidney pain is usually felt higher and to the side, in the flank below the ribs rather than in the centre of the lower back, and it tends not to change much with movement or position — people describe being unable to find a comfortable way to sit. Mechanical back pain is usually lower, often central or to one side, clearly worse with particular movements, eased by others, and frequently tender when pressed.</p>
+      <p>The company it keeps matters more. Fever, chills, nausea, vomiting, burning on passing urine, cloudy or foul-smelling urine, or blood in the urine all point towards the kidney or urinary tract rather than a muscular problem. Kidney pain also tends to radiate towards the groin, where nerve-root back pain radiates down the leg. Any of those symptoms is a reason to be seen rather than to stretch.</p>
+
+      <h2 id="desk">Is my desk job causing this?</h2>
+      <p>It contributes, but it is a weaker culprit than the internet suggests, and treating your chair as the whole problem delays the thing that actually helps. The occupational signal is real: the Global Burden of Disease work attributed 38.8% of years lived with disability from low back pain to three modifiable factors together — occupational ergonomic exposures, smoking and high body mass index.</p>
+      <p>Indian desk work shows the pattern. In the 2025 <em>Journal of Family Medicine and Primary Care</em> study of 200 software professionals at multinational companies, 72% reported a musculoskeletal complaint in the previous 12 months, the lower back most affected at 66.7% and the neck second at 56.9%. Working eight hours or more a day roughly tripled the odds (OR 3.175), and only 45% had received any ergonomic training. The authors used purposive and snowball sampling, so the figures describe this sample rather than every Indian software worker.</p>
+      <p>The practical reading is that total sitting time and work hours matter more than the specific posture or chair. Breaking up long sitting, rather than perfecting how you sit, is the part the data supports. Mattress firmness, probably the most-asked question of all, has no good trial evidence behind any particular answer — medium-firm is the usual suggestion, and most confident claims come from companies selling mattresses.</p>
+
+      <h2 id="supplements">Can collagen or any supplement help lower back pain?</h2>
+      <p>No supplement, collagen included, has been shown in a placebo-controlled trial to treat ordinary lower back pain, and we would rather say so than imply otherwise.</p>
+      <p>Two studies get cited as though they close the question, and neither does. One randomised 60 people with osteoarthritis-related chronic low back pain to McKenzie rehabilitation alone or rehabilitation plus an oral product containing collagen peptides with vitamin C, sodium hyaluronate, manganese and copper. The combination group did better, but the collagen was bundled with four other ingredients and the comparison was not against placebo, so nothing in it isolates collagen. The other tested collagen peptides in healthy volunteers reporting back discomfort, not in people with chronic low back pain. Meanwhile a 2024 randomised, double-blind, placebo-controlled trial in <em>Nutrients</em> of a multi-ingredient disc supplement in 50 patients with lumbar osteochondrosis found no significant difference from placebo on any patient-reported outcome.</p>
+
+      <div class="jr-quote">
+        {%- if settings.founder_1_image != blank -%}
+          <img src="{{ settings.founder_1_image | image_url: width: 112 }}" alt="Dr Nachiket Pansey" width="56" height="56" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">NP</span>
+        {%- endif -%}
+        <div>
+          <blockquote>"Patients bring me carrier bags of supplements. Nine times out of ten the problem is not that they bought the wrong ingredients — it is that every bottle contains a tenth of the dose that was studied. Underdosing is the industry's default setting."</blockquote>
+          <cite><strong>Dr Nachiket Pansey</strong> — Orthopaedic Surgeon, Co-founder of Dr Collagen</cite>
+        </div>
+      </div>
+
+      <p>Where collagen does carry randomised evidence is the knee, not the lumbar spine. A 2023 meta-analysis in the <em>Journal of Orthopaedic Surgery and Research</em> pooled four trials and 507 patients with knee osteoarthritis and found a significant reduction in pain against placebo at a standardised mean difference of −0.58, while rating all four trials at high risk of bias. That is a different joint, a different diagnosis and a different question from non-specific back pain.</p>
+      <p>There is one narrow situation where nutrition is genuinely relevant to the back, and it is not pain relief. If your back pain comes from an osteoporotic vertebral fracture, then calcium, vitamin D and protein intake matter to bone health in general — Skelecoll carries 250mg Calcium, 600IU Vitamin D3 and 50mg Magnesium alongside its 10,000mg of marine collagen. That is nutritional support for the skeleton, not treatment for a fracture or for pain, and anyone with a known fragility fracture needs a proper bone assessment rather than a supplement. If you are weighing any collagen product, start with <a href="/pages/how-much-collagen-per-day">the doses the trials actually used</a>; and if widespread aching and fatigue came with your back pain, <a href="/pages/vitamin-d-deficiency-symptoms">vitamin D gets blamed more often than it deserves</a>.</p>
+
+      <figure class="jr-figure jr-figure--slide">
+        <img src="{{ 'skelecoll-slide-2.webp' | asset_url }}"
+             alt="How Skelecoll works: builds structural support, supports joint lubrication, strengthens bones, aids muscle recovery, improves endurance and combats oxidative stress"
+             width="800" height="1000" loading="lazy">
+        <figcaption>What Skelecoll is formulated to support. Relieving lower back pain is not on that list and is not claimed.</figcaption>
+      </figure>
+
+      <a class="jr-product" href="/products/skelecoll">
+        <img src="{{ 'skelecoll-bottle.png' | asset_url }}" alt="Skelecoll collagen shot" width="240" height="240" loading="lazy">
+        <div>
+          <p class="jr-product-eyebrow">Built for bones, joints and recovery</p>
+          <h3>Skelecoll</h3>
+          <p>One 30ml Cola-flavour shot: 10,000mg Japanese hydrolysed marine collagen (10g protein), 300mg Glucosamine HCl, 120mg Hyaluronic Acid, 250mg Calcium, 600IU Vitamin D3, 50mg Magnesium, 1,000mg L-Carnitine, 500mg Cissus Quadrangularis, 100mg RoseHip Extract, 60mg Coenzyme Q10, 40mg Vitamin C from Amla, 2mg Lycopene, 1.5mcg Vitamin B12. Sugar free, 40 kcal.</p>
+          <span class="jr-cta">See the full formula →</span>
+        </div>
+      </a>
+
+      <p class="jr-disclaimer">
+        This article is for general information and is not medical advice. Nutritional supplements
+        are not intended to diagnose, treat, cure or prevent any disease. If you are pregnant,
+        breastfeeding, taking prescription medication, or have a known fish or shellfish allergy,
+        speak to a qualified healthcare professional before starting supplementation.
+      </p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="jr-faq">
+        <details>
+          <summary>Do I need an MRI for lower back pain?</summary>
+          <p>Not in the first six weeks, unless a red flag is present. Degenerative findings appear on imaging in 37% of symptom-free 20-year-olds and 96% of symptom-free 80-year-olds, so a scan frequently finds something that is not causing your pain. An MRI is needed the same day if you have new bladder or bowel symptoms, saddle numbness, weakness in both legs, or loss of sexual function.</p>
+        </details>
+        <details>
+          <summary>Why does my lower back hurt with no injury?</summary>
+          <p>Most lower back pain is non-specific, which means no single structure can be identified as the source. The muscles, discs, facet joints and ligaments of the lumbar spine share a nerve supply, so pain from any of them feels similar and cannot be told apart by examination or scan. An absent diagnosis is the usual outcome, not a missed one.</p>
+        </details>
+        <details>
+          <summary>How long does lower back pain take to settle?</summary>
+          <p>Most episodes improve substantially over weeks, but recurrence is common rather than exceptional. Prospective cohorts of people who had fully recovered report another episode within 12 months in 33% to 69% of them, depending on the definition used, with a median of 139 days to recurrence in the highest estimate. Having had more than two previous episodes is the most consistent predictor.</p>
+        </details>
+        <details>
+          <summary>Is walking good for lower back pain, or should I rest?</summary>
+          <p>Stay active. The 2010 Cochrane review of 10 trials and 1,923 people found bed rest slightly worse than advice to stay active for acute low back pain, and prolonged rest has no demonstrated upside. Exercise therapy is the best-supported treatment there is, reducing pain by 15.2 points on a 0-100 scale against no treatment in the 2021 Cochrane review.</p>
+        </details>
+        <details>
+          <summary>Is my back pain actually a kidney problem?</summary>
+          <p>Kidney pain is usually higher and to the side, in the flank, does not change much with movement, and often radiates towards the groin. Mechanical back pain is usually lower, clearly worse with specific movements, and often tender to touch. Fever, nausea, burning on passing urine, or cloudy or bloody urine point towards the kidney and are a reason to be seen rather than to stretch.</p>
+        </details>
+        <details>
+          <summary>Does collagen help lower back pain?</summary>
+          <p>No placebo-controlled trial has tested collagen on its own for lower back pain, so nobody can honestly claim it helps. The trial most often cited gave collagen peptides bundled with vitamin C, sodium hyaluronate, manganese and copper to 60 people alongside rehabilitation, which cannot isolate collagen's effect. Collagen's randomised joint evidence sits in the knee, where a 2023 meta-analysis of four trials and 507 patients found reduced pain but rated every trial at high risk of bias.</p>
+        </details>
+        <details>
+          <summary>Does paracetamol work for back pain?</summary>
+          <p>The trial evidence says no. The PACE trial in The Lancet in 2014 randomised 1,652 people with acute low back pain to regular paracetamol, as-needed paracetamol or placebo and found no effect on recovery time, pain, disability, function, sleep or quality of life. NSAIDs show a small but real benefit over placebo, with side effects to weigh against it.</p>
+        </details>
+        <details>
+          <summary>Which mattress is best for lower back pain?</summary>
+          <p>There is no good trial evidence supporting any particular firmness. Medium-firm is the usual suggestion and is a reasonable starting point, but most of the confident claims you will read come from companies selling mattresses. Total sitting time and work hours have more evidence behind them than any sleeping surface.</p>
+        </details>
+      </div>
+
+      <section class="jr-sources">
+        <h2>Sources</h2>
+        <ol>
+          <li>GBD 2021 Low Back Pain Collaborators. "Global, regional, and national burden of low back pain, 1990-2020, its attributable risk factors, and projections to 2050." <em>The Lancet Rheumatology</em>, 2023. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=global+regional+and+national+burden+of+low+back+pain+1990-2020+global+burden+of+disease" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Brinjikji W et al. "Systematic literature review of imaging features of spinal degeneration in asymptomatic populations." <em>American Journal of Neuroradiology</em>, 2015. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=systematic+literature+review+of+imaging+features+of+spinal+degeneration+in+asymptomatic+populations" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Brinjikji W et al. "MRI findings of disc degeneration are more prevalent in adults with low back pain than in asymptomatic controls: a systematic review and meta-analysis." <em>American Journal of Neuroradiology</em>, 2015. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=MRI+findings+of+disc+degeneration+are+more+prevalent+in+adults+with+low+back+pain+than+in+asymptomatic+controls" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Webster BS et al. "Iatrogenic consequences of early magnetic resonance imaging in acute, work-related, disabling low back pain." <em>Spine</em>, 2013. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=iatrogenic+consequences+of+early+magnetic+resonance+imaging+in+acute+work+related+disabling+low+back+pain" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Graves JM et al. "Early imaging for acute low back pain: one-year health and disability outcomes among Washington State workers." <em>Spine</em>, 2012. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=early+imaging+for+acute+low+back+pain+one+year+health+and+disability+outcomes+among+Washington+State+workers" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"The association between early MRI and length of disability in acute lower back pain: a systematic review and narrative synthesis." <em>BMC Musculoskeletal Disorders</em>, 2021. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=association+between+early+MRI+and+length+of+disability+in+acute+lower+back+pain+systematic+review" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Observational study of the downstream consequences of inappropriate MRI of the lumbar spine." <em>Journal of General Internal Medicine</em>, 2020. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=observational+study+of+the+downstream+consequences+of+inappropriate+MRI+of+the+lumbar+spine" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Hayden JA et al. "Exercise therapy for chronic low back pain." <em>Cochrane Database of Systematic Reviews</em>, 2021. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=exercise+therapy+for+chronic+low+back+pain+Hayden+Cochrane+2021" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Dahm KT et al. "Advice to rest in bed versus advice to stay active for acute low-back pain and sciatica." <em>Cochrane Database of Systematic Reviews</em>, 2010. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=advice+to+rest+in+bed+versus+advice+to+stay+active+for+acute+low+back+pain+and+sciatica" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Williams CM et al. "Efficacy of paracetamol for acute low-back pain: a double-blind, randomised controlled trial" (PACE). <em>The Lancet</em>, 2014. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=efficacy+of+paracetamol+for+acute+low+back+pain+double+blind+randomised+controlled+trial+PACE" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Medications for treating low back pain in adults: an overview for musculoskeletal clinicians." <em>Journal of Orthopaedic &amp; Sports Physical Therapy</em>, 2022. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=medications+for+treating+low+back+pain+in+adults+overview+for+musculoskeletal+clinicians" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Stanton TR et al. "Recurrence of low back pain is common: a prospective inception cohort study." <em>Journal of Physiotherapy</em> / related inception cohorts, 2019. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=recurrence+of+low+back+pain+is+common+prospective+inception+cohort+study" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Can recurrence after an acute episode of low back pain be predicted?" <em>Physical Therapy</em>, 2017. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=can+recurrence+after+an+acute+episode+of+low+back+pain+be+predicted" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Chaturvedi S et al. "Exploring musculoskeletal disorders and ergonomic challenges among software professionals: a cross-sectional study." <em>Journal of Family Medicine and Primary Care</em>, 2025. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=exploring+musculoskeletal+disorders+and+ergonomic+challenges+among+software+professionals" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Work-related musculoskeletal disorders in India: a systematic review and meta-analysis." <em>Journal of Occupational Health</em>, 2025. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=work+related+musculoskeletal+disorders+India+systematic+review+and+meta-analysis+prevalence" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Collagen peptides, in association with vitamin C, sodium hyaluronate, manganese and copper, as part of the rehabilitation project in the treatment of chronic low back pain." <em>Endocrine, Metabolic &amp; Immune Disorders Drug Targets</em>, 2019. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=collagen+peptides+vitamin+C+sodium+hyaluronate+manganese+copper+rehabilitation+chronic+low+back+pain" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"A dietary supplement in the management of patients with lumbar osteochondrosis: a randomized, double-blinded, placebo-controlled study." <em>Nutrients</em>, 2024. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=dietary+supplement+in+the+management+of+patients+with+lumbar+osteochondrosis+randomized+placebo+controlled" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Analgesic efficacy of collagen peptide in knee osteoarthritis: a meta-analysis of randomized controlled trials." <em>Journal of Orthopaedic Surgery and Research</em>, 2023. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=analgesic+efficacy+of+collagen+peptide+in+knee+osteoarthritis+meta-analysis" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Assessment of cauda equina syndrome: new national guidelines and implications for primary care." <em>British Journal of General Practice</em>, 2025. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=assessment+of+cauda+equina+syndrome+new+national+guidelines+implications+for+primary+care" target="_blank" rel="noopener nofollow">PubMed</a></li>
+        </ol>
+      </section>
+
+      <aside class="jr-author" id="author-bio">
+        {%- if settings.founder_1_image != blank -%}
+          <img src="{{ settings.founder_1_image | image_url: width: 168 }}" alt="Dr Nachiket Pansey" width="84" height="84" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">NP</span>
+        {%- endif -%}
+        <div>
+          <p class="jr-author-eyebrow">About the author</p>
+          <h2>Dr Nachiket Pansey</h2>
+          <p class="jr-author-role">Orthopaedic Surgeon · Co-founder, Dr Collagen</p>
+          <p>Dr Pansey sees lower back pain arrive in clinic with a scan already done and a diagnosis already assumed. The most common consultation he has is not about treatment at all — it is about explaining that the degenerative change on the report is ordinary for the patient's age, and that the examination, not the film, is what decides whether anything needs doing.</p>
+          <p>He writes the Joint Health section of the Journal. <a href="/pages/our-story">Read the founders' story →</a></p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+  <div class="jr-wrap jr-wrap--wide">
+    <section class="jr-related">
+      <h2>Keep reading</h2>
+      <div class="jr-related-grid">
+        <a class="jr-related-card" href="/pages/sciatica">
+          <p class="jr-related-cat">Joint Health</p>
+          <h3>Sciatica: Why Does the Pain Run Down Your Leg, and What Helps?</h3>
+          <p class="jr-related-dek">When back pain travels past the knee, it is a different problem.</p>
+        </a>
+        <a class="jr-related-card" href="/pages/cervical-spondylosis">
+          <p class="jr-related-cat">Joint Health</p>
+          <h3>Cervical Spondylosis: Does It Mean My Neck Is Damaged?</h3>
+          <p class="jr-related-dek">The same scan-report trap, at the other end of the spine.</p>
+        </a>
+        <a class="jr-related-card" href="/pages/exercises-for-knee-pain">
+          <p class="jr-related-cat">Joint Health</p>
+          <h3>Exercises for Knee Pain: Which Ones the Trials Rank Highest</h3>
+          <p class="jr-related-dek">What exercise therapy looks like when it is done properly.</p>
+        </a>
+      </div>
+    </section>
+  </div>
+</article>
+
+{% comment %} ─── Structured data: Article + Breadcrumb + FAQ ─────────────── {% endcomment %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Lower Back Pain: Why Does It Hurt, and Do I Need an MRI?",
+      "description": "Most lower back pain is non-specific and settles without a scan. What the red flags are, why early MRI can make outcomes worse, and what the trials actually support.",
+      "image": "{{ 'skelecoll-bottle.png' | asset_url | prepend: 'https:' }}",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "inLanguage": "en",
+      "articleSection": "Joint Health",
+      "keywords": "lower back pain, why does my lower back hurt, do I need an MRI for back pain, lower back pain treatment, back pain from sitting, kidney pain vs back pain",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ shop.url }}/pages/lower-back-pain" },
+      "author": {
+        "@type": "Person",
+        "name": "Dr Nachiket Pansey",
+        "jobTitle": "Orthopaedic Surgeon",
+        "description": "Orthopaedic surgeon and co-founder of Dr Collagen, writing the Journal's Joint Health section",
+        "url": "{{ shop.url }}/pages/our-story"
+      },
+      "publisher": { "@type": "Organization", "name": "{{ shop.name }}", "url": "{{ shop.url }}" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ shop.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Journal", "item": "{{ shop.url }}/pages/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Lower Back Pain" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Do I need an MRI for lower back pain?", "acceptedAnswer": { "@type": "Answer", "text": "Not in the first six weeks, unless a red flag is present. Degenerative findings appear on imaging in 37% of symptom-free 20-year-olds and 96% of symptom-free 80-year-olds, so a scan frequently finds something that is not causing your pain. An MRI is needed the same day if you have new bladder or bowel symptoms, saddle numbness, weakness in both legs, or loss of sexual function." } },
+        { "@type": "Question", "name": "Why does my lower back hurt with no injury?", "acceptedAnswer": { "@type": "Answer", "text": "Most lower back pain is non-specific, which means no single structure can be identified as the source. The muscles, discs, facet joints and ligaments of the lumbar spine share a nerve supply, so pain from any of them feels similar and cannot be told apart by examination or scan. An absent diagnosis is the usual outcome, not a missed one." } },
+        { "@type": "Question", "name": "How long does lower back pain take to settle?", "acceptedAnswer": { "@type": "Answer", "text": "Most episodes improve substantially over weeks, but recurrence is common rather than exceptional. Prospective cohorts of people who had fully recovered report another episode within 12 months in 33% to 69% of them, depending on the definition used, with a median of 139 days to recurrence in the highest estimate. Having had more than two previous episodes is the most consistent predictor." } },
+        { "@type": "Question", "name": "Is walking good for lower back pain, or should I rest?", "acceptedAnswer": { "@type": "Answer", "text": "Stay active. The 2010 Cochrane review of 10 trials and 1,923 people found bed rest slightly worse than advice to stay active for acute low back pain, and prolonged rest has no demonstrated upside. Exercise therapy is the best-supported treatment there is, reducing pain by 15.2 points on a 0-100 scale against no treatment in the 2021 Cochrane review." } },
+        { "@type": "Question", "name": "Is my back pain actually a kidney problem?", "acceptedAnswer": { "@type": "Answer", "text": "Kidney pain is usually higher and to the side, in the flank, does not change much with movement, and often radiates towards the groin. Mechanical back pain is usually lower, clearly worse with specific movements, and often tender to touch. Fever, nausea, burning on passing urine, or cloudy or bloody urine point towards the kidney and are a reason to be seen rather than to stretch." } },
+        { "@type": "Question", "name": "Does collagen help lower back pain?", "acceptedAnswer": { "@type": "Answer", "text": "No placebo-controlled trial has tested collagen on its own for lower back pain, so nobody can honestly claim it helps. The trial most often cited gave collagen peptides bundled with vitamin C, sodium hyaluronate, manganese and copper to 60 people alongside rehabilitation, which cannot isolate collagen's effect. Collagen's randomised joint evidence sits in the knee, where a 2023 meta-analysis of four trials and 507 patients found reduced pain but rated every trial at high risk of bias." } },
+        { "@type": "Question", "name": "Does paracetamol work for back pain?", "acceptedAnswer": { "@type": "Answer", "text": "The trial evidence says no. The PACE trial in The Lancet in 2014 randomised 1,652 people with acute low back pain to regular paracetamol, as-needed paracetamol or placebo and found no effect on recovery time, pain, disability, function, sleep or quality of life. NSAIDs show a small but real benefit over placebo, with side effects to weigh against it." } },
+        { "@type": "Question", "name": "Which mattress is best for lower back pain?", "acceptedAnswer": { "@type": "Answer", "text": "There is no good trial evidence supporting any particular firmness. Medium-firm is the usual suggestion and is a reasonable starting point, but most of the confident claims you will read come from companies selling mattresses. Total sitting time and work hours have more evidence behind them than any sleeping surface." } }
+      ]
+    }
+  ]
+}
+</script>
