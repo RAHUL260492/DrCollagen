@@ -1,0 +1,326 @@
+{% comment %}
+  JOURNAL ARTICLE — /pages/hip-pain
+  Primary keyword ...... hip pain
+  Secondary ............ what causes hip pain, when to worry about hip pain,
+                         hip pain at night, is it my hip or my back, hip pain MRI,
+                         avascular necrosis hip India
+  Product ............... Skelecoll
+  Author ................ Dr Nachiket Pansey (joints)
+  Published ............. 2027-01-01   Updated: 2027-01-01
+  Title tag / meta description live in layout/theme.liquid (dc_seo block).
+{% endcomment %}
+
+{% render 'journal-styles' %}
+
+<article class="jr">
+  <div class="jr-wrap">
+
+    <nav class="jr-crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> &nbsp;/&nbsp;
+      <a href="/pages/blog">Journal</a> &nbsp;/&nbsp;
+      <span aria-current="page">Hip Pain</span>
+    </nav>
+
+    <header>
+      <p class="jr-eyebrow">Joint Health</p>
+      <h1 class="jr-h1">Hip Pain: What Causes It, and When Should You Worry?</h1>
+      <p class="jr-standfirst">Most hip pain is not coming from the hip joint at all, and where it hurts narrows the cause faster than any scan will. The part worth getting right is the small group who should be imaged this week rather than stretched for three months.</p>
+
+      <div class="jr-byline">
+        {%- if settings.founder_1_image != blank -%}
+          <img src="{{ settings.founder_1_image | image_url: width: 92 }}" alt="Dr Nachiket Pansey, Orthopaedic Surgeon at Dr Collagen" width="46" height="46" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">NP</span>
+        {%- endif -%}
+        <div class="jr-byline-txt">
+          <div class="jr-byline-name"><a href="#author-bio">Dr Nachiket Pansey</a> · Orthopaedic Surgeon</div>
+          <div class="jr-byline-meta">
+            Published <time datetime="2027-01-01">1 January 2027</time>
+            &nbsp;·&nbsp; Updated <time datetime="2027-01-01">1 January 2027</time>
+            &nbsp;·&nbsp; 10 min read
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="jr-hero jr-hero--joint">
+      <img src="{{ 'skelecoll-bottle.png' | asset_url }}"
+           alt="Skelecoll marine collagen shot, the Dr Collagen bone and joint formula discussed in this article on hip pain"
+           width="420" height="560" loading="eager" fetchpriority="high">
+    </div>
+
+    <div class="jr-answer">
+      <h2>The short answer</h2>
+      <p><strong>Pain in the groin usually comes from the hip joint itself, while pain over the bony point on the outside of the hip is almost always tendon rather than joint, and buttock pain is as likely to be the spine.</strong> Hip pain needs urgent assessment if there is fever, an inability to bear weight, pain at rest, or any history of high-dose steroids.</p>
+      <ul>
+        <li><strong>Location first:</strong> groin pain was recorded in 84.3% of patients with hip joint dysfunction in a 2004 body-map study, with 70.3% specificity.</li>
+        <li><strong>The common trap:</strong> 47% of hip osteoarthritis patients in that same study had pain below the knee, which 88.5% of orthopaedic trainees believed could not happen.</li>
+        <li><strong>The urgent one:</strong> avascular necrosis. At 10 years after core decompression, 96% of Ficat stage I hips had avoided further surgery against 35% of stage III hips.</li>
+        <li><strong>The honest limit:</strong> no randomised trial has ever tested collagen for hip pain or hip osteoarthritis. Skelecoll is not a treatment for hip pain and we do not present it as one.</li>
+      </ul>
+    </div>
+
+    <nav class="jr-toc" aria-label="Table of contents">
+      <h2>In this article</h2>
+      <ol>
+        <li><a href="#where">What does the location of hip pain tell you?</a></li>
+        <li><a href="#back">Is it my hip or my back?</a></li>
+        <li><a href="#worry">When should you worry about hip pain?</a></li>
+        <li><a href="#avn">Why avascular necrosis is a live worry in India</a></li>
+        <li><a href="#mri">Do you need an MRI, or will an X-ray do?</a></li>
+        <li><a href="#what-helps">What actually helps hip pain?</a></li>
+        <li><a href="#supplements">Does collagen help hip pain?</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <div class="jr-prose">
+
+      <h2 id="where">What does the location of hip pain tell you?</h2>
+      <p>More than any test. Patients point at three different places and call all of them the hip, and those three places have almost nothing in common clinically.</p>
+      <p><strong>Groin and front of the thigh</strong> points at the joint itself. MedlinePlus states plainly that pain from problems inside the hip joint is felt most in the groin, and the causes there are osteoarthritis, a labral tear, impingement and avascular necrosis. In a body-map study of 60 patients listed for hip replacement, groin pain was present in 84.3% of those with hip dysfunction, with a specificity of 70.3%.</p>
+      <p><strong>The outer side, over the bony point</strong> is usually not the joint. It is greater trochanteric pain syndrome, and the driver is tendon disease in the gluteus medius and minimus rather than an inflamed bursa. A 2016 systematic review found bursitis in only 4% to 46% of cases against gluteal tendinopathy in 18% to 50%, which is why NICE prefers "greater trochanteric pain syndrome" to the older "trochanteric bursitis". Reported annual incidence is 1.8 to 5.6 per 1,000, most often in middle-aged women.</p>
+      <p><strong>The buttock</strong> is the ambiguous one. Both the lumbar spine and the hip refer pain there, and so does the sacroiliac joint, so buttock pain on its own settles nothing.</p>
+
+      <div class="jr-stats">
+        <div class="jr-stat">
+          <p class="jr-stat-num">47%</p>
+          <p class="jr-stat-lbl">of hip osteoarthritis patients had pain reaching below the knee — which most orthopaedic trainees believed was impossible</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=hip+osteoarthritis+where+is+the+pain" target="_blank" rel="noopener nofollow">Ann R Coll Surg Engl, 2004</a></p>
+        </div>
+        <div class="jr-stat">
+          <p class="jr-stat-num">4.47</p>
+          <p class="jr-stat-lbl">odds ratio for hip avascular necrosis with a history of steroid therapy in a Central India hospital series</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=association+of+COVID-19+with+the+development+of+acute+avascular+necrosis+of+the+head+of+the+femur" target="_blank" rel="noopener nofollow">Qatar Medical Journal, 2025</a></p>
+        </div>
+        <div class="jr-stat">
+          <p class="jr-stat-num">1,368</p>
+          <p class="jr-stat-lbl">people across the 18 randomised trials Cochrane pooled on exercise for hip osteoarthritis — benefit real, but slight</p>
+          <p class="jr-stat-src"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=exercise+for+osteoarthritis+of+the+hip+cochrane" target="_blank" rel="noopener nofollow">Cochrane Database Syst Rev, 2026</a></p>
+        </div>
+      </div>
+
+      <div class="jr-table-scroll">
+        <table class="jr-table">
+          <thead><tr><th scope="col">Where it hurts</th><th scope="col">What it usually is</th><th scope="col">How it behaves</th><th scope="col">Sensible next step</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Groin, front of thigh</th><td>The hip joint: osteoarthritis, labral tear, impingement, avascular necrosis</td><td>Worse on turning the leg in, on getting out of a car, on putting on socks</td><td>X-ray first; MRI if the X-ray is normal and pain persists</td></tr>
+            <tr><th scope="row">Outer hip, over the bone</th><td>Greater trochanteric pain syndrome — gluteal tendinopathy</td><td>Tender to press, worse lying on that side, worse on stairs and single-leg standing</td><td>Loading exercise for the gluteal tendons; imaging rarely changes the plan</td></tr>
+            <tr><th scope="row">Buttock</th><td>Lumbar spine, sacroiliac joint or hip — genuinely ambiguous</td><td>Spine pain usually also felt in the back; hip pain usually also felt in the groin</td><td>Examine the back and the hip together, not one or the other</td></tr>
+            <tr><th scope="row">Buttock into the calf or foot</th><td>Nerve root irritation rather than joint</td><td>Burning or electric, with pins and needles or numbness</td><td>See <a href="/pages/sciatica">our article on sciatica</a></td></tr>
+            <tr><th scope="row">Groin, with fever or after steroids</th><td>Septic arthritis or avascular necrosis until proven otherwise</td><td>Rest pain, night pain, rapid onset, unwilling to bear weight</td><td>Same-week assessment at minimum; same-day if feverish</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="back">Is it my hip or my back?</h2>
+      <p>This is the question that sends people down the wrong treatment path for months, and the best study on it says the rule most clinicians use is wrong. Researchers mapped pain with body diagrams in 60 patients awaiting hip replacement and 60 with spinal stenosis, and published the result in the <em>Annals of the Royal College of Surgeons of England</em> in 2004. Pain below the knee is widely taken to mean the spine. In fact 47% of the hip osteoarthritis patients had pain below the knee, while 88.5% of orthopaedic trainees surveyed believed hip pain does not radiate that far.</p>
+      <p>The same study found that radiographic severity did not track with where the pain was felt or with the Oxford Hip Score. A bad-looking X-ray does not tell you the hip is the source, and a clean one does not clear it.</p>
+      <p>What does help: losing internal rotation of the hip points towards the joint, and on the FADIR manoeuvre groin pain suggests the hip while gluteal pain suggests the sacroiliac joint. The 2014 <em>American Family Physician</em> review of hip pain assessment is candid that these examination tests are not highly sensitive or specific for most diagnoses. The practical rule is the one orthopaedic teaching repeats: every hip examination includes a back examination. If the picture is mechanical low back pain with referral into the buttock, <a href="/pages/lower-back-pain">our article on lower back pain</a> covers that ground, including why an early scan can leave you worse off.</p>
+
+      <h2 id="worry">When should you worry about hip pain?</h2>
+      <p>Most hip pain is mechanical and can be given a few weeks. These five findings are the exceptions, and they are worth knowing by heart.</p>
+      <ol>
+        <li><strong>Fever with hip pain.</strong> Joint infection is a surgical emergency, and delay increases the risk of joint destruction. Critically, X-ray changes in septic arthritis are a late sign, so a normal X-ray is not reassurance.</li>
+        <li><strong>You cannot bear weight at all</strong>, particularly after a fall. Pain severe enough to prevent any weight-bearing points to a bone or joint problem rather than a soft-tissue one.</li>
+        <li><strong>Pain at rest, or pain that wakes you</strong> for reasons other than lying on that side. Rest pain is not a normal feature of wear and tear.</li>
+        <li><strong>Unexplained weight loss, night sweats, or any history of cancer.</strong></li>
+        <li><strong>Any history of high-dose or prolonged steroids.</strong> This is the one most often missed, and it is the subject of the next section.</li>
+      </ol>
+      <p>If the small joints of your hands and feet are swollen too, or the stiffness lasts more than an hour each morning, the question is a different one — <a href="/pages/rheumatoid-vs-osteoarthritis">rheumatoid arthritis versus osteoarthritis</a> is worth reading before you accept "wear and tear" as the answer.</p>
+
+      <h2 id="avn">Why avascular necrosis is a live worry in India</h2>
+      <p>Avascular necrosis of the femoral head — the bone dying where its blood supply fails — has become more common in Indian orthopaedic practice since the pandemic, and the reason is steroid exposure during COVID-19 treatment.</p>
+      <p>A retrospective study at a tertiary teaching hospital in Central India, covering July 2022 to December 2023 and published in the <em>Qatar Medical Journal</em> in 2025, found that 25.6% of patients presenting with new radiological hip avascular necrosis had a history of COVID-19, with steroid use in 30.2% and an odds ratio of 4.47 for the association with steroid therapy. A retrospective series of 212 hips from Hyderabad, followed for a minimum of two years, notes that the incidence of femoral head avascular necrosis in India is reportedly higher than in Western populations.</p>
+      <p>Two honest caveats belong here. These are single-centre retrospective studies, not population data, and nobody has published a reliable national incidence figure for India. And steroids are not the whole story: a systematic review notes an Indian series in which 60% of the patients who developed avascular necrosis after COVID-19 had received no corticosteroids at all.</p>
+      <p>The reason this matters more than the numbers is that the stage at which it is found decides what happens next. In a long-term series of 128 hips in 90 patients treated with core decompression, published in the <em>Journal of Bone and Joint Surgery (British volume)</em> in 1995 and followed for a mean of 11 years, survival without further surgery at 10 years was 96% for Ficat stage I hips, 74% for stage II and 35% for stage III. Even so, 56% of the hips progressed radiographically by at least one Ficat stage. Early diagnosis buys years, not a guarantee.</p>
+      <p>Two practical consequences. Plain X-rays miss early avascular necrosis, so a normal X-ray in someone with steroid exposure and groin pain is a reason for an MRI rather than reassurance. And no supplement has any role in treating avascular necrosis — not collagen, not calcium, not vitamin D. This is a condition that needs an orthopaedic opinion, and anyone selling you something else for it is selling you a delay.</p>
+
+      <h2 id="mri">Do you need an MRI, or will an X-ray do?</h2>
+      <p>For suspected osteoarthritis, an X-ray is the right first test and often the only one needed. MRI earns its place when the X-ray is normal but the pain persists, or when a labral tear, a stress fracture or avascular necrosis is on the list, because MRI shows soft tissue and early bone changes that plain films cannot. A single-centre study from Bhopal reported that MRI identified the cause of hip pain in 49 of 50 patients, though with 50 patients at one centre that figure should be read as encouraging rather than definitive.</p>
+      <p>The counterweight is over-reading. One study found that 31% of people with MRI appearances suggesting gluteal tendinopathy had no symptoms of it at all. Scans find things in hips that do not hurt, which is precisely why the examination comes first and the scan answers a specific question rather than a general one.</p>
+
+      <h2 id="what-helps">What actually helps hip pain?</h2>
+      <p>Exercise is the best-supported treatment, and the honest version of that sentence is less impressive than the marketing version. Cochrane updated its review of land-based exercise for hip osteoarthritis in 2026, pooling 18 randomised trials and 1,368 people. The conclusion was that exercise probably produces a slight improvement in pain and function but not quality of life in the short term, with benefits that may fall short of what a patient would notice in daily life. Against an attention control or placebo rather than no treatment, exercise may have little to no effect on pain. Certainty was downgraded for risk of bias, imprecision and some publication bias. The 2014 version of the same review put the pain benefit at roughly 8 points on a 0 to 100 scale.</p>
+      <p>That still makes exercise the first thing to do and the cheapest, but it sets a realistic expectation: a modest improvement, not a cure, and Cochrane's own authors are asking for better hip-specific trials.</p>
+      <p>For younger adults with impingement, the evidence is more definite. The UK FASHIoN trial randomised 348 patients across 23 NHS hospitals to hip arthroscopy or a physiotherapist-led personalised programme, and reported in <em>Health Technology Assessment</em> in 2022 an adjusted 12-month difference of 6.8 points on the iHOT-33 score favouring surgery (95% CI 1.7 to 12.0), just above the 6.1-point threshold considered clinically important. It did not demonstrate cost-effectiveness within the first year. Of the physiotherapy group, 24% chose arthroscopy between one and three years, and 7% had a hip replacement within three years against 2% of the surgery group.</p>
+
+      <h2 id="supplements">Does collagen help hip pain?</h2>
+      <p>No randomised trial has tested collagen peptides for hip pain or hip osteoarthritis on their own, so nobody can honestly say that they help. Searching the trial literature this week returns knee trials and nothing hip-specific. The closest evidence is indirect in two ways: a placebo-controlled trial enrolled people with osteoarthritis complaints in knee, hip and ankle joints but reported the group as a whole with no hip breakdown, and a separate 12-week trial of specific collagen peptides recruited adults with functional knee and hip pain during daily activities rather than diagnosed osteoarthritis, with hip pain reported by only a small share of participants in each arm. A registered head-to-head trial comparing bioactive collagen peptide against glucosamine and chondroitin describes the collagen efficacy literature in its own background as insufficient and inconsistent.</p>
+      <p>So the accurate statement is this. Collagen's randomised joint evidence sits in the knee, which <a href="/pages/collagen-for-joint-pain">our article on collagen for joint pain</a> goes through trial by trial, including where it is weak. Extending it to the hip is an assumption, not a finding.</p>
+      <p>Where a formula like Skelecoll has a defensible role is narrower and duller: daily nutritional support for bone and joint tissue alongside whatever your doctor is doing, not as a substitute for it. Its 300mg Glucosamine HCl is well below the doses used in the large glucosamine osteoarthritis trials and is a supporting co-factor rather than a therapeutic dose. Its 250mg Calcium and 600IU Vitamin D3 matter for bone rather than for pain, and <a href="/pages/how-to-increase-bone-density">how to increase bone density</a> covers what actually moves that number.</p>
+
+      <figure class="jr-figure jr-figure--slide">
+        <img src="{{ 'skelecoll-slide-2.webp' | asset_url }}"
+             alt="How Skelecoll works: builds structural support, supports joint lubrication, strengthens bones, aids muscle recovery, improves endurance and combats oxidative stress"
+             width="800" height="1000" loading="lazy">
+        <figcaption>What Skelecoll is formulated to support. Treating hip pain, hip osteoarthritis or avascular necrosis is not on that list and is not claimed.</figcaption>
+      </figure>
+
+      <a class="jr-product" href="/products/skelecoll">
+        <img src="{{ 'skelecoll-bottle.png' | asset_url }}" alt="Skelecoll collagen shot" width="240" height="240" loading="lazy">
+        <div>
+          <p class="jr-product-eyebrow">Built for bones, joints and recovery</p>
+          <h3>Skelecoll</h3>
+          <p>One 30ml Cola-flavour shot: 10,000mg Japanese hydrolysed marine collagen (10g protein), 300mg Glucosamine HCl, 120mg Hyaluronic Acid, 250mg Calcium, 600IU Vitamin D3, 50mg Magnesium, 1,000mg L-Carnitine, 500mg Cissus Quadrangularis, 100mg RoseHip Extract, 60mg Coenzyme Q10, 40mg Vitamin C from Amla, 2mg Lycopene, 1.5mcg Vitamin B12. Sugar free, 40 kcal.</p>
+          <span class="jr-cta">See the full formula →</span>
+        </div>
+      </a>
+
+      <p class="jr-disclaimer">
+        This article is for general information and is not medical advice. Nutritional supplements
+        are not intended to diagnose, treat, cure or prevent any disease. If you are pregnant,
+        breastfeeding, taking prescription medication, or have a known fish or shellfish allergy,
+        speak to a qualified healthcare professional before starting supplementation.
+      </p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="jr-faq">
+        <details>
+          <summary>What does hip pain in the groin mean?</summary>
+          <p>Groin pain is the pattern that points at the hip joint itself rather than the muscles around it. In a 2004 body-map study published in the Annals of the Royal College of Surgeons of England, groin pain was present in 84.3% of patients with hip joint dysfunction, with a specificity of 70.3%. The usual causes are osteoarthritis, a labral tear, impingement and avascular necrosis.</p>
+        </details>
+        <details>
+          <summary>Is my hip pain coming from my back?</summary>
+          <p>It often is, and the rule most people use to decide is wrong. Pain below the knee is widely assumed to mean the spine, but 47% of hip osteoarthritis patients in the 2004 body-map study had pain below the knee, and 88.5% of the orthopaedic trainees surveyed believed that could not happen. Buttock pain is genuinely ambiguous, so the back and the hip should be examined together rather than one or the other.</p>
+        </details>
+        <details>
+          <summary>When should I worry about hip pain?</summary>
+          <p>Seek assessment urgently if you have fever with hip pain, cannot bear weight at all, have pain at rest or pain that wakes you, have unexplained weight loss or a history of cancer, or have taken high-dose or prolonged steroids. Fever with joint pain is treated as an emergency because delay increases the risk of joint destruction, and X-ray changes in joint infection are a late sign, so a normal X-ray is not reassurance.</p>
+        </details>
+        <details>
+          <summary>Do I need an MRI for hip pain, or is an X-ray enough?</summary>
+          <p>An X-ray is the right first test for suspected osteoarthritis and is often the only one needed. MRI is for when the X-ray is normal but pain persists, or when avascular necrosis, a labral tear or a stress fracture is suspected, because plain films miss early changes. Read scans with care: 31% of people with MRI appearances suggesting gluteal tendinopathy in one study had no symptoms at all.</p>
+        </details>
+        <details>
+          <summary>I took steroids during COVID. Should my hips be checked?</summary>
+          <p>If you have groin pain or a limp, yes, and say the word steroids to your doctor. A Central India hospital series published in the Qatar Medical Journal in 2025 found an odds ratio of 4.47 for hip avascular necrosis in patients with a history of steroid therapy. Plain X-rays miss it early, so persistent groin pain with steroid exposure and a normal X-ray is a reason for an MRI rather than reassurance. If you have no symptoms, there is no evidence supporting routine screening.</p>
+        </details>
+        <details>
+          <summary>Why does my hip hurt at night when I sleep on my side?</summary>
+          <p>Pain over the bony point on the outside of the hip that is worse lying on that side is the classic pattern of greater trochanteric pain syndrome, which is gluteal tendon disease rather than an inflamed bursa. A 2016 systematic review found bursitis in only 4% to 46% of cases against gluteal tendinopathy in 18% to 50%. Sleeping on the other side with a pillow between the knees usually helps, and loading exercise for the gluteal tendons is the treatment with the most behind it.</p>
+        </details>
+        <details>
+          <summary>Does collagen help hip pain?</summary>
+          <p>No randomised trial has tested collagen peptides for hip pain or hip osteoarthritis on their own, so no honest claim can be made. The collagen joint trials are knee trials; one placebo-controlled trial included knee, hip and ankle complaints but reported the group as a whole with no hip breakdown. Skelecoll is not a treatment for hip pain and we do not present it as one.</p>
+        </details>
+        <details>
+          <summary>What exercise is safe for hip osteoarthritis?</summary>
+          <p>Land-based exercise is the best-supported option and a physiotherapist-guided programme is the sensible starting point. Set expectations honestly: the 2026 Cochrane review pooled 18 trials and 1,368 people and found exercise probably gives a slight improvement in pain and function but not quality of life, with benefits that may fall short of what you would notice day to day. The 2014 version put the pain benefit at around 8 points on a 0 to 100 scale.</p>
+        </details>
+      </div>
+
+      <section class="jr-sources">
+        <h2>Sources</h2>
+        <ol>
+          <li>Khan AM et al. "Hip osteoarthritis: where is the pain?" <em>Annals of the Royal College of Surgeons of England</em>, 2004. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=hip+osteoarthritis+where+is+the+pain" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Hall M et al. "Exercise for osteoarthritis of the hip." <em>Cochrane Database of Systematic Reviews</em>, 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=exercise+for+osteoarthritis+of+the+hip+cochrane" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Fransen M et al. "Exercise for osteoarthritis of the hip." <em>Cochrane Database of Systematic Reviews</em>, 2014. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=fransen+exercise+for+osteoarthritis+of+the+hip+2014" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Reid D. "The management of greater trochanteric pain syndrome: a systematic literature review." <em>Journal of Orthopaedics</em>, 2016. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=management+of+greater+trochanteric+pain+syndrome+systematic+literature+review" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"The association of COVID-19 with the development of acute avascular necrosis of the head of the femur, apart from steroid usage." <em>Qatar Medical Journal</em>, 2025. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=association+of+COVID-19+with+the+development+of+acute+avascular+necrosis+of+the+head+of+the+femur" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Outcomes of hip avascular necrosis following COVID-19 infection: a retrospective analysis of 212 hips with minimum two-year follow-up." <em>Cureus</em>, 2025. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=outcomes+of+hip+avascular+necrosis+following+COVID-19+infection+212+hips" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Impact of COVID-19 on the development of femoral head avascular necrosis: a systematic review." 2025. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=impact+of+COVID-19+on+the+development+of+femoral+head+avascular+necrosis+systematic+review" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Fairbank AC et al. "Long-term results of core decompression for ischaemic necrosis of the femoral head." <em>Journal of Bone and Joint Surgery (British volume)</em>, 1995. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=long-term+results+of+core+decompression+for+ischaemic+necrosis+of+the+femoral+head" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Griffin DR et al. "Arthroscopic hip surgery compared with personalised hip therapy in people over 16 years old with femoroacetabular impingement syndrome: UK FASHIoN RCT." <em>Health Technology Assessment</em>, 2022. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=arthroscopic+hip+surgery+compared+with+personalised+hip+therapy+femoroacetabular+impingement+FASHIoN" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Wilson JJ, Furukawa M. "Evaluation of the patient with hip pain." <em>American Family Physician</em>, 2014. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=evaluation+of+the+patient+with+hip+pain+american+family+physician" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>Buckland AJ et al. "Differentiating hip pathology from lumbar spine pathology: key points of evaluation and management." <em>Journal of the American Academy of Orthopaedic Surgeons</em>, 2017. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=differentiating+hip+pathology+from+lumbar+spine+pathology+key+points+of+evaluation+and+management" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Magnetic resonance imaging in evaluation of hip pain." Single-centre study of 50 patients, Bhopal. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=magnetic+resonance+imaging+in+evaluation+of+hip+pain" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Efficacy and safety of low-molecular-weight collagen peptides in knee osteoarthritis: a randomized, double-blind, placebo-controlled trial." 2025. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=efficacy+and+safety+of+low-molecular-weight+collagen+peptides+in+knee+osteoarthritis" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Impact of specific bioactive collagen peptides on joint discomforts in the lower extremity during daily activities: a randomized controlled trial." <em>Nutrients</em>, 2024. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=impact+of+specific+bioactive+collagen+peptides+on+joint+discomforts+in+the+lower+extremity" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>"Role of collagen derivatives in osteoarthritis and cartilage repair: a systematic scoping review with evidence mapping." 2020. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=role+of+collagen+derivatives+in+osteoarthritis+and+cartilage+repair+scoping+review" target="_blank" rel="noopener nofollow">PubMed</a></li>
+          <li>MedlinePlus Medical Encyclopedia. "Hip pain." <a href="https://medlineplus.gov/ency/article/003179.htm" target="_blank" rel="noopener nofollow">medlineplus.gov</a></li>
+          <li>"Burden of osteoarthritis in India and its states, 1990-2019: findings from the Global Burden of Disease Study." <a href="https://pubmed.ncbi.nlm.nih.gov/?term=burden+of+osteoarthritis+in+India+and+its+states+1990-2019+global+burden+of+disease" target="_blank" rel="noopener nofollow">PubMed</a></li>
+        </ol>
+      </section>
+
+      <aside class="jr-author" id="author-bio">
+        {%- if settings.founder_1_image != blank -%}
+          <img src="{{ settings.founder_1_image | image_url: width: 168 }}" alt="Dr Nachiket Pansey" width="84" height="84" loading="lazy">
+        {%- else -%}
+          <span class="jr-avatar-fallback" aria-hidden="true">NP</span>
+        {%- endif -%}
+        <div>
+          <p class="jr-author-eyebrow">About the author</p>
+          <h2>Dr Nachiket Pansey</h2>
+          <p class="jr-author-role">Orthopaedic Surgeon · Co-founder, Dr Collagen</p>
+          <p>Dr Pansey sees hip pain arrive in clinic having been treated as a back problem for months, and occasionally the other way round. Since the pandemic the consultation he least wants to have late is the one with a patient who had steroids during COVID-19, groin pain for a year, and a normal X-ray that was read as the end of the matter rather than the start of it.</p>
+          <p>He writes the Joint Health section of the Journal. <a href="/pages/our-story">Read the founders' story →</a></p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+  <div class="jr-wrap jr-wrap--wide">
+    <section class="jr-related">
+      <h2>Keep reading</h2>
+      <div class="jr-related-grid">
+        <a class="jr-related-card" href="/pages/lower-back-pain">
+          <p class="jr-related-cat">Joint Health</p>
+          <h3>Lower Back Pain: Why Does It Hurt, and Do I Need an MRI?</h3>
+          <p class="jr-related-dek">The other half of the hip-or-back question, answered the same way.</p>
+        </a>
+        <a class="jr-related-card" href="/pages/rheumatoid-vs-osteoarthritis">
+          <p class="jr-related-cat">Joint Health</p>
+          <h3>Rheumatoid Arthritis vs Osteoarthritis: How Do You Tell?</h3>
+          <p class="jr-related-dek">When joint pain is inflammatory rather than wear and tear.</p>
+        </a>
+        <a class="jr-related-card" href="/pages/knee-osteoarthritis-grades">
+          <p class="jr-related-cat">Joint Health</p>
+          <h3>Knee Osteoarthritis Grades: What Does Grade 2 Actually Mean?</h3>
+          <p class="jr-related-dek">How to read the X-ray report without panicking about it.</p>
+        </a>
+      </div>
+    </section>
+  </div>
+</article>
+
+{% comment %} ─── Structured data: Article + Breadcrumb + FAQ ─────────────── {% endcomment %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Hip Pain: What Causes It, and When Should You Worry?",
+      "description": "Where hip pain hurts narrows the cause faster than a scan. Groin means the joint, the outer hip means tendon, and these are the signs that need imaging now.",
+      "image": "{{ 'skelecoll-bottle.png' | asset_url | prepend: 'https:' }}",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "inLanguage": "en",
+      "articleSection": "Joint Health",
+      "keywords": "hip pain, what causes hip pain, when to worry about hip pain, hip pain at night, is it my hip or my back, hip pain MRI, avascular necrosis hip India",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ shop.url }}/pages/hip-pain" },
+      "author": {
+        "@type": "Person",
+        "name": "Dr Nachiket Pansey",
+        "jobTitle": "Orthopaedic Surgeon",
+        "description": "Orthopaedic surgeon and co-founder of Dr Collagen, writing the Journal's Joint Health section",
+        "url": "{{ shop.url }}/pages/our-story"
+      },
+      "publisher": { "@type": "Organization", "name": "{{ shop.name }}", "url": "{{ shop.url }}" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ shop.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Journal", "item": "{{ shop.url }}/pages/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Hip Pain" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "What does hip pain in the groin mean?", "acceptedAnswer": { "@type": "Answer", "text": "Groin pain is the pattern that points at the hip joint itself rather than the muscles around it. In a 2004 body-map study published in the Annals of the Royal College of Surgeons of England, groin pain was present in 84.3% of patients with hip joint dysfunction, with a specificity of 70.3%. The usual causes are osteoarthritis, a labral tear, impingement and avascular necrosis." } },
+        { "@type": "Question", "name": "Is my hip pain coming from my back?", "acceptedAnswer": { "@type": "Answer", "text": "It often is, and the rule most people use to decide is wrong. Pain below the knee is widely assumed to mean the spine, but 47% of hip osteoarthritis patients in the 2004 body-map study had pain below the knee, and 88.5% of the orthopaedic trainees surveyed believed that could not happen. Buttock pain is genuinely ambiguous, so the back and the hip should be examined together rather than one or the other." } },
+        { "@type": "Question", "name": "When should I worry about hip pain?", "acceptedAnswer": { "@type": "Answer", "text": "Seek assessment urgently if you have fever with hip pain, cannot bear weight at all, have pain at rest or pain that wakes you, have unexplained weight loss or a history of cancer, or have taken high-dose or prolonged steroids. Fever with joint pain is treated as an emergency because delay increases the risk of joint destruction, and X-ray changes in joint infection are a late sign, so a normal X-ray is not reassurance." } },
+        { "@type": "Question", "name": "Do I need an MRI for hip pain, or is an X-ray enough?", "acceptedAnswer": { "@type": "Answer", "text": "An X-ray is the right first test for suspected osteoarthritis and is often the only one needed. MRI is for when the X-ray is normal but pain persists, or when avascular necrosis, a labral tear or a stress fracture is suspected, because plain films miss early changes. Read scans with care: 31% of people with MRI appearances suggesting gluteal tendinopathy in one study had no symptoms at all." } },
+        { "@type": "Question", "name": "I took steroids during COVID. Should my hips be checked?", "acceptedAnswer": { "@type": "Answer", "text": "If you have groin pain or a limp, yes, and say the word steroids to your doctor. A Central India hospital series published in the Qatar Medical Journal in 2025 found an odds ratio of 4.47 for hip avascular necrosis in patients with a history of steroid therapy. Plain X-rays miss it early, so persistent groin pain with steroid exposure and a normal X-ray is a reason for an MRI rather than reassurance. If you have no symptoms, there is no evidence supporting routine screening." } },
+        { "@type": "Question", "name": "Why does my hip hurt at night when I sleep on my side?", "acceptedAnswer": { "@type": "Answer", "text": "Pain over the bony point on the outside of the hip that is worse lying on that side is the classic pattern of greater trochanteric pain syndrome, which is gluteal tendon disease rather than an inflamed bursa. A 2016 systematic review found bursitis in only 4% to 46% of cases against gluteal tendinopathy in 18% to 50%. Sleeping on the other side with a pillow between the knees usually helps, and loading exercise for the gluteal tendons is the treatment with the most behind it." } },
+        { "@type": "Question", "name": "Does collagen help hip pain?", "acceptedAnswer": { "@type": "Answer", "text": "No randomised trial has tested collagen peptides for hip pain or hip osteoarthritis on their own, so no honest claim can be made. The collagen joint trials are knee trials; one placebo-controlled trial included knee, hip and ankle complaints but reported the group as a whole with no hip breakdown. Skelecoll is not a treatment for hip pain and we do not present it as one." } },
+        { "@type": "Question", "name": "What exercise is safe for hip osteoarthritis?", "acceptedAnswer": { "@type": "Answer", "text": "Land-based exercise is the best-supported option and a physiotherapist-guided programme is the sensible starting point. Set expectations honestly: the 2026 Cochrane review pooled 18 trials and 1,368 people and found exercise probably gives a slight improvement in pain and function but not quality of life, with benefits that may fall short of what you would notice day to day. The 2014 version put the pain benefit at around 8 points on a 0 to 100 scale." } }
+      ]
+    }
+  ]
+}
+</script>
