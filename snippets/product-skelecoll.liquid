@@ -4,8 +4,8 @@
   the Product is created in admin with the right handle.
 {%- endcomment -%}
 {%- assign dc_handle = 'skelecoll' -%}
-{%- assign dc_float_video = '' -%}
-{%- assign dc_float_preview = '' -%}
+{%- assign dc_float_video = 'skelecoll-float.mp4' -%}
+{%- assign dc_float_preview = 'skelecoll-float-preview.mp4' -%}
 {%- assign dc_amazon_url = 'https://www.amazon.in/Dr-Collagen-Skelecoll-Hydrolysed-Supplement/dp/B0H4TX7KVD?th=1' -%}
 {%- comment -%} set to the Skelecoll reel filename once provided {%- endcomment -%}
 {%- assign dc_product = all_products[dc_handle] -%}
@@ -1681,7 +1681,7 @@
     }
     function next() { go(idx + 1); }
     function prev() { go(idx - 1); }
-    function start() { stop(); if (REDUCED_MOTION) return; timer = setInterval(next, AUTO_MS); }
+    function start() { stop(); if (REDUCED_MOTION) return; /* Auto-advance removed Jan 2027: the gallery only moves when the visitor swipes or taps. */ return; }
     function stop() { if (timer) { clearInterval(timer); timer = null; } }
 
     if (nextBtn) nextBtn.addEventListener('click', function () { next(); start(); });
@@ -2134,6 +2134,7 @@
             <button type="button" class="dc-qty__btn" data-qty="plus" aria-label="Increase quantity">+</button>
           </div>
           <button type="submit" id="skelecoll-buy-btn" class="btn-primary">Add to cart — <span class="js-cb-buy-label">{{ dc_price }}</span></button>
+          <button type="button" class="btn-buynow" data-dc-buynow>Buy now</button>
         {% endform %}
       {%- else -%}
         <a href="/products/{{ dc_handle }}" id="skelecoll-buy-btn" class="btn-primary">Add to cart — {{ dc_price }}</a>

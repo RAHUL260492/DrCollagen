@@ -1974,7 +1974,7 @@
     function start() {
       stop();
       if (REDUCED_MOTION) return;
-      timer = setInterval(next, AUTO_MS);
+      /* Auto-advance removed Jan 2027: the gallery only moves when the visitor swipes or taps. */ return;
     }
     function stop() { if (timer) { clearInterval(timer); timer = null; } }
 
@@ -2461,6 +2461,7 @@
             <button type="button" class="dc-qty__btn" data-qty="plus" aria-label="Increase quantity">+</button>
           </div>
           <button type="submit" id="collabloom-buy-btn" class="btn-primary">Add to cart — <span class="js-cb-buy-label">{{ dc_price }}</span></button>
+          <button type="button" class="btn-buynow" data-dc-buynow>Buy now</button>
         {% endform %}
       {%- else -%}
         <a href="/products/{{ dc_handle }}" id="collabloom-buy-btn" class="btn-primary">Add to cart — <span class="js-cb-buy-label">{{ dc_price }}</span></a>

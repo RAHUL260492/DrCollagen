@@ -30,6 +30,11 @@
   .ugc-marquee:hover .ugc-track, .ugc-marquee:focus-within .ugc-track { animation-play-state: paused; }
   @keyframes ugc-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
   @media (prefers-reduced-motion: reduce) { .ugc-track { animation: none; } }
+  /* Jan 2027: the strip no longer scrolls by itself. It is a row the visitor swipes. */
+  .ugc-track { animation: none; will-change: auto; padding: 8px 20px; margin: 0 auto; }
+  .ugc-marquee { overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; scrollbar-width: none; }
+  .ugc-marquee::-webkit-scrollbar { display: none; }
+  .ugc-track > * { scroll-snap-align: center; }
   .ugc-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
   .ugc-card {
     flex: 0 0 auto; width: 232px; border: 0; padding: 0; background: none;
@@ -75,7 +80,7 @@
   {%- if ugc_layout == 'marquee' -%}
   <div class="ugc-marquee" role="region" aria-label="Customer video reviews" tabindex="0">
     <div class="ugc-track">
-      {%- for n in (1..2) -%}
+      {%- for n in (1..1) -%}
         {%- for id in ugc_ids -%}
           {%- assign i = forloop.index0 -%}
           <button type="button" class="ugc-card" data-ugc-id="{{ id }}" aria-label="Play {{ ugc_names[i] }}'s video">

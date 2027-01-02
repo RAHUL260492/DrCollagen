@@ -69,6 +69,24 @@
   .ing-dose, .cta-guarantee, .tl-week { font-size: 12px; }
   .hero-price-save, .soon { font-size: 11px; }
 
+  /* Title appears at once instead of letter by letter. */
+  .split-char { opacity: 1 !important; transform: none !important; animation: none !important; }
+
+  /* Text floor at every width (phones go one step larger below). */
+  .hero-bullets li, .glance-card p, .use-step-text p, .tl-text, .res-label, .hero-trust, .res-foot,
+  .footer-col a, .footer-links a, .dc-amazon, .ugc-label, .ugc-note, .ing-list-note { font-size: 14px; line-height: 1.5; }
+  .overline, .hero-breadcrumb, .footer-legal { font-size: 12px; }
+  .footer-cert, .hero-badge-float { font-size: 11px; }
+
+  /* Tap targets. */
+  .dc-amazon { display: inline-block; padding: 13px 0; }
+  .footer-col a, .footer-links a { display: inline-block; padding: 11px 0; }
+  .dc-back-to-top { min-width: 44px; min-height: 44px; }
+
+  /* Closing section: Buy now sits under Add to cart. */
+  #cta .btn-inline-form { flex-wrap: wrap; justify-content: center; }
+  #cta .btn-inline-form .btn-buynow { flex: 1 1 100%; max-width: 420px; }
+
   /* Decorative layers off: film grain everywhere, floating particles on phones. */
   #film-grain { display: none; }
 
@@ -83,7 +101,6 @@
     .footer-cert { font-size: 11px; }
     /* Tap targets. */
     .nav-icon, .cb-arrow, .skl-arrow { min-width: 44px; min-height: 44px; }
-    .footer-col a, .footer-links a { display: inline-block; padding: 6px 0; }
   }
 
   @media (max-width: 900px) {
