@@ -1,0 +1,83 @@
+{%- comment -%}
+  Homepage look and feel, January 2027. Rendered just before <main> in
+  templates/index.liquid so it loads after the page's own styles and wins.
+  Sizes and effects only: no copy, claims or counters are changed here.
+{%- endcomment -%}
+<style>
+  /* Coming soon products take one compact row each, so the two products on
+     sale get the space. Card ids are unchanged (the goal chips link to them). */
+  .products-grid .product-card.is-coming-soon {
+    display: flex; align-items: center; gap: 16px; position: relative;
+    padding: 14px 18px; border-radius: 16px; box-shadow: none; min-height: 0; align-self: start;
+  }
+  .product-card.is-coming-soon::after { display: none; }
+  .product-card.is-coming-soon .product-image-wrap {
+    position: static; flex: 0 0 48px; width: 48px; height: 76px; min-height: 0;
+    aspect-ratio: auto; padding: 0; margin: 0; background: none; overflow: visible;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .product-card.is-coming-soon .product-image-wrap img { height: 76px; width: auto; max-width: 48px; object-fit: contain; transform: none; }
+  .product-card.is-coming-soon .product-shimmer,
+  .product-card.is-coming-soon .product-desc,
+  .product-card.is-coming-soon .product-benefits,
+  .product-card.is-coming-soon .product-cta { display: none; }
+  .product-card.is-coming-soon .product-info { padding: 0 104px 0 0; flex: 1 1 auto; min-width: 0; }
+  .product-card.is-coming-soon .product-name { font-size: 20px; margin: 2px 0 0; }
+  .product-card.is-coming-soon .product-category { margin: 0; }
+  .product-card.is-coming-soon .product-soon-pill {
+    top: 50%; right: 16px; transform: translateY(-50%);
+    background: transparent; color: #5a5062; border: 1px solid rgba(26,18,37,.22);
+    font-size: 11px; letter-spacing: .08em; padding: 5px 10px; backdrop-filter: none; -webkit-backdrop-filter: none;
+  }
+  .product-card.is-coming-soon:hover { transform: none; }
+  @media (min-width: 901px) {
+    .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 920px; }
+  }
+
+  /* Same idea in the phone "Targeted by goal" grid. */
+  .m-grid .m-card--soon {
+    grid-column: 1 / -1; display: grid; grid-template-columns: 30px 1fr auto;
+    grid-template-areas: "img goal pill" "img name pill"; column-gap: 12px; align-items: center;
+    padding: 10px 14px; border-radius: 12px;
+  }
+  .m-card--soon .m-card-img { grid-area: img; height: 48px; margin: 0; }
+  .m-card--soon .m-card-goal { grid-area: goal; align-self: end; }
+  .m-card--soon .m-card-name { grid-area: name; align-self: start; }
+  .m-card--soon .m-card-soon {
+    grid-area: pill; position: static; background: transparent; color: #5a5062;
+    border: 1px solid rgba(26,18,37,.22); font-size: 11px; font-weight: 600; letter-spacing: .06em;
+  }
+
+  /* Headings: the accent word keeps its gold but stops shimmering and glowing. */
+  .section-title em, .about-text h2 em, .science-text h2 em, .showcase-heading em {
+    animation: none; filter: none; background: none;
+    -webkit-text-fill-color: currentColor; color: var(--accent-text, #8a6a1e);
+  }
+
+  /* Buttons: flat fill, no glow. */
+  .m-btn--primary, .btn-primary { background: #e0b030; box-shadow: none; }
+  .btn-primary::before, .btn-primary::after { display: none; }
+
+  /* Decorative layers: grain off everywhere, particles off on phones. */
+  #film-grain { display: none; }
+
+  @media (max-width: 900px) {
+    #particles-canvas { display: none; }
+
+    /* Text floor on phones: body 16px, supporting copy 14-15px, labels 12px. */
+    .m-sub, .section-sub, .about-text p, .science-text p, .founder-bio, .cta-sub { font-size: 16px; line-height: 1.6; }
+    .product-desc, .q-text, .pillar-name { font-size: 15px; line-height: 1.5; }
+    .pillar-desc, .m-card-goal, .range-chip, .btn-primary, .m-btn, .ingredient-desc, .about-feature p { font-size: 14px; line-height: 1.5; }
+    .btn-outline, .cta-label, .read-more { font-size: 13px; }
+    .benefit-chip, .stat-label, .m-eyebrow, .section-overline, .product-category, .founder-role, .m-card-name,
+    .m-stat-label, .marquee-item, .footer-legal, .cta-overline, .m-trust, .st-trust { font-size: 12px; }
+    .ingr-tag, .cert-badge, .product-badge, .footer-tag { font-size: 11px; }
+    /* Same floor for rules the page sets with longer selectors. */
+    body .quality-row .q-text { font-size: 15px; line-height: 1.45; }
+    body .quality-row .q-text span, body .footer-brand p, body footer li a, body .doc-strip-pills li { font-size: 14px; line-height: 1.5; }
+    body .stat-card .stat-label, body .about-img-cell .inner div, body .science-text .label,
+    body .product-cta .cta-label, body .science-text .read-more { font-size: 12px; }
+    body .btn-primary, body .btn-outline { font-size: 13px; }
+    body footer li a { display: inline-block; padding: 9px 0; }
+  }
+</style>
