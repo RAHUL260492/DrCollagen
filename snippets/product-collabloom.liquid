@@ -1873,7 +1873,7 @@
           {%- if src contains 'bottle' -%}{%- assign is_bottle = true -%}{%- endif -%}
           <li class="cb-thumb{% if is_bottle %} cb-thumb--bottle{% endif %}{% if forloop.first %} is-active{% endif %}" role="presentation">
             <button type="button" data-cb-thumb="{{ forloop.index0 }}" role="tab" aria-label="View image {{ forloop.index }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}">
-              <img src="{{ src | asset_img_url: '120x' }}" alt="" width="60" height="75" loading="lazy" decoding="async">
+              <img src="{{ src | asset_url | append: '&width=160' }}" alt="" width="60" height="75" loading="lazy" decoding="async">
             </button>
           </li>
         {%- endfor -%}
@@ -2485,7 +2485,7 @@
     <span class="cb-sticky__name">Collabloom <span class="dc-sticky__pack js-dc-pack-short">{% if dc_variant %}· {{ dc_variant.title | split: ' Box' | first }}{% endif %}</span></span>
     <span class="cb-sticky__price"><span class="js-cb-price">{{ dc_price }}</span><s class="dc-sticky__was js-cb-was"{% unless dc_was %} style="display:none"{% endunless %}>{{ dc_was }}</s><em class="dc-sticky__save js-cb-save"{% unless dc_was %} style="display:none"{% endunless %}>{% if dc_was %}Save {{ dc_save_pct }}%{% endif %}</em></span>
   </div>
-  <a href="#cta" class="cb-sticky__btn" id="cb-sticky-buy">Add to Cart</a>
+  <a href="#cta" class="cb-sticky__btn" id="cb-sticky-buy">Add to cart</a>
 </div>
 
 <script>
