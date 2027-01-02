@@ -34,6 +34,54 @@
   .btn-buynow:focus-visible { outline: 2px solid var(--accent-deep, #b05578); outline-offset: 3px; }
   .btn-buynow[disabled] { opacity: .5; cursor: not-allowed; }
 
+  /* ── Look and feel, January 2027 ─────────────────────────────────────
+     Fewer effects, larger text, calmer buttons. Overrides the page's own
+     rules rather than editing them so the two product pages stay in step. */
+
+  /* Buttons: one flat fill, sentence case, readable size. */
+  .btn-primary {
+    background: var(--accent-deep); color: #fff;
+    font-size: 15px; font-weight: 600; letter-spacing: .01em; text-transform: none;
+    box-shadow: none; text-shadow: none; transition: background-color .25s ease;
+    display: inline-flex; align-items: center; justify-content: center; min-height: 50px;
+  }
+  .btn-primary::before { display: none; }
+  .btn-primary:hover { transform: none; filter: none; box-shadow: none; background: var(--ink); }
+  .btn-buynow { transition: background-color .25s ease; }
+  .btn-buynow:hover { background: var(--accent-deep); }
+
+  /* Headings: the accent word keeps its colour but stops shimmering and glowing. */
+  em.shine, h1 em, h2 em {
+    animation: none; filter: none; background: none;
+    -webkit-text-fill-color: currentColor; color: var(--accent-deep);
+  }
+  .hero-title { font-weight: 400; }
+
+  /* Badges: the doctor line and the coupon become plain text, not pills. */
+  .hero-doc-badge { padding: 0; border: 0; background: none; letter-spacing: .14em; font-size: 12px; }
+  .hero-doc-badge span { display: none; }
+  .dc-offer { padding: 0; background: none; border-radius: 0; font-size: 14px; font-weight: 500; color: var(--warm-dim, var(--muted)); }
+  .dc-offer code { font-weight: 700; color: var(--ink); }
+  .dc-pack__rec { font-size: 11px; }
+  .dc-pack__save { font-size: 12px; }
+
+  /* Decorative layers off: film grain everywhere, floating particles on phones. */
+  #film-grain { display: none; }
+
+  @media (max-width: 900px) {
+    #particles-canvas { display: none; }
+    /* Text floor: body copy 16px, supporting copy 14-15px. */
+    .hero-tagline, .promise-text p, .lede, .faq-answer { font-size: 16px; line-height: 1.6; }
+    .hero-bullets li, .ing-desc, .ing-list li, .use-step-text p, .faq-item summary { font-size: 15px; line-height: 1.5; }
+    .glance-card p, .tl-text, .res-label, .hero-trust, .res-foot, .footer-col a, .footer-links a { font-size: 14px; line-height: 1.5; }
+    .overline, .hero-breadcrumb { font-size: 12px; }
+    .footer-legal { font-size: 12px; line-height: 1.6; }
+    .footer-cert { font-size: 11px; }
+    /* Tap targets. */
+    .nav-icon, .cb-arrow, .skl-arrow { min-width: 44px; min-height: 44px; }
+    .footer-col a, .footer-links a { display: inline-block; padding: 6px 0; }
+  }
+
   @media (max-width: 900px) {
     #hero { display: flex; flex-direction: column; gap: 0; padding: 94px 20px 44px; }
     #hero > .hero-text { display: contents; }

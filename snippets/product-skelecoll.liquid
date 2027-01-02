@@ -2369,6 +2369,8 @@ document.addEventListener('DOMContentLoaded', function () {
   const canvas = document.getElementById('particles-canvas');
   if (!canvas) return;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  /* Phones: the canvas is hidden, so do not run the animation loop at all. */
+  if (window.matchMedia('(max-width: 900px)').matches) return;
   const ctx = canvas.getContext('2d');
   let W, H, parts = [];
   function resize(){ W=canvas.width=window.innerWidth; H=canvas.height=window.innerHeight; }

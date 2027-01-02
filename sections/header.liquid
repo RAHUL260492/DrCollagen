@@ -240,6 +240,11 @@
       line-height: 1;
       gap: 3px;
     }
+    /* Same lockup as the homepage and product pages: helix mark, then the name. */
+    .dc-logo.dc-logo--lockup { flex-direction: row; align-items: center; gap: 10px; }
+    .dc-logo__mark { height: 34px; width: auto; flex-shrink: 0; display: block; }
+    .dc-logo__text { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 3px; }
+    .dc-logo--lockup .dc-logo__main { font-size: 18px; letter-spacing: .06em; }
     .dc-logo__main { font: inherit; }
     .dc-logo__sub {
       font-size: 8px;
@@ -253,7 +258,7 @@
   </style>
 
 <header class="dc-header" data-dc-nav role="banner">
-  <a href="{{ routes.root_url }}" class="dc-logo"><span class="dc-logo__main">Dr<span> Collagen</span></span><span class="dc-logo__sub">Formulated by Doctors</span></a>
+  <a href="{{ routes.root_url }}" class="dc-logo dc-logo--lockup"><img class="dc-logo__mark" src="{{ 'logo-mark-gold.png' | asset_img_url: 'x120' }}" alt="" width="20" height="34"><span class="dc-logo__text"><span class="dc-logo__main">Dr<span> Collagen</span></span><span class="dc-logo__sub">Formulated by Doctors</span></span></a>
 
   <nav aria-label="Primary">
     <ul class="dc-nav">
