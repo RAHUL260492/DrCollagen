@@ -11,18 +11,16 @@
 {%- assign dc_product = all_products[dc_handle] -%}
 {%- if dc_product and dc_product.id != blank -%}
   {%- comment -%}
-    Default pack = Pack of 3. Ads promise "up to 40% off", which is the
-    3-pack; opening on the 20%-off single box broke that promise on landing,
-    and the 3-pack is also the best contribution per order. A ?variant= link
-    still wins, so ads or emails that name a specific pack land on it.
+    Default pack = the first available pack (Pack of 1). Changed 2 Jan 2027 on
+    Rahul's decision: cold ad traffic was landing on the 3-box price first
+    (20,223 social visits -> 19 carts in Dec 2026). Pack of 3 keeps its
+    "Recommended" badge. A ?variant= link still wins, so Shopping listings,
+    ads or emails that name a specific pack land on that pack.
+    (Before this, the default was Pack of 3 to match "up to 40% off" ads.)
   {%- endcomment -%}
   {%- assign dc_variant = dc_product.selected_or_first_available_variant -%}
   {%- if product and product.handle == dc_handle and product.selected_variant -%}
     {%- assign dc_variant = product.selected_variant -%}
-  {%- else -%}
-    {%- for v in dc_product.variants -%}
-      {%- if v.available and v.title contains 'Pack of 3' -%}{%- assign dc_variant = v -%}{%- break -%}{%- endif -%}
-    {%- endfor -%}
   {%- endif -%}
   {%- assign dc_price = dc_variant.price | money -%}
   {%- if dc_variant.compare_at_price > dc_variant.price -%}

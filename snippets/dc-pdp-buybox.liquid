@@ -63,6 +63,8 @@
   .dc-offer { padding: 0; background: none; border-radius: 0; font-size: 14px; font-weight: 500; color: var(--warm-dim, var(--muted)); }
   .dc-offer code { font-weight: 700; color: var(--ink); }
   .dc-pack__rec { font-size: 11px; }
+  /* Recommended is a badge, not a selection: only the chosen pack gets the strong border. */
+  .dc-pack--rec:not(.is-active) { border-color: var(--accent); }
   .dc-pack__save { font-size: 12px; }
   .ing-dose, .cta-guarantee, .tl-week { font-size: 12px; }
   .hero-price-save, .soon { font-size: 11px; }
