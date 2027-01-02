@@ -1,0 +1,121 @@
+{%- comment -%}
+  Product-page buying path, January 2027. Shared by product-collabloom and
+  product-skelecoll so the two pages cannot drift apart again.
+
+  part: 'css'  render once, after the page's own styles and before the main element.
+  part: 'js'   render once, near the end of the page.
+
+  What it does on phones (<= 900px):
+    - puts the name, price and pack label above the photo, then the packs and
+      buttons straight after it, and the long description last;
+    - styles the Buy now button, the per-box prices and the reassurance line;
+    - shrinks the floating video to a small round button above the buy bar.
+{%- endcomment -%}
+{%- if part == 'css' -%}
+<style>
+  .dc-price-note { margin: 6px 0 0; font-size: 14px; line-height: 1.4; color: var(--warm-dim, #6a5065); }
+  .dc-pack__per { flex: 0 0 auto; font-size: 12px; color: var(--warm-dim, #6a5065); }
+  .dc-assure {
+    list-style: none; margin: 14px 0 0; padding: 0;
+    display: flex; flex-wrap: wrap; gap: 6px 18px;
+    font-size: 14px; line-height: 1.4; color: var(--ink, #2a1225);
+  }
+  .dc-assure li { display: flex; align-items: center; gap: 8px; }
+  .dc-assure li::before {
+    content: ""; flex: 0 0 auto; width: 6px; height: 6px; border-radius: 50%;
+    background: var(--accent-deep, #b05578);
+  }
+  .btn-buynow {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 50px; padding: 14px 30px; border: 0; border-radius: 40px;
+    background: var(--ink, #2a1225); color: #fff; cursor: pointer;
+    font-family: inherit; font-size: 15px; font-weight: 600; letter-spacing: .01em;
+  }
+  .btn-buynow:focus-visible { outline: 2px solid var(--accent-deep, #b05578); outline-offset: 3px; }
+  .btn-buynow[disabled] { opacity: .5; cursor: not-allowed; }
+
+  @media (max-width: 900px) {
+    #hero { display: flex; flex-direction: column; gap: 0; padding: 94px 20px 44px; }
+    #hero > .hero-text { display: contents; }
+    #hero > .hero-text > * { position: relative; z-index: 2; order: 20; }
+    #hero .hero-breadcrumb { display: none; }
+    #hero .hero-title { order: 1; margin: 0 0 8px; font-size: clamp(32px, 9vw, 44px); line-height: 1.08; }
+    #hero .hero-price-row { order: 2; margin: 0; flex-wrap: wrap; gap: 6px 14px; }
+    #hero .dc-price-note { order: 3; margin: 4px 0 18px; }
+    #hero > .hero-visual { order: 4; }
+    #hero .dc-pack-select { order: 5; margin-top: 22px; }
+    #hero .hero-actions { order: 6; margin-top: 16px; }
+    #hero .dc-assure { order: 7; }
+    #hero .dc-offer { order: 8; margin: 18px 0 0; }
+    #hero .hero-doc-badge { order: 9; align-self: flex-start; margin: 28px 0 12px; }
+    #hero .hero-tagline { order: 10; }
+    #hero .hero-bullets { order: 11; }
+    #hero .hero-trust { order: 12; }
+    #hero .dc-amazon { order: 13; margin-top: 14px; }
+
+    .hero-actions .btn-inline-form { display: flex; flex-wrap: wrap; gap: 10px; width: 100%; }
+    .hero-actions .btn-inline-form .dc-qty { flex: 0 0 auto; }
+    .hero-actions .btn-inline-form .btn-primary { flex: 1 1 0; min-width: 0; min-height: 50px; text-align: center; padding-left: 14px; padding-right: 14px; }
+    .hero-actions .btn-inline-form .btn-buynow,
+    .hero-actions .btn-inline-form [data-dc-buynow] { flex: 1 1 100%; width: 100%; }
+    .dc-qty__btn { min-width: 44px; min-height: 44px; }
+    .dc-qty__input { font-size: 16px; }
+
+    /* One swipeable row of thumbnails instead of two wrapped rows. */
+    .cb-thumbs, .skl-thumbs {
+      flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto;
+      -webkit-overflow-scrolling: touch; scrollbar-width: none; padding-bottom: 4px;
+    }
+    .cb-thumbs::-webkit-scrollbar, .skl-thumbs::-webkit-scrollbar { display: none; }
+    .cb-thumb, .skl-thumb { flex: 0 0 auto; }
+
+    /* Sticky buy bar: pack, old price and saving next to the live price. */
+    .dc-sticky__pack { font-family: var(--body, 'DM Sans', sans-serif); font-size: 12px; font-weight: 500; color: var(--warm-dim, #6a5065); }
+    .dc-sticky__was { font-weight: 400; color: var(--warm-dim, #6a5065); margin-left: 6px; }
+    .dc-sticky__save { font-style: normal; margin-left: 6px; }
+
+    /* Floating video: a small round button above the buy bar, bottom left,
+       so it no longer sits on the photo, the description or the FAQ. */
+    .dc-fv {
+      top: auto; right: auto;
+      left: calc(14px + env(safe-area-inset-left));
+      bottom: calc(92px + env(safe-area-inset-bottom));
+      width: 64px; aspect-ratio: 1 / 1; transform: none;
+      border: 0; border-radius: 50%; overflow: visible; background: transparent; box-shadow: none;
+    }
+    .dc-fv.dc-fv--tucked { transform: translateX(calc(-100% - 28px)); }
+    .dc-fv__vid { border-radius: 50%; border: 2px solid #fff; box-shadow: 0 8px 22px rgba(0,0,0,.28); }
+    .dc-fv__tap { border-radius: 50%; }
+    .dc-fv__hint { display: none; }
+    .dc-fv__close { top: -10px; right: -10px; width: 26px; height: 26px; font-size: 15px; }
+    .dc-fv__close::after { content: ""; position: absolute; inset: -9px; }
+  }
+</style>
+{%- elsif part == 'js' -%}
+<script>
+(function () {
+  function each(sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
+  /* Keep the pack label and per-box price in step with the chosen pack. */
+  document.addEventListener('click', function (e) {
+    var b = e.target && e.target.closest ? e.target.closest('.dc-pack') : null;
+    if (!b || b.disabled) return;
+    var name = b.getAttribute('data-name') || '';
+    var per = b.getAttribute('data-per') || '';
+    each('.js-dc-pack-name', function (el) { el.textContent = name; });
+    each('.js-dc-pack-per', function (el) { el.textContent = per ? ' \u00b7 ' + per + ' a box' : ''; });
+    each('.js-dc-pack-short', function (el) { el.textContent = name ? '\u00b7 ' + name.split(' Box')[0] : ''; });
+  });
+  /* Buy now is normally taken over by the GoKwik checkout script. If that
+     script has not claimed the button, fall back to a normal add to cart. */
+  document.addEventListener('click', function (e) {
+    var b = e.target && e.target.closest ? e.target.closest('[data-dc-buynow]') : null;
+    if (!b) return;
+    if (b.getAttribute('data-gokwik-processed') || b.closest('[data-gokwik-function]')) return;
+    var f = b.closest('form');
+    if (!f) return;
+    e.preventDefault();
+    if (f.requestSubmit) { f.requestSubmit(); } else { f.submit(); }
+  });
+})();
+</script>
+{%- endif -%}

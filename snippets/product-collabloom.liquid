@@ -6,6 +6,7 @@
 {%- endcomment -%}
 {%- assign dc_handle = 'collabloom' -%}
 {%- assign dc_float_video = 'collabloom-float.mp4' -%}
+{%- assign dc_float_preview = 'collabloom-float-preview.mp4' -%}
 {%- assign dc_amazon_url = 'https://www.amazon.in/Dr-collagen-Collabloom-Collagen-Flavor/dp/B0H65LGRVN' -%}
 {%- assign dc_product = all_products[dc_handle] -%}
 {%- if dc_product and dc_product.id != blank -%}
@@ -1760,6 +1761,7 @@
 </aside>
 
 
+{% render 'dc-pdp-buybox', part: 'css' %}
 <main id="main">
 
 <!-- ═══ HERO ═════════════════════════════════════════════════════ -->
@@ -1781,6 +1783,10 @@
       <span class="hero-price-save js-cb-save"{% unless dc_was %} style="display:none"{% endunless %}>{% if dc_was %}Save {{ dc_save_pct }}%{% endif %}</span>
       {%- if dc_diwali -%}<span class="hero-price-diwali" style="font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;padding:4px 10px;border-radius:20px;background:#2A1225;color:#F4C77B;">Diwali price</span>{%- endif -%}
     </div>
+    {%- if dc_variant -%}
+      {%- assign dc_boxes = dc_variant.title | split: 'Pack of ' | last | split: ' ' | first | plus: 0 -%}
+      <p class="dc-price-note"><span class="js-dc-pack-name">{{ dc_variant.title }}</span><span class="js-dc-pack-per">{% if dc_boxes > 1 %} · {{ dc_variant.price | divided_by: dc_boxes | money }} a box{% endif %}</span></p>
+    {%- endif -%}
     <p class="dc-offer" data-dc-offer="hero">₹100 off your first order · code <code>WELCOME100</code> at checkout</p>
     {%- if dc_product and dc_product.variants.size > 1 -%}
       <div class="dc-pack-select" role="radiogroup" aria-label="Choose your pack">
@@ -1794,6 +1800,11 @@
                   role="radio" aria-checked="{% if v_active %}true{% else %}false{% endif %}"
                   data-variant-id="{{ v.id }}"
                   data-price="{{ v.price | money }}"
+                  data-name="{{ v.title | escape }}"
+                  {%- assign v_boxes = v.title | split: 'Pack of ' | last | split: ' ' | first | plus: 0 %}
+                  {%- if v_boxes > 1 %}
+                  data-per="{{ v.price | divided_by: v_boxes | money }}"
+                  {%- endif %}
                   {%- if v.compare_at_price > v.price %}
                   data-was="{{ v.compare_at_price | money }}"
                   data-save="{{ v.compare_at_price | minus: v.price | times: 100.0 | divided_by: v.compare_at_price | round }}"
@@ -1802,6 +1813,7 @@
             {%- if is_rec %}<span class="dc-pack__rec">Recommended</span>{% endif -%}
             <span class="dc-pack__name">{{ v.title }}</span>
             <span class="dc-pack__price">{{ v.price | money }}{% unless v.available %} · Sold out{% endunless %}</span>
+            {%- if v_boxes > 1 and v.available -%}<span class="dc-pack__per">{{ v.price | divided_by: v_boxes | money }} a box</span>{%- endif -%}
             {%- if v.compare_at_price > v.price -%}
               <span class="dc-pack__save">{% if dc_diwali %}Diwali · {% endif %}Save {{ v.compare_at_price | minus: v.price | times: 100.0 | divided_by: v.compare_at_price | round }}%</span>
             {%- endif -%}
@@ -1819,11 +1831,17 @@
             <button type="button" class="dc-qty__btn" data-qty="plus" aria-label="Increase quantity">+</button>
           </div>
           <button type="submit" id="collabloom-hero-add-to-cart-btn" class="btn-primary">Add to cart</button>
+          <button type="button" class="btn-buynow" data-dc-buynow>Buy now</button>
         {% endform %}
       {%- else -%}
         <a href="/products/{{ dc_handle }}" id="collabloom-hero-add-to-cart-btn" class="btn-primary">Add to cart</a>
       {%- endif -%}
     </div>
+    <ul class="dc-assure">
+      <li>Cash on delivery available</li>
+      <li>Free shipping over ₹1,500</li>
+      <li>Ships within 48 hours</li>
+    </ul>
     {%- if dc_amazon_url != blank -%}
     <a href="{{ dc_amazon_url }}" class="dc-amazon" target="_blank" rel="noopener" data-amazon-click="hero" aria-label="Buy Collabloom on Amazon (opens in a new tab)">
       Also available on Amazon <span aria-hidden="true">↗</span>
@@ -2390,7 +2408,7 @@
       </details>
       <details class="faq-item">
         <summary>What's your return policy?</summary>
-        <div class="faq-answer">Most users see firmer nails and brighter-looking skin from week two, with deeper skin texture and pigmentation changes from 4–6 weeks onward. Give it a full 8-week run before judging the outcome.</div>
+        <div class="faq-answer">You can return unopened, sealed boxes within 7 days of delivery. Because these are consumable supplements, we cannot take back an opened product unless it arrived damaged, expired or incorrect. To start a return, email drcollagencare@gmail.com with your order number. Full details are in our <a href="{{ routes.root_url }}policies/refund-policy">refund policy</a>.</div>
       </details>
     </div>
   </div>
@@ -2414,6 +2432,11 @@
                   role="radio" aria-checked="{% if v_active %}true{% else %}false{% endif %}"
                   data-variant-id="{{ v.id }}"
                   data-price="{{ v.price | money }}"
+                  data-name="{{ v.title | escape }}"
+                  {%- assign v_boxes = v.title | split: 'Pack of ' | last | split: ' ' | first | plus: 0 %}
+                  {%- if v_boxes > 1 %}
+                  data-per="{{ v.price | divided_by: v_boxes | money }}"
+                  {%- endif %}
                   {%- if v.compare_at_price > v.price %}
                   data-was="{{ v.compare_at_price | money }}"
                   data-save="{{ v.compare_at_price | minus: v.price | times: 100.0 | divided_by: v.compare_at_price | round }}"
@@ -2422,6 +2445,7 @@
             {%- if is_rec %}<span class="dc-pack__rec">Recommended</span>{% endif -%}
             <span class="dc-pack__name">{{ v.title }}</span>
             <span class="dc-pack__price">{{ v.price | money }}{% unless v.available %} · Sold out{% endunless %}</span>
+            {%- if v_boxes > 1 and v.available -%}<span class="dc-pack__per">{{ v.price | divided_by: v_boxes | money }} a box</span>{%- endif -%}
             {%- if v.compare_at_price > v.price -%}
               <span class="dc-pack__save">{% if dc_diwali %}Diwali · {% endif %}Save {{ v.compare_at_price | minus: v.price | times: 100.0 | divided_by: v.compare_at_price | round }}%</span>
             {%- endif -%}
@@ -2455,11 +2479,11 @@
   </div>
 </section>
 
-<!-- Sticky mobile buy bar (appears after the hero buy block) -->
+<!-- Sticky mobile buy bar (shown whenever no buy button is on screen) -->
 <div class="cb-sticky" id="cb-sticky" aria-hidden="true">
   <div class="cb-sticky__info">
-    <span class="cb-sticky__name">Collabloom</span>
-    <span class="cb-sticky__price js-cb-price">{{ dc_price }}</span>
+    <span class="cb-sticky__name">Collabloom <span class="dc-sticky__pack js-dc-pack-short">{% if dc_variant %}· {{ dc_variant.title | split: ' Box' | first }}{% endif %}</span></span>
+    <span class="cb-sticky__price"><span class="js-cb-price">{{ dc_price }}</span><s class="dc-sticky__was js-cb-was"{% unless dc_was %} style="display:none"{% endunless %}>{{ dc_was }}</s><em class="dc-sticky__save js-cb-save"{% unless dc_was %} style="display:none"{% endunless %}>{% if dc_was %}Save {{ dc_save_pct }}%{% endif %}</em></span>
   </div>
   <a href="#cta" class="cb-sticky__btn" id="cb-sticky-buy">Add to Cart</a>
 </div>
@@ -2470,8 +2494,13 @@
   var hero = document.getElementById('hero');
   if (!bar || !hero) return;
   var ticking = false;
+  function inView(el) {
+    if (!el) return false;
+    var r = el.getBoundingClientRect();
+    return r.bottom > 0 && r.top < (window.innerHeight || 0);
+  }
   function check() {
-    var past = (window.scrollY || 0) > (hero.offsetTop + hero.offsetHeight - 80);
+    var past = !(inView(document.querySelector('.hero-actions')) || inView(document.getElementById('collabloom-buy-form')));
     bar.classList.toggle('is-visible', past);
     bar.setAttribute('aria-hidden', past ? 'false' : 'true');
     ticking = false;
@@ -2490,6 +2519,7 @@
 })();
 </script>
 
+{% render 'dc-pdp-buybox', part: 'js' %}
 </main>
 
 <!-- ═══ FOOTER ═════════════════════════════════════════════════════ -->
@@ -2843,7 +2873,7 @@ document.addEventListener('click', function (e) {
 {%- if dc_float_video != blank -%}
 <!-- ═══ FLOATING PRODUCT VIDEO (mobile only, deferred load) ════════ -->
 <div class="dc-fv" data-fv hidden>
-  <video class="dc-fv__vid" data-src="{{ dc_float_video | asset_url }}" muted loop playsinline preload="none" aria-hidden="true"></video>
+  <video class="dc-fv__vid" data-src="{{ dc_float_preview | default: dc_float_video | asset_url }}" muted loop playsinline preload="none" aria-hidden="true"></video>
   <button type="button" class="dc-fv__tap" data-fv-expand aria-label="Expand product video"></button>
   <button type="button" class="dc-fv__close" data-fv-close aria-label="Close video">&times;</button>
   <span class="dc-fv__hint" aria-hidden="true">
