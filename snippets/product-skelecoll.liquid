@@ -1584,7 +1584,7 @@
             {%- assign is_bottle = false -%}
             {%- if src contains 'bottle' -%}{%- assign is_bottle = true -%}{%- endif -%}
             <div class="skl-slide{% if is_bottle %} skl-slide--bottle{% endif %}{% if forloop.first %} is-active{% endif %}" data-skl-slide="{{ forloop.index0 }}" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ skl_slides.size }}">
-              <img {% if forloop.first %}src="{{ src | asset_url }}"{% else %}data-src="{{ src | asset_url }}"{% endif %} alt="Skelecoll — image {{ forloop.index }} of {{ skl_slides.size }}" width="800" height="800" decoding="async" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}">
+              <img {% if forloop.first %}src="{{ src | asset_url }}"{% else %}data-src="{{ src | asset_url }}"{% endif %} alt="Skelecoll — image {{ forloop.index }} of {{ skl_slides.size }}" width="800" height="800" decoding="async" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"{% if forloop.first %} fetchpriority="high"{% endif %}>
             </div>
           {%- endfor -%}
         </div>
@@ -1598,7 +1598,7 @@
           {%- if src contains 'bottle' -%}{%- assign is_bottle = true -%}{%- endif -%}
           <li class="skl-thumb{% if is_bottle %} skl-thumb--bottle{% endif %}{% if forloop.first %} is-active{% endif %}" role="presentation">
             <button type="button" data-skl-thumb="{{ forloop.index0 }}" role="tab" aria-label="View image {{ forloop.index }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}">
-              <img src="{{ src | asset_url }}" alt="" loading="lazy">
+              <img src="{{ src | asset_img_url: '120x' }}" alt="" width="60" height="75" loading="lazy" decoding="async">
             </button>
           </li>
         {%- endfor -%}
@@ -2013,7 +2013,7 @@
     </div>
     <div class="use-visual reveal reveal-delay-2">
       <div class="use-visual-bg">
-        <img src="{{ 'skelecoll-bottle.png' | asset_url }}" alt="Skelecoll in your hand" />
+        <img src="{{ 'skelecoll-bottle.png' | asset_img_url: 'x600' }}" alt="Skelecoll in your hand" width="146" height="600" loading="lazy" decoding="async" />
       </div>
     </div>
   </div>

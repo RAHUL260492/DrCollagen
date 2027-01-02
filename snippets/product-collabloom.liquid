@@ -1859,7 +1859,7 @@
             {%- assign is_bottle = false -%}
             {%- if src contains 'bottle' -%}{%- assign is_bottle = true -%}{%- endif -%}
             <div class="cb-slide{% if is_bottle %} cb-slide--bottle{% endif %}{% if forloop.first %} is-active{% endif %}" data-cb-slide="{{ forloop.index0 }}" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ cb_slides.size }}">
-              <img {% if forloop.first %}src="{{ src | asset_url }}"{% else %}data-src="{{ src | asset_url }}"{% endif %} alt="Collabloom — image {{ forloop.index }} of {{ cb_slides.size }}" width="800" height="1000" decoding="async" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}">
+              <img {% if forloop.first %}src="{{ src | asset_url }}"{% else %}data-src="{{ src | asset_url }}"{% endif %} alt="Collabloom — image {{ forloop.index }} of {{ cb_slides.size }}" width="800" height="1000" decoding="async" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"{% if forloop.first %} fetchpriority="high"{% endif %}>
             </div>
           {%- endfor -%}
         </div>
@@ -1873,7 +1873,7 @@
           {%- if src contains 'bottle' -%}{%- assign is_bottle = true -%}{%- endif -%}
           <li class="cb-thumb{% if is_bottle %} cb-thumb--bottle{% endif %}{% if forloop.first %} is-active{% endif %}" role="presentation">
             <button type="button" data-cb-thumb="{{ forloop.index0 }}" role="tab" aria-label="View image {{ forloop.index }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}">
-              <img src="{{ src | asset_url }}" alt="" loading="lazy">
+              <img src="{{ src | asset_img_url: '120x' }}" alt="" width="60" height="75" loading="lazy" decoding="async">
             </button>
           </li>
         {%- endfor -%}
@@ -2336,7 +2336,7 @@
     </div>
     <div class="use-visual reveal reveal-delay-2">
       <div class="use-visual-bg">
-        <img src="{{ 'collabloom-bottle.png' | asset_url }}" alt="Collabloom in your hand" />
+        <img src="{{ 'collabloom-bottle.png' | asset_img_url: 'x600' }}" alt="Collabloom in your hand" width="131" height="600" loading="lazy" decoding="async" />
       </div>
     </div>
   </div>

@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="{{ request.locale.iso_code }}">
 <head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+{%- comment -%} GoKwik block sits after charset + viewport so the browser reads those first. {%- endcomment -%}
 <!-- Gokwik theme code start -->
 {%- comment -%}
   preconnect (not just dns-prefetch) for the GoKwik hosts.
@@ -24,9 +28,6 @@
 <link rel="dns-prefetch" href="https://gkx.gokwik.co">
 {% render 'gokwik' %}
 <!-- Gokwik theme code End -->
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
   <meta name="theme-color" content="#1a1225">
 
   {%- comment -%}
@@ -382,6 +383,12 @@
     361KB that nothing ever painted. `media` scopes the preload to viewports
     that actually render the canvas animation.
   {%- endcomment -%}
+  {%- comment -%} Product pages: the first gallery photo is the largest element on screen. {%- endcomment -%}
+  {%- if template.name == 'product' -%}
+    {%- if product.handle == 'collabloom' or product.handle == 'skelecoll' -%}
+      <link rel="preload" as="image" fetchpriority="high" href="{{ product.handle | append: '-slide-1.webp' | asset_url }}">
+    {%- endif -%}
+  {%- endif -%}
   {%- if template.name == 'index' -%}
     <link rel="preload" as="image" media="(min-width: 769px)" href="{{ 'hero-frame-0001.webp' | asset_url }}">
     {%- comment -%}
